@@ -150,6 +150,7 @@
   .choice.right { border-color: var(--green); background: var(--green-tint); color: var(--green); }
   .choice.wrong { border-color: var(--coral-deep); background: var(--coral-tint); color: var(--coral-deep); }
   .feedback { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .feedback:focus { outline: none; }
   .feedback h3 { margin: 0 0 8px; font-size: 22px; }
   .feedback .ok { color: var(--green); }
   .feedback .no { color: var(--coral-deep); }
@@ -484,7 +485,7 @@
     let words = reviewWords || pool();
     if (mode === 'cloze') words = words.filter(w => splitByWord(w.example, w.word));
     const questions = shuffle(words).slice(0, ROUND_SIZE).map(w => ({ word: w, choices: makeChoices(w, mode) }));
-    state.quiz[mode] = { questions, index: 0, score: 0, picked: null, wrongList: [], review: Boolean(reviewWords), announced: -1 };
+    state.quiz[mode] = { questions, index: 0, score: 0, solved: false, tried: [], wrongList: [], review: Boolean(reviewWords), announced: -1 };
   }
 
   function renderQuiz() {
@@ -499,8 +500,8 @@
 
     const { word: w, choices } = q.questions[q.index];
     const total = q.questions.length;
-    const done = q.picked !== null;
-    const correct = q.picked === w.word;
+    const done = q.solved;
+    const missed = q.tried.length > 0; // 이 문제에서 한 번이라도 틀렸는지
     let prompt;
     if (mode === 'def') {
       prompt = `
@@ -517,22 +518,25 @@
     }
 
     // 아직 맞히지 못한 문제 수: 안 푼 문제 + 이번 복습에서 또 틀린 문제
-    const left = total - q.index - (done ? 1 : 0) + q.wrongList.length;
+    const left = total - q.index - (done || missed ? 1 : 0) + q.wrongList.length;
 
     view.innerHTML = `<section class="quiz">
       ${q.review ? `<p class="badge">오답 복습 중 · 남은 문제 ${left}개</p>` : ''}
-      <div class="status"><span>문제 ${q.index + 1} / ${total}</span><span>맞힌 개수 ${q.score}</span></div>
+      <div class="status"><span>문제 ${q.index + 1} / ${total}</span><span>한 번에 맞힌 개수 ${q.score}</span></div>
       <div class="bar"><div style="width:${(q.index + (done ? 1 : 0)) / total * 100}%"></div></div>
       ${prompt}
       <div class="choices">${choices.map((c, i) => {
-        const cls = !done ? '' : c === w.word ? ' right' : c === q.picked ? ' wrong' : '';
-        return `<button class="choice${cls}" lang="en" data-choice="${i}"${done ? ' disabled' : ''}>${esc(c)}</button>`;
+        const isWrong = q.tried.includes(c);
+        const cls = isWrong ? ' wrong' : done && c === w.word ? ' right' : '';
+        return `<button class="choice${cls}" lang="en" data-choice="${i}"${done || isWrong ? ' disabled' : ''}>${esc(c)}</button>`;
       }).join('')}</div>
       ${done ? `<div class="feedback" role="status">
-        <h3 class="${correct ? 'ok' : 'no'}">${correct ? '정답이에요!' : `아쉬워요. 정답은 <span lang="en">${esc(w.word)}</span>`}</h3>
+        <h3 class="ok">정답이에요!</h3>
         <p lang="en">${markWord(w.example, w.word)}</p>
         <div class="row">${sayButton(w.id, 'example', '예문 듣기')}${mode === 'cloze' ? speedToggle() : ''}
           <button class="btn primary next" data-action="next">${q.index + 1 < total ? '다음 문제' : '결과 보기'}</button></div>
+      </div>` : missed ? `<div class="feedback" role="status" tabindex="-1">
+        <h3 class="no">아쉬워요. 다른 단어를 골라 보세요!</h3>
       </div>` : ''}
     </section>`;
 
@@ -547,7 +551,7 @@
     const wrong = q.wrongList;
     view.innerHTML = wrong.length ? `<section class="quiz result">
       ${q.review ? `<p class="badge">오답 복습 중 · 남은 문제 ${wrong.length}개</p>` : ''}
-      <h2>${q.questions.length}문제 중 ${q.score}문제 정답</h2>
+      <h2>${q.questions.length}문제 중 ${q.score}문제를 한 번에 맞혔어요</h2>
       <p>틀린 문제를 다시 풀어 볼까요?</p>
       <ul class="review">${wrong.map(w => `<li><strong lang="en">${esc(w.word)}</strong>${sayButton(w.id, 'word', '단어 듣기')}</li>`).join('')}</ul>
       <div class="row">
@@ -565,16 +569,23 @@
 
   function answer(choiceIndex) {
     const q = state.quiz[state.tab];
-    if (q.picked !== null) return;
     const { word: w, choices } = q.questions[q.index];
-    q.picked = choices[choiceIndex];
-    const correct = q.picked === w.word;
-    if (correct) q.score++;
-    else q.wrongList.push(w);
+    const picked = choices[choiceIndex];
+    if (q.solved || q.tried.includes(picked)) return;
+    const correct = picked === w.word;
+    const firstTry = q.tried.length === 0;
+    if (correct) {
+      q.solved = true;
+      if (firstTry) q.score++;
+    } else { // 정답을 알려 주지 않고, 맞힐 때까지 다시 고르게 한다
+      q.tried.push(picked);
+      if (firstTry) q.wrongList.push(w);
+    }
     stopSpeech();
     if (state.tab === 'def') playEffect(correct ? 'right' : 'wrong');
     render();
-    focusOn('[data-action="next"]');
+    // 틀렸을 때 보기에 초점을 두면 테두리가 정답 힌트처럼 보이므로 안내 문구로 옮긴다
+    focusOn(correct ? '[data-action="next"]' : '.feedback');
     if (correct && state.tab === 'cloze') speak(w.example);
   }
 
@@ -613,7 +624,7 @@
       const mode = state.tab;
       const q = state.quiz[mode];
       stopSpeech();
-      if (d.action === 'next') { q.index++; q.picked = null; }
+      if (d.action === 'next') { q.index++; q.solved = false; q.tried = []; }
       else if (d.action === 'retry') newQuiz(mode, q.wrongList);
       else newQuiz(mode);
       render();
