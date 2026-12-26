@@ -3,6 +3,7 @@
     "id": 1,
     "section": "Aa",
     "word": "able",
+    "phonetic": "/ˈeɪ.bəl/",
     "ko_mean": "~할 수 있는, 능력 있는",
     "en_def": "Having the skill or power to do something.",
     "example": "Penny is able to skip. She can skip well."
@@ -11,6 +12,7 @@
     "id": 2,
     "section": "Aa",
     "word": "above",
+    "phonetic": "/əˈbʌv/",
     "ko_mean": "~보다 위에",
     "en_def": "In a higher place than something else.",
     "example": "The kite is above the roof. It is higher than the roof."
@@ -19,6 +21,7 @@
     "id": 3,
     "section": "Aa",
     "word": "accident",
+    "phonetic": "/ˈæk.sə.dənt/",
     "ko_mean": "사고, 우연한 일",
     "en_def": "Something bad that happens suddenly and is not planned.",
     "example": "Susan had an accident. She injured her knee."
@@ -27,6 +30,7 @@
     "id": 4,
     "section": "Aa",
     "word": "across",
+    "phonetic": "/əˈkrɔːs/",
     "ko_mean": "가로질러, 건너편에",
     "en_def": "From one side to the other side.",
     "example": "Grandmother and Grandfather are walking across the road."
@@ -35,6 +39,7 @@
     "id": 5,
     "section": "Aa",
     "word": "act",
+    "phonetic": "/ækt/",
     "ko_mean": "연기하다, 행동하다",
     "en_def": "To pretend to be someone else or play a part.",
     "example": "David acts like a pirate. He is acting."
@@ -43,6 +48,7 @@
     "id": 6,
     "section": "Aa",
     "word": "add",
+    "phonetic": "/æd/",
     "ko_mean": "더하다, 추가하다",
     "en_def": "To put one thing with another to make more.",
     "example": "Mother has two eggs. She adds one more."
@@ -51,6 +57,7 @@
     "id": 7,
     "section": "Aa",
     "word": "aeroplane",
+    "phonetic": "/ˈer.ə.pleɪn/",
     "ko_mean": "비행기",
     "en_def": "A flying vehicle with wings and engines.",
     "example": "An aeroplane flies high in the sky."
@@ -59,6 +66,7 @@
     "id": 8,
     "section": "Aa",
     "word": "afraid",
+    "phonetic": "/əˈfreɪd/",
     "ko_mean": "두려워하는, 무서워하는",
     "en_def": "Feeling scared or worried that something bad might happen.",
     "example": "Penny is afraid of spiders."
@@ -67,6 +75,7 @@
     "id": 9,
     "section": "Aa",
     "word": "afternoon",
+    "phonetic": "/ˌæf.tɚˈnuːn/",
     "ko_mean": "오후",
     "en_def": "The part of the day between noon and evening.",
     "example": "It is three o'clock in the afternoon. Father has his tea break."
@@ -75,6 +84,7 @@
     "id": 10,
     "section": "Aa",
     "word": "again",
+    "phonetic": "/əˈɡen/",
     "ko_mean": "다시, 한 번 더",
     "en_def": "One more time.",
     "example": "Uncle Jim paints the door one more time. He paints it again."
@@ -83,6 +93,7 @@
     "id": 11,
     "section": "Aa",
     "word": "age",
+    "phonetic": "/eɪdʒ/",
     "ko_mean": "나이, 연령",
     "en_def": "The number of years a person or thing has lived.",
     "example": "Susan is four years old. That is her age."
@@ -91,6 +102,7 @@
     "id": 12,
     "section": "Aa",
     "word": "agree",
+    "phonetic": "/əˈɡriː/",
     "ko_mean": "동의하다, 의견이 같다",
     "en_def": "To think the same way as someone else.",
     "example": "Eric and Jack have the same idea. They agree."
@@ -99,6 +111,7 @@
     "id": 13,
     "section": "Aa",
     "word": "ahead",
+    "phonetic": "/əˈhed/",
     "ko_mean": "앞에, 앞서서",
     "en_def": "In front of someone or something.",
     "example": "Mia races ahead of Susan. She is in front."
@@ -107,6 +120,7 @@
     "id": 14,
     "section": "Aa",
     "word": "alike",
+    "phonetic": "/əˈlaɪk/",
     "ko_mean": "비슷한, 닮은",
     "en_def": "Looking or acting almost the same.",
     "example": "The squares are alike. The circle and triangle are not alike."
@@ -115,6 +129,7 @@
     "id": 15,
     "section": "Aa",
     "word": "alive",
+    "phonetic": "/əˈlaɪv/",
     "ko_mean": "살아 있는",
     "en_def": "Living and not dead.",
     "example": "These are living things. They are alive."
@@ -123,6 +138,7 @@
     "id": 16,
     "section": "Aa",
     "word": "all",
+    "phonetic": "/ɔːl/",
     "ko_mean": "모두, 모든",
     "en_def": "Every single one in a group.",
     "example": "All these men are digging."
@@ -131,6 +147,7 @@
     "id": 17,
     "section": "Aa",
     "word": "allow",
+    "phonetic": "/əˈlaʊ/",
     "ko_mean": "허락하다",
     "en_def": "To let someone do something.",
     "example": "My mother allows me to play in the park with my friends."
@@ -139,6 +156,7 @@
     "id": 18,
     "section": "Aa",
     "word": "alone",
+    "phonetic": "/əˈloʊn/",
     "ko_mean": "혼자서, 홀로",
     "en_def": "By yourself with no other people around.",
     "example": "Puan Hasnah sits by herself. She is alone."
@@ -147,6 +165,7 @@
     "id": 19,
     "section": "Aa",
     "word": "along",
+    "phonetic": "/əˈlɔːŋ/",
     "ko_mean": "~을 따라서",
     "en_def": "Moving forward on a line, road, or edge.",
     "example": "The cat walks along the wall."
@@ -155,6 +174,7 @@
     "id": 20,
     "section": "Aa",
     "word": "always",
+    "phonetic": "/ˈɔːl.weɪz/",
     "ko_mean": "항상, 언제나",
     "en_def": "Every time, without ever missing.",
     "example": "Eric always brushes his teeth in the morning."
@@ -163,6 +183,7 @@
     "id": 21,
     "section": "Aa",
     "word": "ambulance",
+    "phonetic": "/ˈæm.bjə.ləns/",
     "ko_mean": "구급차",
     "en_def": "A special van that takes sick or hurt people to the hospital fast.",
     "example": "An ambulance takes people to the hospital."
@@ -171,6 +192,7 @@
     "id": 22,
     "section": "Aa",
     "word": "anchor",
+    "phonetic": "/ˈæŋ.kɚ/",
     "ko_mean": "닻",
     "en_def": "A heavy metal hook dropped into the water to keep a boat in one place.",
     "example": "The anchor stops the boat from moving. It is very heavy."
@@ -179,6 +201,7 @@
     "id": 23,
     "section": "Aa",
     "word": "angry",
+    "phonetic": "/ˈæŋ.ɡri/",
     "ko_mean": "화난",
     "en_def": "Feeling mad or upset when something goes wrong.",
     "example": "Uncle Jim is angry with Eric. Eric broke the window."
@@ -187,6 +210,7 @@
     "id": 24,
     "section": "Aa",
     "word": "ankle",
+    "phonetic": "/ˈæŋ.kəl/",
     "ko_mean": "발목",
     "en_def": "The joint that connects your foot to your leg.",
     "example": "Rahul has hurt his ankle."
@@ -195,6 +219,7 @@
     "id": 25,
     "section": "Aa",
     "word": "annoy",
+    "phonetic": "/əˈnɔɪ/",
     "ko_mean": "짜증 나게 하다, 귀찮게 하다",
     "en_def": "To bother someone and make them feel a little angry.",
     "example": "Rahul is annoying Penny. She is reading and he is making a lot of noise."
@@ -203,6 +228,7 @@
     "id": 26,
     "section": "Aa",
     "word": "answer",
+    "phonetic": "/ˈæn.sɚ/",
     "ko_mean": "대답하다, 정답",
     "en_def": "To reply when someone asks you a question.",
     "example": "Gita wants to answer the question. She knows the answer."
@@ -211,6 +237,7 @@
     "id": 27,
     "section": "Aa",
     "word": "aquarium",
+    "phonetic": "/əˈkwer.i.əm/",
     "ko_mean": "수족관, 어항",
     "en_def": "A glass tank filled with water where fish live.",
     "example": "Fish are kept in an aquarium."
@@ -219,6 +246,7 @@
     "id": 28,
     "section": "Aa",
     "word": "argue",
+    "phonetic": "/ˈɑːr.ɡjuː/",
     "ko_mean": "다투다, 말다툼하다",
     "en_def": "To talk angrily with someone because you do not agree.",
     "example": "Penny and Susan want the bicycle. They argue over it."
@@ -227,6 +255,7 @@
     "id": 29,
     "section": "Aa",
     "word": "arm",
+    "phonetic": "/ɑːrm/",
     "ko_mean": "팔",
     "en_def": "The part of your body between your shoulder and your hand.",
     "example": "Your hand is at the end of your arm. You have two arms."
@@ -235,6 +264,7 @@
     "id": 30,
     "section": "Aa",
     "word": "army",
+    "phonetic": "/ˈɑːr.mi/",
     "ko_mean": "군대, 육군",
     "en_def": "A very large group of soldiers trained to protect a country.",
     "example": "An army is a large group of soldiers."
@@ -243,6 +273,7 @@
     "id": 31,
     "section": "Aa",
     "word": "around",
+    "phonetic": "/əˈraʊnd/",
     "ko_mean": "~주위에, 둘레에",
     "en_def": "On all sides of something, like a circle.",
     "example": "There is a fence around the field."
@@ -251,6 +282,7 @@
     "id": 32,
     "section": "Aa",
     "word": "arrange",
+    "phonetic": "/əˈreɪndʒ/",
     "ko_mean": "정리하다, 배열하다, 꽃꽂이하다",
     "en_def": "To put things in a neat or pretty order.",
     "example": "Mother arranges the flowers in the vase."
@@ -259,6 +291,7 @@
     "id": 33,
     "section": "Aa",
     "word": "arrive",
+    "phonetic": "/əˈraɪv/",
     "ko_mean": "도착하다",
     "en_def": "To reach the place you were going to.",
     "example": "The train is coming. It arrives."
@@ -267,6 +300,7 @@
     "id": 34,
     "section": "Aa",
     "word": "arrow",
+    "phonetic": "/ˈær.oʊ/",
     "ko_mean": "화살",
     "en_def": "A thin, pointed stick shot from a bow.",
     "example": "Rahul is going to shoot his arrow at the target."
@@ -275,6 +309,7 @@
     "id": 35,
     "section": "Aa",
     "word": "artist",
+    "phonetic": "/ˈɑːr.tɪst/",
     "ko_mean": "화가, 예술가",
     "en_def": "A person who draws, paints, or makes art.",
     "example": "An artist draws or paints."
@@ -283,6 +318,7 @@
     "id": 36,
     "section": "Aa",
     "word": "ask",
+    "phonetic": "/æsk/",
     "ko_mean": "묻다, 요청하다",
     "en_def": "To say a question to get an answer or something you want.",
     "example": "David is asking his mother for a slice of cake."
@@ -291,6 +327,7 @@
     "id": 37,
     "section": "Aa",
     "word": "asleep",
+    "phonetic": "/əˈsliːp/",
     "ko_mean": "잠든",
     "en_def": "Sleeping with your eyes closed.",
     "example": "Alex's eyes are closed. He is asleep."
@@ -299,6 +336,7 @@
     "id": 38,
     "section": "Aa",
     "word": "assembly",
+    "phonetic": "/əˈsem.bli/",
     "ko_mean": "조회, 모임",
     "en_def": "A meeting where all students and teachers gather together at school.",
     "example": "The children are in the school assembly."
@@ -307,6 +345,7 @@
     "id": 39,
     "section": "Aa",
     "word": "astronaut",
+    "phonetic": "/ˈæs.trə.nɔːt/",
     "ko_mean": "우주비행사",
     "en_def": "A person trained to travel and work in a spacecraft in space.",
     "example": "An astronaut travels into space."
@@ -315,6 +354,7 @@
     "id": 40,
     "section": "Aa",
     "word": "atlas",
+    "phonetic": "/ˈæt.ləs/",
     "ko_mean": "지도책",
     "en_def": "A book filled with maps of the world.",
     "example": "Omar is looking at the map of Africa in his atlas."
@@ -323,6 +363,7 @@
     "id": 41,
     "section": "Aa",
     "word": "attention",
+    "phonetic": "/əˈten.ʃən/",
     "ko_mean": "주의, 집중",
     "en_def": "Looking and listening carefully to someone or something.",
     "example": "Rahul is not paying attention to Teacher Joyce. He is not listening to her."
@@ -331,6 +372,7 @@
     "id": 42,
     "section": "Aa",
     "word": "aunt",
+    "phonetic": "/ænt/",
     "ko_mean": "이모, 고모, 숙모",
     "en_def": "The sister of your father or mother.",
     "example": "Your aunt is the sister of your father or mother."
@@ -339,6 +381,7 @@
     "id": 43,
     "section": "Aa",
     "word": "awake",
+    "phonetic": "/əˈweɪk/",
     "ko_mean": "깨어 있는",
     "en_def": "Not sleeping; having your eyes open.",
     "example": "Alex's eyes are open. He is awake."
@@ -347,6 +390,7 @@
     "id": 44,
     "section": "Aa",
     "word": "away",
+    "phonetic": "/əˈweɪ/",
     "ko_mean": "떨어져, 멀리",
     "en_def": "Moving from one place to another place farther off.",
     "example": "Penny and Eric are leaving. They are going away from the house."
@@ -355,6 +399,7 @@
     "id": 45,
     "section": "Bb",
     "word": "baby",
+    "phonetic": "/ˈbeɪ.bi/",
     "ko_mean": "아기",
     "en_def": "A very young child who cannot walk or talk yet.",
     "example": "This baby drinks some milk."
@@ -363,6 +408,7 @@
     "id": 46,
     "section": "Bb",
     "word": "back",
+    "phonetic": "/bæk/",
     "ko_mean": "등, 뒤쪽",
     "en_def": "The rear part of your body from your neck to your waist.",
     "example": "Jack wears a football shirt with a number on his back."
@@ -371,6 +417,7 @@
     "id": 47,
     "section": "Bb",
     "word": "bad",
+    "phonetic": "/bæd/",
     "ko_mean": "나쁜, 상한",
     "en_def": "Not good, broken, or spoiled.",
     "example": "Omar's apple is not good. It is bad."
@@ -379,6 +426,7 @@
     "id": 48,
     "section": "Bb",
     "word": "badge",
+    "phonetic": "/bædʒ/",
     "ko_mean": "배지, 휘장",
     "en_def": "A small sign worn on clothes or a hat to show who you are or what group you belong to.",
     "example": "David has a badge on his cap."
@@ -387,6 +435,7 @@
     "id": 49,
     "section": "Bb",
     "word": "bag",
+    "phonetic": "/bæɡ/",
     "ko_mean": "가방",
     "en_def": "A container made of cloth, paper, or plastic used for carrying things.",
     "example": "You carry your school books in a bag."
@@ -395,6 +444,7 @@
     "id": 50,
     "section": "Bb",
     "word": "bake",
+    "phonetic": "/beɪk/",
     "ko_mean": "굽다",
     "en_def": "To cook food like bread or cake inside a hot oven.",
     "example": "Grandmother bakes cakes in an oven."
@@ -403,6 +453,7 @@
     "id": 51,
     "section": "Bb",
     "word": "balcony",
+    "phonetic": "/ˈbæl.kə.ni/",
     "ko_mean": "발코니, 베란다",
     "en_def": "A small platform with a railing built outside an upper window of a building.",
     "example": "This house has a balcony. David is standing on the balcony."
@@ -411,6 +462,7 @@
     "id": 52,
     "section": "Bb",
     "word": "ball",
+    "phonetic": "/bɔːl/",
     "ko_mean": "공",
     "en_def": "A round object used in games and sports.",
     "example": "Jack is kicking a ball."
@@ -419,6 +471,7 @@
     "id": 53,
     "section": "Bb",
     "word": "balloon",
+    "phonetic": "/bəˈluːn/",
     "ko_mean": "풍선",
     "en_def": "A thin rubber bag that gets big and round when you blow air into it.",
     "example": "Mia is blowing up a red balloon."
@@ -427,6 +480,7 @@
     "id": 54,
     "section": "Bb",
     "word": "bang",
+    "phonetic": "/bæŋ/",
     "ko_mean": "쾅 하는 소리, 쾅 치다",
     "en_def": "A sudden loud noise, or to hit something hard.",
     "example": "A bang is a loud noise. The fireworks explode with a bang. The carpenter bangs the nail in."
@@ -435,6 +489,7 @@
     "id": 55,
     "section": "Bb",
     "word": "bank",
+    "phonetic": "/bæŋk/",
     "ko_mean": "은행",
     "en_def": "A safe place where people keep their money.",
     "example": "A bank is a place to keep your money."
@@ -443,6 +498,7 @@
     "id": 56,
     "section": "Bb",
     "word": "barbecue",
+    "phonetic": "/ˈbɑːr.bə.kjuː/",
     "ko_mean": "바비큐, 야외 구이",
     "en_def": "Cooking food over an open fire outdoors.",
     "example": "Father is having a barbecue. He is barbecuing the chicken outside."
@@ -451,6 +507,7 @@
     "id": 57,
     "section": "Bb",
     "word": "bark",
+    "phonetic": "/bɑːrk/",
     "ko_mean": "짖는 소리, 짖다",
     "en_def": "The sharp, loud sound a dog, fox, or seal makes.",
     "example": "A bark is the noise an animal makes. Foxes, deer and seals bark."
@@ -459,6 +516,7 @@
     "id": 58,
     "section": "Bb",
     "word": "basket",
+    "phonetic": "/ˈbæs.kɪt/",
     "ko_mean": "바구니",
     "en_def": "A container made of woven strips or wire used to hold or carry things.",
     "example": "Father carries the shopping in a basket in the supermarket."
@@ -467,6 +525,7 @@
     "id": 59,
     "section": "Bb",
     "word": "bat",
+    "phonetic": "/bæt/",
     "ko_mean": "방망이, 배트",
     "en_def": "A shaped wooden or metal stick used to hit a ball in games.",
     "example": "Jack is hitting the ball with a bat."
@@ -475,6 +534,7 @@
     "id": 60,
     "section": "Bb",
     "word": "bath",
+    "phonetic": "/bæθ/",
     "ko_mean": "목욕, 욕조",
     "en_def": "Washing your whole body in a tub of water.",
     "example": "Eric washes himself in the bath. He has a bath."
@@ -483,6 +543,7 @@
     "id": 61,
     "section": "Bb",
     "word": "bathe",
+    "phonetic": "/beɪð/",
     "ko_mean": "물놀이하다, 목욕하다",
     "en_def": "To swim or wash yourself in the sea, a river, or a tub.",
     "example": "We like to bathe in the sea."
@@ -491,6 +552,7 @@
     "id": 62,
     "section": "Bb",
     "word": "bathroom",
+    "phonetic": "/ˈbæθ.ruːm/",
     "ko_mean": "욕실, 화장실",
     "en_def": "A room with a bathtub or shower, a sink, and a toilet.",
     "example": "The bathroom has a wash basin, a toilet and a bathtub."
@@ -499,6 +561,7 @@
     "id": 63,
     "section": "Bb",
     "word": "beach",
+    "phonetic": "/biːtʃ/",
     "ko_mean": "해변, 바닷가",
     "en_def": "An area of sand or pebbles beside the sea.",
     "example": "A beach is beside the sea."
@@ -507,6 +570,7 @@
     "id": 64,
     "section": "Bb",
     "word": "beak",
+    "phonetic": "/biːk/",
     "ko_mean": "부리",
     "en_def": "The hard, pointed mouth of a bird.",
     "example": "This bird has an orange beak."
@@ -515,6 +579,7 @@
     "id": 65,
     "section": "Bb",
     "word": "beard",
+    "phonetic": "/bɪrd/",
     "ko_mean": "턱수염",
     "en_def": "Hair that grows on a man's chin and cheeks.",
     "example": "This man has a beard."
@@ -523,6 +588,7 @@
     "id": 66,
     "section": "Bb",
     "word": "beat",
+    "phonetic": "/biːt/",
     "ko_mean": "두드리다, 치다",
     "en_def": "To hit something again and again to make a sound or rhythm.",
     "example": "The drummer is beating his drum."
@@ -531,6 +597,7 @@
     "id": 67,
     "section": "Bb",
     "word": "beautiful",
+    "phonetic": "/ˈbjuː.tə.fəl/",
     "ko_mean": "아름다운, 예쁜",
     "en_def": "Very pretty and nice to look at.",
     "example": "These flowers are beautiful. They look lovely."
@@ -539,6 +606,7 @@
     "id": 68,
     "section": "Bb",
     "word": "bed",
+    "phonetic": "/bed/",
     "ko_mean": "침대",
     "en_def": "A piece of furniture that you sleep on.",
     "example": "Omar is sleeping in his bed."
@@ -547,6 +615,7 @@
     "id": 69,
     "section": "Bb",
     "word": "bedroom",
+    "phonetic": "/ˈbed.ruːm/",
     "ko_mean": "침실",
     "en_def": "A room used for sleeping in.",
     "example": "Omar is in his bedroom reading."
@@ -555,6 +624,7 @@
     "id": 70,
     "section": "Bb",
     "word": "before",
+    "phonetic": "/bɪˈfɔːr/",
     "ko_mean": "~하기 전에",
     "en_def": "Earlier than a certain time or action.",
     "example": "David takes off his clothes before he gets into the bath."
@@ -563,6 +633,7 @@
     "id": 71,
     "section": "Bb",
     "word": "begin",
+    "phonetic": "/bɪˈɡɪn/",
     "ko_mean": "시작하다",
     "en_def": "To start doing something.",
     "example": "The concert will begin soon. We are waiting for it to start."
@@ -571,6 +642,7 @@
     "id": 72,
     "section": "Bb",
     "word": "behind",
+    "phonetic": "/bɪˈhaɪnd/",
     "ko_mean": "~의 뒤에",
     "en_def": "At the back of someone or something.",
     "example": "The children walk behind the teacher. The teacher is in front."
@@ -579,6 +651,7 @@
     "id": 73,
     "section": "Bb",
     "word": "bell",
+    "phonetic": "/bel/",
     "ko_mean": "종, 벨",
     "en_def": "A hollow metal object that makes a ringing sound when struck.",
     "example": "Mrs Nathan rings the bell to get the shopkeeper's attention."
@@ -587,6 +660,7 @@
     "id": 74,
     "section": "Bb",
     "word": "belong",
+    "phonetic": "/bɪˈlɔːŋ/",
     "ko_mean": "~의 소유이다, 속하다",
     "en_def": "To be owned by someone.",
     "example": "Puan Hasnah has a cat. It belongs to her."
@@ -595,6 +669,7 @@
     "id": 75,
     "section": "Bb",
     "word": "below",
+    "phonetic": "/bɪˈloʊ/",
     "ko_mean": "~의 아래에",
     "en_def": "In a lower place than something else.",
     "example": "I am high up. I can see people below me."
@@ -603,6 +678,7 @@
     "id": 76,
     "section": "Bb",
     "word": "belt",
+    "phonetic": "/belt/",
     "ko_mean": "벨트, 허리띠",
     "en_def": "A long strip of leather or cloth worn around your waist to hold up trousers.",
     "example": "Omar wears a belt on his trousers."
@@ -611,6 +687,7 @@
     "id": 77,
     "section": "Bb",
     "word": "bench",
+    "phonetic": "/bentʃ/",
     "ko_mean": "긴 의자, 벤치",
     "en_def": "A long seat for two or more people, often found in parks.",
     "example": "A bench is a long seat."
@@ -619,6 +696,7 @@
     "id": 78,
     "section": "Bb",
     "word": "between",
+    "phonetic": "/bɪˈtwiːn/",
     "ko_mean": "~의 사이에",
     "en_def": "In the space separating two people or things.",
     "example": "David is sitting between his father and mother."
@@ -627,6 +705,7 @@
     "id": 79,
     "section": "Bb",
     "word": "bicycle",
+    "phonetic": "/ˈbaɪ.sə.kəl/",
     "ko_mean": "자전거",
     "en_def": "A vehicle with two wheels that you ride by pushing pedals with your feet.",
     "example": "A bicycle has two wheels."
@@ -635,6 +714,7 @@
     "id": 80,
     "section": "Bb",
     "word": "big",
+    "phonetic": "/bɪɡ/",
     "ko_mean": "큰",
     "en_def": "Large in size.",
     "example": "An elephant is big. A mouse is not big."
@@ -643,6 +723,7 @@
     "id": 81,
     "section": "Bb",
     "word": "bird",
+    "phonetic": "/bɝːd/",
     "ko_mean": "새",
     "en_def": "An animal with feathers and wings that lays eggs.",
     "example": "A bird has feathers. Most birds fly."
@@ -651,6 +732,7 @@
     "id": 82,
     "section": "Bb",
     "word": "canary",
+    "phonetic": "/kəˈner.i/",
     "ko_mean": "카나리아",
     "en_def": "A small yellow songbird often kept as a pet.",
     "example": "The yellow canary sings a sweet song."
@@ -659,6 +741,7 @@
     "id": 83,
     "section": "Bb",
     "word": "cockerel",
+    "phonetic": "/ˈkɑː.kɚ.əl/",
     "ko_mean": "수탉",
     "en_def": "A young male chicken with bright feathers.",
     "example": "The cockerel crows early in the morning."
@@ -667,6 +750,7 @@
     "id": 84,
     "section": "Bb",
     "word": "crow",
+    "phonetic": "/kroʊ/",
     "ko_mean": "까마귀",
     "en_def": "A large black bird with a loud, harsh call.",
     "example": "A black crow is sitting on the branch."
@@ -675,6 +759,7 @@
     "id": 85,
     "section": "Bb",
     "word": "duck",
+    "phonetic": "/dʌk/",
     "ko_mean": "오리",
     "en_def": "A water bird with a flat bill and webbed feet for swimming.",
     "example": "The duck swims in the pond."
@@ -683,6 +768,7 @@
     "id": 86,
     "section": "Bb",
     "word": "eagle",
+    "phonetic": "/ˈiː.ɡəl/",
     "ko_mean": "독수리",
     "en_def": "A very large, strong bird with sharp eyesight that hunts.",
     "example": "The eagle spreads its wide wings."
@@ -691,6 +777,7 @@
     "id": 87,
     "section": "Bb",
     "word": "goose",
+    "phonetic": "/ɡuːs/",
     "ko_mean": "거위",
     "en_def": "A large water bird with a long neck, bigger than a duck.",
     "example": "The goose walks near the lake."
@@ -699,6 +786,7 @@
     "id": 88,
     "section": "Bb",
     "word": "hawk",
+    "phonetic": "/hɔːk/",
     "ko_mean": "매",
     "en_def": "A sharp-eyed hunting bird with curved claws and a hooked beak.",
     "example": "The hawk perches on a wooden post."
@@ -707,6 +795,7 @@
     "id": 89,
     "section": "Bb",
     "word": "hen",
+    "phonetic": "/hen/",
     "ko_mean": "암탉",
     "en_def": "A female chicken that lays eggs.",
     "example": "The hen lays eggs on the farm."
@@ -715,6 +804,7 @@
     "id": 90,
     "section": "Bb",
     "word": "owl",
+    "phonetic": "/aʊl/",
     "ko_mean": "올빼미, 부엉이",
     "en_def": "A bird with big round eyes that hunts at night.",
     "example": "The owl sits quietly on a tree branch."
@@ -723,6 +813,7 @@
     "id": 91,
     "section": "Bb",
     "word": "parrot",
+    "phonetic": "/ˈpær.ət/",
     "ko_mean": "앵무새",
     "en_def": "A brightly coloured tropical bird that can copy human speech.",
     "example": "The colourful parrot can talk."
@@ -731,6 +822,7 @@
     "id": 92,
     "section": "Bb",
     "word": "peacock",
+    "phonetic": "/ˈpiː.kɑːk/",
     "ko_mean": "공작",
     "en_def": "A large bird with very long, bright blue and green tail feathers.",
     "example": "The peacock has beautiful tail feathers."
@@ -739,6 +831,7 @@
     "id": 93,
     "section": "Bb",
     "word": "penguin",
+    "phonetic": "/ˈpeŋ.ɡwɪn/",
     "ko_mean": "펭귄",
     "en_def": "A black and white sea bird that cannot fly but swims very well.",
     "example": "A penguin is a bird that cannot fly."
@@ -747,6 +840,7 @@
     "id": 94,
     "section": "Bb",
     "word": "pigeon",
+    "phonetic": "/ˈpɪdʒ.ən/",
     "ko_mean": "비둘기",
     "en_def": "A plump grey bird often seen walking in city parks and streets.",
     "example": "The pigeon pecks at crumbs on the ground."
@@ -755,6 +849,7 @@
     "id": 95,
     "section": "Bb",
     "word": "quail",
+    "phonetic": "/kweɪl/",
     "ko_mean": "메추라기",
     "en_def": "A small, round brown bird with a short tail.",
     "example": "The small quail hides in the tall grass."
@@ -763,6 +858,7 @@
     "id": 96,
     "section": "Bb",
     "word": "seagull",
+    "phonetic": "/ˈsiː.ɡʌl/",
     "ko_mean": "갈매기",
     "en_def": "A white and grey sea bird with long wings that lives near the ocean.",
     "example": "The seagull flies over the beach."
@@ -771,6 +867,7 @@
     "id": 97,
     "section": "Bb",
     "word": "sparrow",
+    "phonetic": "/ˈspær.oʊ/",
     "ko_mean": "참새",
     "en_def": "A very small brown and grey bird seen almost everywhere.",
     "example": "A little sparrow hops on the fence."
@@ -779,6 +876,7 @@
     "id": 98,
     "section": "Bb",
     "word": "swallow",
+    "phonetic": "/ˈswɑː.loʊ/",
     "ko_mean": "제비",
     "en_def": "A small fast-flying bird with long pointed wings and a forked tail.",
     "example": "The swallow flies quickly through the air."
@@ -787,6 +885,7 @@
     "id": 99,
     "section": "Bb",
     "word": "swan",
+    "phonetic": "/swɑːn/",
     "ko_mean": "백조",
     "en_def": "A large graceful white water bird with a very long curved neck.",
     "example": "The white swan glides across the water."
@@ -795,6 +894,7 @@
     "id": 100,
     "section": "Bb",
     "word": "turkey",
+    "phonetic": "/ˈtɝː.ki/",
     "ko_mean": "칠면조",
     "en_def": "A large farm bird with a fan-shaped tail and bare head.",
     "example": "The turkey is a big bird on the farm."
@@ -803,6 +903,7 @@
     "id": 101,
     "section": "Bb",
     "word": "woodpecker",
+    "phonetic": "/ˈwʊdˌpek.ɚ/",
     "ko_mean": "딱따구리",
     "en_def": "A bird with a strong sharp beak that taps holes into tree trunks.",
     "example": "The woodpecker pecks at the tree trunk."
@@ -811,6 +912,7 @@
     "id": 102,
     "section": "Bb",
     "word": "birthday",
+    "phonetic": "/ˈbɝːθ.deɪ/",
     "ko_mean": "생일",
     "en_def": "The special day each year when you celebrate the day you were born.",
     "example": "It is my birthday today. Can you see how old I am?"
@@ -819,6 +921,7 @@
     "id": 103,
     "section": "Bb",
     "word": "biscuit",
+    "phonetic": "/ˈbɪs.kɪt/",
     "ko_mean": "비스킷, 과자",
     "en_def": "A small, flat, crisp sweet cake or cookie.",
     "example": "Mia is taking a biscuit from the plate."
@@ -827,6 +930,7 @@
     "id": 104,
     "section": "Bb",
     "word": "black",
+    "phonetic": "/blæk/",
     "ko_mean": "검은색, 검은",
     "en_def": "The darkest colour, like the night sky without stars.",
     "example": "The black cat is chasing the black bird."
@@ -835,6 +939,7 @@
     "id": 105,
     "section": "Bb",
     "word": "blank",
+    "phonetic": "/blæŋk/",
     "ko_mean": "빈, 아무것도 쓰이지 않은",
     "en_def": "Empty, with nothing written or drawn on it.",
     "example": "This paper is blank. There is no writing on it."
@@ -843,6 +948,7 @@
     "id": 106,
     "section": "Bb",
     "word": "blanket",
+    "phonetic": "/ˈblæŋ.kɪt/",
     "ko_mean": "담요",
     "en_def": "A large warm cover put on a bed.",
     "example": "We put a blanket on the bed to keep warm."
@@ -851,6 +957,7 @@
     "id": 107,
     "section": "Bb",
     "word": "block",
+    "phonetic": "/blɑːk/",
     "ko_mean": "블록, 쌓기나무",
     "en_def": "A solid piece of wood or plastic used as a toy for building.",
     "example": "Gita is building a tower with blocks."
@@ -859,6 +966,7 @@
     "id": 108,
     "section": "Bb",
     "word": "blouse",
+    "phonetic": "/blaʊs/",
     "ko_mean": "블라우스",
     "en_def": "A light shirt worn by girls or women.",
     "example": "Susan does not like her mother's blouse."
@@ -867,6 +975,7 @@
     "id": 109,
     "section": "Bb",
     "word": "blow",
+    "phonetic": "/bloʊ/",
     "ko_mean": "불다, 입김",
     "en_def": "To push air out of your mouth, or when wind moves.",
     "example": "David is blowing out the candles. He is giving a big blow."
@@ -875,6 +984,7 @@
     "id": 110,
     "section": "Bb",
     "word": "blue",
+    "phonetic": "/bluː/",
     "ko_mean": "파란색, 파란",
     "en_def": "The colour of a clear sky on a sunny day.",
     "example": "Mr Nathan drives a blue car."
@@ -883,6 +993,7 @@
     "id": 111,
     "section": "Bb",
     "word": "boat",
+    "phonetic": "/boʊt/",
     "ko_mean": "배, 보트",
     "en_def": "A small vehicle that travels on water.",
     "example": "A boat floats on the river."
@@ -891,6 +1002,7 @@
     "id": 112,
     "section": "Bb",
     "word": "body",
+    "phonetic": "/ˈbɑː.di/",
     "ko_mean": "몸, 신체",
     "en_def": "The whole physical structure of a person or animal.",
     "example": "You should take care of your body."
@@ -899,6 +1011,7 @@
     "id": 113,
     "section": "Bb",
     "word": "bone",
+    "phonetic": "/boʊn/",
     "ko_mean": "뼈",
     "en_def": "One of the hard white parts inside your body that form your skeleton.",
     "example": "A bone is hard. The lion is chewing on a bone."
@@ -907,6 +1020,7 @@
     "id": 114,
     "section": "Bb",
     "word": "book",
+    "phonetic": "/bʊk/",
     "ko_mean": "책",
     "en_def": "Pages of paper fastened together inside a cover for reading.",
     "example": "Father is reading a book to me."
@@ -915,6 +1029,7 @@
     "id": 115,
     "section": "Bb",
     "word": "borrow",
+    "phonetic": "/ˈbɑːr.oʊ/",
     "ko_mean": "빌리다",
     "en_def": "To take and use something that belongs to someone else and return it later.",
     "example": "I borrow a pen from my sister. I will return it later."
@@ -923,6 +1038,7 @@
     "id": 116,
     "section": "Bb",
     "word": "bottle",
+    "phonetic": "/ˈbɑː.təl/",
     "ko_mean": "병",
     "en_def": "A tall container with a narrow neck used for holding liquids.",
     "example": "Jack is pouring water from the bottle."
@@ -931,6 +1047,7 @@
     "id": 117,
     "section": "Bb",
     "word": "bottom",
+    "phonetic": "/ˈbɑː.təm/",
     "ko_mean": "맨 아래, 바닥",
     "en_def": "The lowest part of something.",
     "example": "The cat is at the top of the ladder. Eric is at the bottom."
@@ -939,6 +1056,7 @@
     "id": 118,
     "section": "Bb",
     "word": "bow",
+    "phonetic": "/boʊ/, /baʊ/",
     "ko_mean": "리본 / 허리 숙여 인사하다",
     "en_def": "A ribbon tied with two loops, or bending your head and body forward to greet.",
     "example": "Mia has a bow in her hair. The children bow to the audience at the end of the concert."
@@ -947,6 +1065,7 @@
     "id": 119,
     "section": "Bb",
     "word": "bowl",
+    "phonetic": "/boʊl/",
     "ko_mean": "그릇, 사발",
     "en_def": "A deep round dish used for soup, rice, or cereal.",
     "example": "Rahul has some soup in his bowl."
@@ -955,6 +1074,7 @@
     "id": 120,
     "section": "Bb",
     "word": "box",
+    "phonetic": "/bɑːks/",
     "ko_mean": "상자",
     "en_def": "A container with flat sides and a lid used for keeping things.",
     "example": "These new shoes are in the box."
@@ -963,6 +1083,7 @@
     "id": 121,
     "section": "Bb",
     "word": "boy",
+    "phonetic": "/bɔɪ/",
     "ko_mean": "소년, 남자아이",
     "en_def": "A male child.",
     "example": "These boys are playing football."
@@ -971,6 +1092,7 @@
     "id": 122,
     "section": "Bb",
     "word": "branch",
+    "phonetic": "/bræntʃ/",
     "ko_mean": "나뭇가지",
     "en_def": "A woody part of a tree that grows out from the main trunk.",
     "example": "A branch is part of a tree. Branches grow from the trunk."
@@ -979,6 +1101,7 @@
     "id": 123,
     "section": "Bb",
     "word": "bread",
+    "phonetic": "/bred/",
     "ko_mean": "빵",
     "en_def": "A common food made by baking dough of flour and water.",
     "example": "The shop sells lots of bread. Bread is made of flour."
@@ -987,6 +1110,7 @@
     "id": 124,
     "section": "Bb",
     "word": "break",
+    "phonetic": "/breɪk/",
     "ko_mean": "깨뜨리다, 부서지다",
     "en_def": "To separate into pieces by dropping or hitting.",
     "example": "Glass can break when you drop it. Mia broke the glass."
@@ -995,6 +1119,7 @@
     "id": 125,
     "section": "Bb",
     "word": "breakfast",
+    "phonetic": "/ˈbrek.fəst/",
     "ko_mean": "아침 식사",
     "en_def": "The first meal you eat in the morning.",
     "example": "We eat breakfast in the morning."
@@ -1003,6 +1128,7 @@
     "id": 126,
     "section": "Bb",
     "word": "breathe",
+    "phonetic": "/briːð/",
     "ko_mean": "숨쉬다, 호흡하다",
     "en_def": "To take air into your lungs and let it out again.",
     "example": "Omar breathes in and out through his nose."
@@ -1011,6 +1137,7 @@
     "id": 127,
     "section": "Bb",
     "word": "brick",
+    "phonetic": "/brɪk/",
     "ko_mean": "벽돌",
     "en_def": "A hard rectangular block of baked clay used for building walls.",
     "example": "The man is building a wall with bricks."
@@ -1019,6 +1146,7 @@
     "id": 128,
     "section": "Bb",
     "word": "bridge",
+    "phonetic": "/brɪdʒ/",
     "ko_mean": "다리",
     "en_def": "A structure built over a river or road so people and cars can cross.",
     "example": "Uncle Jim is crossing the bridge. The bridge is over a river."
@@ -1027,6 +1155,7 @@
     "id": 129,
     "section": "Bb",
     "word": "bring",
+    "phonetic": "/brɪŋ/",
     "ko_mean": "가져오다, 데려오다",
     "en_def": "To carry something or someone to the place where you are.",
     "example": "Mother brings the food to the table."
@@ -1035,6 +1164,7 @@
     "id": 130,
     "section": "Bb",
     "word": "broom",
+    "phonetic": "/bruːm/",
     "ko_mean": "빗자루",
     "en_def": "A brush with a long handle used for sweeping floors.",
     "example": "Puan Hasnah sweeps the floor with a broom."
@@ -1043,6 +1173,7 @@
     "id": 131,
     "section": "Bb",
     "word": "brown",
+    "phonetic": "/braʊn/",
     "ko_mean": "갈색, 갈색의",
     "en_def": "The colour of soil, chocolate, or tree bark.",
     "example": "Eric is wearing a brown shirt and brown trousers."
@@ -1051,6 +1182,7 @@
     "id": 132,
     "section": "Bb",
     "word": "brush",
+    "phonetic": "/brʌʃ/",
     "ko_mean": "빗, 솔 / 빗질하다",
     "en_def": "A tool with stiff hairs used for tidying hair or cleaning, or to use it.",
     "example": "Susan brushes her hair. Mother scrubs the floor with a brush."
@@ -1059,6 +1191,7 @@
     "id": 133,
     "section": "Bb",
     "word": "bubble",
+    "phonetic": "/ˈbʌb.əl/",
     "ko_mean": "비눗방울, 거품",
     "en_def": "A thin, round ball of soap and water filled with air.",
     "example": "A bubble is round and filled with air. It is fun to blow bubbles."
@@ -1067,6 +1200,7 @@
     "id": 134,
     "section": "Bb",
     "word": "bucket",
+    "phonetic": "/ˈbʌk.ɪt/",
     "ko_mean": "양동이",
     "en_def": "A round open container with a handle used for carrying water or grain.",
     "example": "The farmer carries grain in a bucket."
@@ -1075,6 +1209,7 @@
     "id": 135,
     "section": "Bb",
     "word": "build",
+    "phonetic": "/bɪld/",
     "ko_mean": "짓다, 만들다",
     "en_def": "To make something by putting parts or materials together.",
     "example": "We build a house with our blocks."
@@ -1083,6 +1218,7 @@
     "id": 136,
     "section": "Bb",
     "word": "building",
+    "phonetic": "/ˈbɪl.dɪŋ/",
     "ko_mean": "건물",
     "en_def": "A structure with walls and a roof, such as a house or school.",
     "example": "Here are some buildings."
@@ -1091,6 +1227,7 @@
     "id": 137,
     "section": "Bb",
     "word": "cinema",
+    "phonetic": "/ˈsɪn.ə.mə/",
     "ko_mean": "영화관",
     "en_def": "A building where people go to watch movies on a big screen.",
     "example": "We watch movies at the cinema."
@@ -1099,6 +1236,7 @@
     "id": 138,
     "section": "Bb",
     "word": "fire station",
+    "phonetic": "/ˈfaɪr ˌsteɪ.ʃən/",
     "ko_mean": "소방서",
     "en_def": "A building where firefighters stay and fire engines are kept.",
     "example": "Red fire engines park inside the fire station."
@@ -1107,6 +1245,7 @@
     "id": 139,
     "section": "Bb",
     "word": "school",
+    "phonetic": "/skuːl/",
     "ko_mean": "학교",
     "en_def": "A place where children go to learn from teachers.",
     "example": "Children go to school to study and play."
@@ -1115,6 +1254,7 @@
     "id": 140,
     "section": "Bb",
     "word": "shop",
+    "phonetic": "/ʃɑːp/",
     "ko_mean": "가게, 상점",
     "en_def": "A building or room where things are sold.",
     "example": "We can buy toys and furniture at a shop."
@@ -1123,6 +1263,7 @@
     "id": 141,
     "section": "Bb",
     "word": "house",
+    "phonetic": "/haʊs/",
     "ko_mean": "집, 주택",
     "en_def": "A building made for a family to live in.",
     "example": "A family lives together in a house."
@@ -1131,6 +1272,7 @@
     "id": 142,
     "section": "Bb",
     "word": "factory",
+    "phonetic": "/ˈfæk.tɚ.i/",
     "ko_mean": "공장",
     "en_def": "A large building where machines are used to make goods.",
     "example": "Many workers and machines make things in a factory."
@@ -1139,6 +1281,7 @@
     "id": 143,
     "section": "Bb",
     "word": "bun",
+    "phonetic": "/bʌn/",
     "ko_mean": "작고 둥근 빵",
     "en_def": "A small round bread roll that can be sweet or savoury.",
     "example": "Susan is eating a bun. Buns can be sweet or savoury."
@@ -1147,6 +1290,7 @@
     "id": 144,
     "section": "Bb",
     "word": "burn",
+    "phonetic": "/bɝːn/",
     "ko_mean": "타다, 불타다",
     "en_def": "To be on fire and give off heat and light.",
     "example": "The wood burns on the fire."
@@ -1155,6 +1299,7 @@
     "id": 145,
     "section": "Bb",
     "word": "bus",
+    "phonetic": "/bʌs/",
     "ko_mean": "버스",
     "en_def": "A large road vehicle that carries many passengers.",
     "example": "Mrs Nathan wants to catch the bus. A bus can carry many people."
@@ -1163,6 +1308,7 @@
     "id": 146,
     "section": "Bb",
     "word": "bus stop",
+    "phonetic": "/ˈbʌs ˌstɑːp/",
     "ko_mean": "버스 정류장",
     "en_def": "A marked place by the road where buses stop for people to get on and off.",
     "example": "People get on and off at the bus stop."
@@ -1171,6 +1317,7 @@
     "id": 147,
     "section": "Bb",
     "word": "busy",
+    "phonetic": "/ˈbɪz.i/",
     "ko_mean": "바쁜",
     "en_def": "Having a lot of work or things to do.",
     "example": "Puan Hasnah has a lot of work to do. She is busy."
@@ -1179,6 +1326,7 @@
     "id": 148,
     "section": "Bb",
     "word": "butcher",
+    "phonetic": "/ˈbʊtʃ.ɚ/",
     "ko_mean": "정육점 주인, 정육점",
     "en_def": "A person or shop that prepares and sells meat.",
     "example": "Mother goes to the butcher to buy meat."
@@ -1187,6 +1335,7 @@
     "id": 149,
     "section": "Bb",
     "word": "butter",
+    "phonetic": "/ˈbʌt.ɚ/",
     "ko_mean": "버터",
     "en_def": "A soft yellow food made from cream that you spread on bread.",
     "example": "Omar spreads butter on the bread."
@@ -1195,6 +1344,7 @@
     "id": 150,
     "section": "Bb",
     "word": "button",
+    "phonetic": "/ˈbʌt.ən/",
     "ko_mean": "단추 / 단추를 잠그다",
     "en_def": "A small round fastener sewn onto clothes, or to fasten clothes with it.",
     "example": "Rahul has five buttons on his shirt. He can button them himself."
@@ -1203,6 +1353,7 @@
     "id": 151,
     "section": "Bb",
     "word": "buy",
+    "phonetic": "/baɪ/",
     "ko_mean": "사다, 구매하다",
     "en_def": "To get something by paying money for it.",
     "example": "Penny is buying some bread. She is paying for the bread with money."
@@ -1211,6 +1362,7 @@
     "id": 152,
     "section": "Cc",
     "word": "cage",
+    "phonetic": "/keɪdʒ/",
     "ko_mean": "새장, 우리",
     "en_def": "A box made of wires or bars for keeping birds or small animals.",
     "example": "The hamster is running on the wheel in its cage."
@@ -1219,6 +1371,7 @@
     "id": 153,
     "section": "Cc",
     "word": "cake",
+    "phonetic": "/keɪk/",
     "ko_mean": "케이크",
     "en_def": "A sweet baked food made from flour, sugar, eggs, and butter.",
     "example": "There are many different kinds of cake."

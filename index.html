@@ -97,7 +97,9 @@
     content-visibility: auto;
     contain-intrinsic-size: auto 380px;
   }
-  .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+  .card-top { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+  .word-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+  .phonetic { color: var(--navy-soft); font-size: 18px; font-family: "Segoe UI", "Lucida Sans Unicode", "Noto Sans", Arial, sans-serif; }
   .card h2 { margin: 0; font-size: 32px; line-height: 1.2; }
   .with-icon { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
   .with-icon p { margin: 0; padding-top: 7px; }
@@ -316,7 +318,7 @@
   const speakQuizDef = w => speak(blankWord(w.en_def, w.word).replace(/_+/g, 'blank'));
 
   const speedToggle = () => `<span class="speed" role="group" aria-label="읽기 속도">${
-    [1, 0.8].map(r => `<button data-rate="${r}" aria-pressed="${state.rate === r}">${r.toFixed(1)}x</button>`).join('')
+    [1, 0.8, 0.5].map(r => `<button data-rate="${r}" aria-pressed="${state.rate === r}">${r.toFixed(1)}x</button>`).join('')
   }</span>`;
 
   const sayButton = (id, kind, label) =>
@@ -345,7 +347,10 @@
     const words = pool();
     view.innerHTML = `<p class="count">단어 ${words.length}개</p><div class="grid">${words.map(w => `
       <article class="card">
-        <div class="card-top"><h2 lang="en">${esc(w.word)}</h2>${sayButton(w.id, 'word', '단어 듣기')}</div>
+        <div class="card-top">
+          <div class="word-line"><h2 lang="en">${esc(w.word)}</h2>${w.phonetic ? `<span class="phonetic" lang="en-fonipa">${esc(w.phonetic)}</span>` : ''}</div>
+          ${sayButton(w.id, 'word', '단어 듣기')}
+        </div>
         <div class="with-icon"><p class="def" lang="en">${esc(w.en_def)}</p>${sayIcon(w.id, 'def', '영영풀이 듣기')}</div>
         ${meaningToggle(w)}
         <div class="example">
@@ -480,6 +485,7 @@
     } else if (d.rate) {
       state.rate = Number(d.rate);
       document.querySelectorAll('[data-rate]').forEach(x => x.setAttribute('aria-pressed', Number(x.dataset.rate) === state.rate));
+      if (synth && synth.speaking && currentUtterance) speak(currentUtterance.text); // 읽는 중이면 새 속도로 처음부터 다시 읽는다
     } else if (d.say) {
       const w = state.words.find(x => String(x.id) === d.id);
       if (d.say === 'quizDef') speakQuizDef(w);
