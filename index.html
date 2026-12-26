@@ -296,13 +296,59 @@
     return parts ? parts.map((p, i) => i % 2 ? '______' : p).join('') : text;
   }
 
+  /* ---------- 효과음 (Web Audio API) ---------- */
+  const SOUND_GAP = 120;   // 효과음이 끝나고 음성이 시작되기까지의 간격(ms)
+  const EFFECTS = {
+    // 도-미-솔 상승 차임벨, 약 0.3초
+    right: { type: 'sine', volume: 0.22, length: 0.32, notes: [[523.25, 0], [659.25, 0.07], [783.99, 0.14]] },
+    // 부드럽게 내려가는 낮은 두 음, 약 0.25초
+    wrong: { type: 'triangle', volume: 0.13, length: 0.25, notes: [[329.63, 0], [261.63, 0.1]] }
+  };
+  let audioCtx = null;
+  let effectEndsAt = 0;
+
+  // 모바일은 사용자가 화면을 눌렀을 때만 소리를 켤 수 있어, 누를 때마다 상태를 확인한다
+  function unlockAudio() {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
+    if (!audioCtx) audioCtx = new Ctx();
+    if (audioCtx.state !== 'running') audioCtx.resume().catch(() => {});
+  }
+
+  function playEffect(name) {
+    if (!audioCtx) return;
+    const { type, volume, length, notes } = EFFECTS[name];
+    const start = audioCtx.currentTime + 0.01;
+    const end = start + length;
+    for (const [frequency, delay] of notes) {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.value = frequency;
+      // 짧게 커졌다가 서서히 작아져야 '틱' 하는 잡음이 없다
+      gain.gain.setValueAtTime(0.0001, start + delay);
+      gain.gain.exponentialRampToValueAtTime(volume, start + delay + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.0001, end);
+      osc.connect(gain).connect(audioCtx.destination);
+      osc.start(start + delay);
+      osc.stop(end);
+    }
+    effectEndsAt = performance.now() + length * 1000 + SOUND_GAP;
+  }
+
   /* ---------- 음성 ---------- */
   const synth = window.speechSynthesis;
+  let speechTimer = 0;
   let currentUtterance = null; // 재생 중 가비지 컬렉션으로 끊기는 것을 막는다
 
   function speak(text) {
     if (!synth) return;
-    synth.cancel();
+    stopSpeech();
+    const wait = effectEndsAt - performance.now();
+    if (wait > 0) { // 효과음과 겹치지 않게 끝난 뒤에 읽는다
+      speechTimer = setTimeout(() => speak(text), wait);
+      return;
+    }
     const u = new SpeechSynthesisUtterance(text);
     const voices = synth.getVoices().filter(v => /^en/i.test(v.lang));
     const voice = voices.find(v => /^en[-_]US/i.test(v.lang)) || voices[0];
@@ -312,7 +358,10 @@
     currentUtterance = u;
     synth.speak(u);
   }
-  const stopSpeech = () => synth && synth.cancel();
+  function stopSpeech() {
+    clearTimeout(speechTimer);
+    if (synth) synth.cancel();
+  }
 
   // 풀이에 정답 단어가 들어 있으면 가리고 읽는다
   const speakQuizDef = w => speak(blankWord(w.en_def, w.word).replace(/_+/g, 'blank'));
@@ -462,6 +511,7 @@
     if (correct) q.score++;
     else q.missed.push(w);
     stopSpeech();
+    if (state.tab === 'def') playEffect(correct ? 'right' : 'wrong');
     render();
     focusOn('[data-action="next"]');
     if (correct && state.tab === 'cloze') speak(w.example);
@@ -472,6 +522,7 @@
     const b = e.target.closest('button');
     if (!b || !state.words.length) return;
     const d = b.dataset;
+    unlockAudio();
 
     if (d.tab) {
       stopSpeech();
