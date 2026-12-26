@@ -523,7 +523,7 @@
       const score = doneSets[doneKey(mode, set)];
       const done = score !== undefined;
       return `<button class="set${done ? ' done' : ''}" data-set="${i}">
-        <strong>${i + 1}세트</strong>
+        <strong lang="en">Set ${i + 1}</strong>
         <span lang="en">${esc(set[0].word)}${set.length > 1 ? ` ~ ${esc(set[set.length - 1].word)}` : ''}</span>
         <span class="set-state">${done ? `완료 · 한 번에 ${score}/${set.length}` : `${set.length}문제`}</span>
       </button>`;
@@ -586,7 +586,7 @@
     }
   }
 
-  const setHead = q => `<div class="set-head"><strong>${q.setIndex + 1}세트</strong><button class="btn" data-action="sets">세트 목록</button></div>`;
+  const setHead = q => `<div class="set-head"><strong lang="en">Set ${q.setIndex + 1}</strong><button class="btn" data-action="sets">세트 목록</button></div>`;
 
   function renderResult(q) {
     const wrong = q.wrongList;
@@ -606,7 +606,7 @@
       <h2>축하해요!</h2>
       <p>${q.review ? '틀린 문제까지 모두 맞혔어요. 정말 잘했어요!' : `${q.questions.length}문제를 한 번에 모두 맞혔어요. 정말 잘했어요!`}</p>
       <div class="row">
-        ${hasNext ? `<button class="btn primary" data-action="nextset">다음 세트 풀기 (${q.setIndex + 2}세트)</button>` : ''}
+        ${hasNext ? `<button class="btn primary" data-action="nextset">다음 세트 풀기 (Set ${q.setIndex + 2})</button>` : ''}
         <button class="btn${hasNext ? '' : ' primary'}" data-action="restart">처음부터 다시 풀기</button>
       </div>
     </section>`;
