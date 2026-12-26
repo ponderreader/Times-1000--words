@@ -1375,5 +1375,1067 @@
     "ko_mean": "케이크",
     "en_def": "A sweet baked food made from flour, sugar, eggs, and butter.",
     "example": "There are many different kinds of cake."
+  },
+  {
+    "id": 154,
+    "section": "Cc",
+    "word": "calendar",
+    "phonetic": "/ˈkæl.ən.dər/",
+    "ko_mean": "달력",
+    "en_def": "a chart or pages showing the days, weeks, and months of a year",
+    "example": "We look at the calendar to find the date."
+  },
+  {
+    "id": 155,
+    "section": "Cc",
+    "word": "calf",
+    "phonetic": "/kæf/",
+    "ko_mean": "송아지",
+    "en_def": "a young cow or bull",
+    "example": "A calf is a young cow."
+  },
+  {
+    "id": 156,
+    "section": "Cc",
+    "word": "call",
+    "phonetic": "/kɔːl/",
+    "ko_mean": "부르다, 외치다",
+    "en_def": "to shout or speak loudly to get someone's attention",
+    "example": "Susan is calling to her friend."
+  },
+  {
+    "id": 157,
+    "section": "Cc",
+    "word": "camera",
+    "phonetic": "/ˈkæm.rə/",
+    "ko_mean": "카메라, 사진기",
+    "en_def": "a machine used for taking photographs or making videos",
+    "example": "We take photographs with a camera."
+  },
+  {
+    "id": 158,
+    "section": "Cc",
+    "word": "camp",
+    "phonetic": "/kæmp/",
+    "ko_mean": "야영지, 캠프; 캠핑하다",
+    "en_def": "a place where people stay in tents for a short time outdoors",
+    "example": "The boys are camping here. There are two tents in this camp."
+  },
+  {
+    "id": 159,
+    "section": "Cc",
+    "word": "can",
+    "phonetic": "/kæn/",
+    "ko_mean": "~할 수 있다",
+    "en_def": "to be able to do something or know how to do it",
+    "example": "I know how to swim. I can swim."
+  },
+  {
+    "id": 160,
+    "section": "Cc",
+    "word": "candle",
+    "phonetic": "/ˈkæn.dəl/",
+    "ko_mean": "양초",
+    "en_def": "a stick of wax with a string inside that burns to give light",
+    "example": "There is only one candle on the cake."
+  },
+  {
+    "id": 161,
+    "section": "Cc",
+    "word": "canteen",
+    "phonetic": "/kænˈtiːn/",
+    "ko_mean": "구내식당, 매점",
+    "en_def": "a place in a school or workplace where food and drinks are sold",
+    "example": "We buy food and drink at the school canteen."
+  },
+  {
+    "id": 162,
+    "section": "Cc",
+    "word": "cap",
+    "phonetic": "/kæp/",
+    "ko_mean": "모자(챙이 있는 모자)",
+    "en_def": "a soft flat hat with a curved part at the front",
+    "example": "Do you like my new cap?"
+  },
+  {
+    "id": 163,
+    "section": "Cc",
+    "word": "car",
+    "phonetic": "/kɑːr/",
+    "ko_mean": "자동차",
+    "en_def": "a road vehicle with four wheels and an engine that carries people",
+    "example": "Father wants to buy an electric car."
+  },
+  {
+    "id": 164,
+    "section": "Cc",
+    "word": "card",
+    "phonetic": "/kɑːrd/",
+    "ko_mean": "카드",
+    "en_def": "a piece of thick paper with a picture and a message sent on special days",
+    "example": "Susan gives me a card on my birthday."
+  },
+  {
+    "id": 165,
+    "section": "Cc",
+    "word": "careful",
+    "phonetic": "/ˈker.fəl/",
+    "ko_mean": "조심성 있는, 주의 깊은",
+    "en_def": "thinking about what you are doing so you do not make mistakes or get hurt",
+    "example": "Mia is careful. She will not drop the tray."
+  },
+  {
+    "id": 166,
+    "section": "Cc",
+    "word": "careless",
+    "phonetic": "/ˈker.ləs/",
+    "ko_mean": "부주의한, 조심성 없는",
+    "en_def": "not paying enough attention, which causes mistakes or accidents",
+    "example": "Jack is careless. He has dropped the plates."
+  },
+  {
+    "id": 167,
+    "section": "Cc",
+    "word": "carpenter",
+    "phonetic": "/ˈkɑːr.pən.tər/",
+    "ko_mean": "목수",
+    "en_def": "a person whose job is making and fixing wooden objects and buildings",
+    "example": "A carpenter makes things out of wood."
+  },
+  {
+    "id": 168,
+    "section": "Cc",
+    "word": "carpet",
+    "phonetic": "/ˈkɑːr.pɪt/",
+    "ko_mean": "카펫, 양탄자",
+    "en_def": "a thick heavy woven covering for a floor",
+    "example": "A carpet is used to cover the floor."
+  },
+  {
+    "id": 169,
+    "section": "Cc",
+    "word": "carry",
+    "phonetic": "/ˈkær.i/",
+    "ko_mean": "나르다, 들고 가다",
+    "en_def": "to hold something or someone in your hands or arms and take them somewhere",
+    "example": "Susan is carrying the cat to the basket."
+  },
+  {
+    "id": 170,
+    "section": "Cc",
+    "word": "cart",
+    "phonetic": "/kɑːrt/",
+    "ko_mean": "수레, 마차",
+    "en_def": "an open vehicle with wheels that is pulled by a horse or pushed by a person",
+    "example": "The horse is pulling a cart along the road."
+  },
+  {
+    "id": 171,
+    "section": "Cc",
+    "word": "cartoon",
+    "phonetic": "/kɑːrˈtuːn/",
+    "ko_mean": "만화, 만화 영화",
+    "en_def": "a funny drawing or a television show made with moving drawings",
+    "example": "David likes to watch cartoons on television. Cartoons make him laugh."
+  },
+  {
+    "id": 172,
+    "section": "Cc",
+    "word": "catch",
+    "phonetic": "/kætʃ/",
+    "ko_mean": "잡다, 받다",
+    "en_def": "to grab and hold something that is moving through the air",
+    "example": "Gita throws the ball. Jack tries to catch it."
+  },
+  {
+    "id": 173,
+    "section": "Cc",
+    "word": "caterpillar",
+    "phonetic": "/ˈkæt.ər.pɪl.ər/",
+    "ko_mean": "애벌레",
+    "en_def": "a small worm-like creature with many legs that grows into a butterfly or moth",
+    "example": "A caterpillar has six legs. It will turn into a butterfly."
+  },
+  {
+    "id": 174,
+    "section": "Cc",
+    "word": "cave",
+    "phonetic": "/keɪv/",
+    "ko_mean": "동굴",
+    "en_def": "a large natural hole in the side of a hill, cliff, or under the ground",
+    "example": "A cave is a hole in the rock. Bears live in this cave."
+  },
+  {
+    "id": 175,
+    "section": "Cc",
+    "word": "ceiling",
+    "phonetic": "/ˈsiː.lɪŋ/",
+    "ko_mean": "천장",
+    "en_def": "the top inside surface of a room",
+    "example": "Father is painting the ceiling of the room."
+  },
+  {
+    "id": 176,
+    "section": "Cc",
+    "word": "cent",
+    "phonetic": "/sent/",
+    "ko_mean": "센트(화폐 단위)",
+    "en_def": "a small coin worth one hundredth of a dollar",
+    "example": "A cent is a coin. There are ten 10-cent coins in a dollar."
+  },
+  {
+    "id": 177,
+    "section": "Cc",
+    "word": "centre",
+    "phonetic": "/ˈsen.tər/",
+    "ko_mean": "가운데, 중심",
+    "en_def": "the exact middle point or part of something",
+    "example": "Gita is in the centre of the circle."
+  },
+  {
+    "id": 178,
+    "section": "Cc",
+    "word": "chalk",
+    "phonetic": "/tʃɔːk/",
+    "ko_mean": "분필",
+    "en_def": "a soft white or colored stick used for writing or drawing on a board",
+    "example": "Rahul likes to draw with chalk."
+  },
+  {
+    "id": 179,
+    "section": "Cc",
+    "word": "change",
+    "phonetic": "/tʃeɪndʒ/",
+    "ko_mean": "바꾸다, 갈아입다",
+    "en_def": "to take off one set of clothes and put on another, or to make something different",
+    "example": "The children change their clothes after school."
+  },
+  {
+    "id": 180,
+    "section": "Cc",
+    "word": "chase",
+    "phonetic": "/tʃeɪs/",
+    "ko_mean": "뒤쫓다, 쫓아가다",
+    "en_def": "to run after someone or something in order to catch them",
+    "example": "The cat is chasing the butterfly."
+  },
+  {
+    "id": 181,
+    "section": "Cc",
+    "word": "cheek",
+    "phonetic": "/tʃiːk/",
+    "ko_mean": "볼, 뺨",
+    "en_def": "the soft side of your face below your eye",
+    "example": "Gita has red cheeks."
+  },
+  {
+    "id": 182,
+    "section": "Cc",
+    "word": "cheese",
+    "phonetic": "/tʃiːz/",
+    "ko_mean": "치즈",
+    "en_def": "a yellow or white solid food made from milk",
+    "example": "Cheese is a food made from milk."
+  },
+  {
+    "id": 183,
+    "section": "Cc",
+    "word": "chest",
+    "phonetic": "/tʃest/",
+    "ko_mean": "가슴",
+    "en_def": "the front part of your body between your neck and your stomach",
+    "example": "Jack is beating his chest."
+  },
+  {
+    "id": 184,
+    "section": "Cc",
+    "word": "chick",
+    "phonetic": "/tʃɪk/",
+    "ko_mean": "병아리, 어린 새",
+    "en_def": "a very young bird, especially a baby chicken",
+    "example": "A chick is a baby bird. Some chicks are yellow."
+  },
+  {
+    "id": 185,
+    "section": "Cc",
+    "word": "child",
+    "phonetic": "/tʃaɪld/",
+    "ko_mean": "어린이, 아이",
+    "en_def": "a young boy or girl who is not yet an adult",
+    "example": "A child is a boy or girl who is not yet grown up. These children are playing."
+  },
+  {
+    "id": 186,
+    "section": "Cc",
+    "word": "chocolate",
+    "phonetic": "/ˈtʃɑːk.lət/",
+    "ko_mean": "초콜릿",
+    "en_def": "a sweet brown food made from cocoa beans",
+    "example": "Which kind of chocolate do you like?"
+  },
+  {
+    "id": 187,
+    "section": "Cc",
+    "word": "choose",
+    "phonetic": "/tʃuːz/",
+    "ko_mean": "고르다, 선택하다",
+    "en_def": "to pick the one thing or person you want from two or more choices",
+    "example": "Susan cannot choose which dress to wear."
+  },
+  {
+    "id": 188,
+    "section": "Cc",
+    "word": "chop",
+    "phonetic": "/tʃɑːp/",
+    "ko_mean": "자르다, 패다(도끼나 칼로)",
+    "en_def": "to cut something into pieces using a heavy sharp tool like an axe or knife",
+    "example": "Uncle Jim is chopping the wood."
+  },
+  {
+    "id": 189,
+    "section": "Cc",
+    "word": "chopsticks",
+    "phonetic": "/ˈtʃɑːp.stɪks/",
+    "ko_mean": "젓가락",
+    "en_def": "a pair of thin sticks used for picking up and eating food",
+    "example": "David usually eats with chopsticks."
+  },
+  {
+    "id": 190,
+    "section": "Cc",
+    "word": "circle",
+    "phonetic": "/ˈsɜːr.kəl/",
+    "ko_mean": "동그라미, 원; 동그라미를 그리다",
+    "en_def": "a round shape like a ring or a wheel",
+    "example": "Eric is drawing a circle around the answer. He circles the answer."
+  },
+  {
+    "id": 191,
+    "section": "Cc",
+    "word": "circus",
+    "phonetic": "/ˈsɜːr.kəs/",
+    "ko_mean": "서커스",
+    "en_def": "a traveling show with acrobats, clowns, and trained animals",
+    "example": "A circus is a big show. Children love going to the circus."
+  },
+  {
+    "id": 192,
+    "section": "Cc",
+    "word": "city",
+    "phonetic": "/ˈsɪt.i/",
+    "ko_mean": "도시",
+    "en_def": "a very large and busy town where many people live and work",
+    "example": "A city is a very large town."
+  },
+  {
+    "id": 193,
+    "section": "Cc",
+    "word": "clap",
+    "phonetic": "/klæp/",
+    "ko_mean": "박수치다, 손뼉을 치다",
+    "en_def": "to hit your hands together loudly to show that you liked something",
+    "example": "They clap their hands when the play ends."
+  },
+  {
+    "id": 194,
+    "section": "Cc",
+    "word": "class",
+    "phonetic": "/klæs/",
+    "ko_mean": "학급, 반, 수업",
+    "en_def": "a group of students who learn together at school",
+    "example": "There are six pupils in the class."
+  },
+  {
+    "id": 195,
+    "section": "Cc",
+    "word": "claw",
+    "phonetic": "/klɔː/",
+    "ko_mean": "발톱(동물이나 새의)",
+    "en_def": "a sharp curved nail on the foot of an animal or bird",
+    "example": "Some birds and animals have claws on their feet."
+  },
+  {
+    "id": 196,
+    "section": "Cc",
+    "word": "clean",
+    "phonetic": "/kliːn/",
+    "ko_mean": "깨끗한",
+    "en_def": "free from dirt, marks, or stains",
+    "example": "Omar's hands are clean. His shoes are not clean."
+  },
+  {
+    "id": 197,
+    "section": "Cc",
+    "word": "clear",
+    "phonetic": "/klɪr/",
+    "ko_mean": "맑은, 투명한",
+    "en_def": "easy to see through, like clean water or glass",
+    "example": "The water is clear. Rahul can see the fish through it."
+  },
+  {
+    "id": 198,
+    "section": "Cc",
+    "word": "clerk",
+    "phonetic": "/klɜːrk/",
+    "ko_mean": "사무원, 점원",
+    "en_def": "a person whose job is making and fixing records or helping people in an office",
+    "example": "A clerk works in an office. This clerk is typing."
+  },
+  {
+    "id": 199,
+    "section": "Cc",
+    "word": "clever",
+    "phonetic": "/ˈklev.ər/",
+    "ko_mean": "영리한, 똑똑한",
+    "en_def": "quick to learn and understand things",
+    "example": "Gita is clever. She can complete her work on her own."
+  },
+  {
+    "id": 200,
+    "section": "Cc",
+    "word": "climb",
+    "phonetic": "/klaɪm/",
+    "ko_mean": "오르다, 기어오르다",
+    "en_def": "to go up something such as a tree, ladder, or mountain using your hands and feet",
+    "example": "Do you like to climb trees?"
+  },
+  {
+    "id": 201,
+    "section": "Cc",
+    "word": "clinic",
+    "phonetic": "/ˈklɪn.ɪk/",
+    "ko_mean": "병원, 의원",
+    "en_def": "a place where people go to see a doctor when they are sick or hurt",
+    "example": "David is ill. He is at the clinic to see the doctor."
+  },
+  {
+    "id": 202,
+    "section": "Cc",
+    "word": "clock",
+    "phonetic": "/klɑːk/",
+    "ko_mean": "시계(벽시계·탁상시계)",
+    "en_def": "a machine that shows what time it is",
+    "example": "A clock tells us what time it is."
+  },
+  {
+    "id": 203,
+    "section": "Cc",
+    "word": "close",
+    "phonetic": "/kloʊz/",
+    "ko_mean": "닫다",
+    "en_def": "to shut something such as a door, window, or box",
+    "example": "Mother asked me to close the door."
+  },
+  {
+    "id": 204,
+    "section": "Cc",
+    "word": "clothes",
+    "phonetic": "/kloʊðz/",
+    "ko_mean": "옷, 의복",
+    "en_def": "things such as shirts, trousers, and dresses that people wear to cover their bodies",
+    "example": "Clothes are things we wear. Which of these clothes do you have?"
+  },
+  {
+    "id": 205,
+    "section": "Cc",
+    "word": "cardigan",
+    "phonetic": "/ˈkɑːr.dɪ.ɡən/",
+    "ko_mean": "카디건",
+    "en_def": "a knitted sweater that opens down the front with buttons or a zipper",
+    "example": "She wears a warm cardigan over her shirt."
+  },
+  {
+    "id": 206,
+    "section": "Cc",
+    "word": "skirt",
+    "phonetic": "/skɜːrt/",
+    "ko_mean": "치마",
+    "en_def": "a piece of clothing for women and girls that hangs down from the waist",
+    "example": "The girl is wearing a plaid skirt."
+  },
+  {
+    "id": 207,
+    "section": "Cc",
+    "word": "sandals",
+    "phonetic": "/ˈsæn.dəlz/",
+    "ko_mean": "샌들",
+    "en_def": "light open shoes held onto the feet by straps, worn in warm weather",
+    "example": "We wear sandals on our feet in summer."
+  },
+  {
+    "id": 208,
+    "section": "Cc",
+    "word": "leggings",
+    "phonetic": "/ˈleɡ.ɪŋz/",
+    "ko_mean": "레깅스",
+    "en_def": "tight-fitting stretchy trousers worn on the legs",
+    "example": "She wears dark leggings under her long top."
+  },
+  {
+    "id": 209,
+    "section": "Cc",
+    "word": "scarf",
+    "phonetic": "/skɑːrf/",
+    "ko_mean": "스카프, 목도리",
+    "en_def": "a piece of cloth worn around the neck to keep warm or look nice",
+    "example": "Tie a scarf around your neck when it is windy."
+  },
+  {
+    "id": 210,
+    "section": "Cc",
+    "word": "blouse",
+    "phonetic": "/blaʊs/",
+    "ko_mean": "블라우스",
+    "en_def": "a light shirt worn by women and girls",
+    "example": "She wears a clean white blouse to school."
+  },
+  {
+    "id": 211,
+    "section": "Cc",
+    "word": "nightdress",
+    "phonetic": "/ˈnaɪt.dres/",
+    "ko_mean": "잠옷(원피스형)",
+    "en_def": "a loose dress worn by a woman or girl in bed",
+    "example": "She puts on her nightdress before going to sleep."
+  },
+  {
+    "id": 212,
+    "section": "Cc",
+    "word": "raincoat",
+    "phonetic": "/ˈreɪn.koʊt/",
+    "ko_mean": "비옷, 우비",
+    "en_def": "a waterproof coat worn to keep dry in the rain",
+    "example": "Put on your raincoat when it rains outside."
+  },
+  {
+    "id": 213,
+    "section": "Cc",
+    "word": "dress",
+    "phonetic": "/dres/",
+    "ko_mean": "드레스, 원피스",
+    "en_def": "a piece of clothing for a woman or girl that covers the body and legs together",
+    "example": "She is wearing a pretty red dress."
+  },
+  {
+    "id": 214,
+    "section": "Cc",
+    "word": "hat",
+    "phonetic": "/hæt/",
+    "ko_mean": "모자",
+    "en_def": "a covering worn on the head to protect from the sun or cold",
+    "example": "Wear a hat to keep the sun off your face."
+  },
+  {
+    "id": 215,
+    "section": "Cc",
+    "word": "shoes",
+    "phonetic": "/ʃuːz/",
+    "ko_mean": "신발, 구두",
+    "en_def": "strong coverings worn on the feet when walking outside",
+    "example": "Put on your shoes before you go out."
+  },
+  {
+    "id": 216,
+    "section": "Cc",
+    "word": "shorts",
+    "phonetic": "/ʃɔːrts/",
+    "ko_mean": "반바지",
+    "en_def": "short trousers that end above or at the knees",
+    "example": "Boys often wear shorts on hot days."
+  },
+  {
+    "id": 217,
+    "section": "Cc",
+    "word": "socks",
+    "phonetic": "/sɑːks/",
+    "ko_mean": "양말",
+    "en_def": "soft coverings worn on the feet inside shoes",
+    "example": "Put on your socks before putting on your shoes."
+  },
+  {
+    "id": 218,
+    "section": "Cc",
+    "word": "pyjamas",
+    "phonetic": "/pəˈdʒɑː.məz/",
+    "ko_mean": "파자마, 잠옷",
+    "en_def": "a loose jacket and trousers worn in bed for sleeping",
+    "example": "He changes into his pyjamas at bedtime."
+  },
+  {
+    "id": 219,
+    "section": "Cc",
+    "word": "shirt",
+    "phonetic": "/ʃɜːrt/",
+    "ko_mean": "셔츠",
+    "en_def": "a piece of clothing worn on the upper body with a collar and buttons",
+    "example": "Father wears a clean shirt to work."
+  },
+  {
+    "id": 220,
+    "section": "Cc",
+    "word": "trainers",
+    "phonetic": "/ˈtreɪ.nərz/",
+    "ko_mean": "운동화",
+    "en_def": "soft comfortable shoes made for running and playing sports",
+    "example": "Wear your trainers for sports day."
+  },
+  {
+    "id": 221,
+    "section": "Cc",
+    "word": "vest",
+    "phonetic": "/vest/",
+    "ko_mean": "조끼, 러닝셔츠",
+    "en_def": "a sleeveless piece of clothing worn under a shirt or over it",
+    "example": "He wears a white vest under his shirt."
+  },
+  {
+    "id": 222,
+    "section": "Cc",
+    "word": "tie",
+    "phonetic": "/taɪ/",
+    "ko_mean": "넥타이",
+    "en_def": "a long narrow band of cloth worn around the neck under a shirt collar",
+    "example": "Father wears a tie with his suit."
+  },
+  {
+    "id": 223,
+    "section": "Cc",
+    "word": "trousers",
+    "phonetic": "/ˈtraʊ.zərz/",
+    "ko_mean": "바지, 긴바지",
+    "en_def": "a piece of clothing that covers the body from the waist down to the ankles",
+    "example": "He is wearing long green trousers."
+  },
+  {
+    "id": 224,
+    "section": "Cc",
+    "word": "T-shirt",
+    "phonetic": "/ˈtiː.ʃɜːrt/",
+    "ko_mean": "티셔츠",
+    "en_def": "a soft cotton shirt with short sleeves and no collar",
+    "example": "David likes wearing a striped T-shirt."
+  },
+  {
+    "id": 225,
+    "section": "Cc",
+    "word": "gloves",
+    "phonetic": "/ɡlʌvz/",
+    "ko_mean": "장갑",
+    "en_def": "coverings for the hands with separate parts for each finger and thumb",
+    "example": "Wear warm gloves when it is cold."
+  },
+  {
+    "id": 226,
+    "section": "Cc",
+    "word": "cloud",
+    "phonetic": "/klaʊd/",
+    "ko_mean": "구름",
+    "en_def": "a white or grey mass of tiny water drops floating high in the sky",
+    "example": "I see a cloud in the sky. Clouds bring rain."
+  },
+  {
+    "id": 227,
+    "section": "Cc",
+    "word": "clown",
+    "phonetic": "/klaʊn/",
+    "ko_mean": "광대, 어릿광대",
+    "en_def": "a circus performer who wears funny clothes and makeup to make people laugh",
+    "example": "A clown is making us laugh. He wears funny clothes."
+  },
+  {
+    "id": 228,
+    "section": "Cc",
+    "word": "coast",
+    "phonetic": "/koʊst/",
+    "ko_mean": "해안, 바닷가",
+    "en_def": "the land next to or close to the sea",
+    "example": "The coast is the land by the sea."
+  },
+  {
+    "id": 229,
+    "section": "Cc",
+    "word": "cobweb",
+    "phonetic": "/ˈkɑːb.web/",
+    "ko_mean": "거미줄",
+    "en_def": "a thin sticky net made by a spider to catch insects",
+    "example": "A spider makes a cobweb to catch insects."
+  },
+  {
+    "id": 230,
+    "section": "Cc",
+    "word": "coffee",
+    "phonetic": "/ˈkɑː.fi/",
+    "ko_mean": "커피",
+    "en_def": "a hot brown drink made from roasted coffee beans",
+    "example": "Puan Hasnah drinks coffee at breakfast time."
+  },
+  {
+    "id": 231,
+    "section": "Cc",
+    "word": "coin",
+    "phonetic": "/kɔɪn/",
+    "ko_mean": "동전",
+    "en_def": "a small flat round piece of metal used as money",
+    "example": "A coin is a piece of money. Eric collects coins."
+  },
+  {
+    "id": 232,
+    "section": "Cc",
+    "word": "cold",
+    "phonetic": "/koʊld/",
+    "ko_mean": "차가운, 추운",
+    "en_def": "having a low temperature; not warm or hot",
+    "example": "The water is too cold for Susan."
+  },
+  {
+    "id": 233,
+    "section": "Cc",
+    "word": "collect",
+    "phonetic": "/kəˈlekt/",
+    "ko_mean": "모으다, 수집하다",
+    "en_def": "to gather things together and keep them as a hobby or group",
+    "example": "Penny collects seashells."
+  },
+  {
+    "id": 234,
+    "section": "Cc",
+    "word": "colour",
+    "phonetic": "/ˈkʌl.ər/",
+    "ko_mean": "색깔; 색칠하다",
+    "en_def": "red, blue, yellow, or green, or to fill a picture with colours",
+    "example": "A rainbow has seven colours. David is colouring a rainbow in his book."
+  },
+  {
+    "id": 235,
+    "section": "Cc",
+    "word": "comb",
+    "phonetic": "/koʊm/",
+    "ko_mean": "빗; 빗질하다",
+    "en_def": "a flat piece of plastic or wood with thin teeth used to tidy hair",
+    "example": "Mia combs her hair. She has a green comb."
+  },
+  {
+    "id": 236,
+    "section": "Cc",
+    "word": "come",
+    "phonetic": "/kʌm/",
+    "ko_mean": "오다",
+    "en_def": "to move toward the person who is speaking or toward a place",
+    "example": "Mother is telling Susan and David to come into the house."
+  },
+  {
+    "id": 237,
+    "section": "Cc",
+    "word": "compare",
+    "phonetic": "/kəmˈper/",
+    "ko_mean": "비교하다",
+    "en_def": "to look at two or more things to see how they are similar or different",
+    "example": "They compare shoes. His are large and hers are small."
+  },
+  {
+    "id": 238,
+    "section": "Cc",
+    "word": "computer",
+    "phonetic": "/kəmˈpjuː.tər/",
+    "ko_mean": "컴퓨터",
+    "en_def": "an electronic machine that stores information and helps people work or play",
+    "example": "Father is working on his computer."
+  },
+  {
+    "id": 239,
+    "section": "Cc",
+    "word": "cone",
+    "phonetic": "/koʊn/",
+    "ko_mean": "원뿔, 콘",
+    "en_def": "a solid shape with a round flat base and a pointed top",
+    "example": "A cone is a solid shape. This is an ice cream cone."
+  },
+  {
+    "id": 240,
+    "section": "Cc",
+    "word": "continue",
+    "phonetic": "/kənˈtɪn.juː/",
+    "ko_mean": "계속하다",
+    "en_def": "to keep doing something without stopping",
+    "example": "Rahul has stopped playing. Omar will continue for a while."
+  },
+  {
+    "id": 241,
+    "section": "Cc",
+    "word": "cook",
+    "phonetic": "/kʊk/",
+    "ko_mean": "요리하다; 요리사",
+    "en_def": "to prepare food by heating it, or a person who prepares food",
+    "example": "Eric cooks dinner with his mother. He wants to be a good cook."
+  },
+  {
+    "id": 242,
+    "section": "Cc",
+    "word": "corner",
+    "phonetic": "/ˈkɔːr.nər/",
+    "ko_mean": "모퉁이, 구석",
+    "en_def": "the point or place where two lines, edges, or walls meet",
+    "example": "There is a tree in the corner of the garden. This table has four corners."
+  },
+  {
+    "id": 243,
+    "section": "Cc",
+    "word": "correct",
+    "phonetic": "/kəˈrekt/",
+    "ko_mean": "옳은, 정확한",
+    "en_def": "right and having no mistakes",
+    "example": "Gita has given the correct answers."
+  },
+  {
+    "id": 244,
+    "section": "Cc",
+    "word": "cot",
+    "phonetic": "/kɑːt/",
+    "ko_mean": "아기 침대",
+    "en_def": "a small bed with high sides for a baby or young child",
+    "example": "Alex sleeps in a cot."
+  },
+  {
+    "id": 245,
+    "section": "Cc",
+    "word": "count",
+    "phonetic": "/kaʊnt/",
+    "ko_mean": "세다, 수를 세다",
+    "en_def": "to say numbers in order to find out how many things there are",
+    "example": "How many flowers are there? Count them."
+  },
+  {
+    "id": 246,
+    "section": "Cc",
+    "word": "country",
+    "phonetic": "/ˈkʌn.tri/",
+    "ko_mean": "나라, 국가",
+    "en_def": "an area of land with its own people, borders, and government",
+    "example": "This map shows the country of Australia."
+  },
+  {
+    "id": 247,
+    "section": "Cc",
+    "word": "cover",
+    "phonetic": "/ˈkʌv.ər/",
+    "ko_mean": "덮다, 씌우다",
+    "en_def": "to put something over another thing to protect it or keep it warm",
+    "example": "This woman covers her child with a blanket."
+  },
+  {
+    "id": 248,
+    "section": "Cc",
+    "word": "cowboy",
+    "phonetic": "/ˈkaʊ.bɔɪ/",
+    "ko_mean": "카우보이",
+    "en_def": "a person who rides a horse and takes care of cattle on a ranch",
+    "example": "A cowboy rides a horse and looks after cows and bulls."
+  },
+  {
+    "id": 249,
+    "section": "Cc",
+    "word": "crab",
+    "phonetic": "/kræb/",
+    "ko_mean": "게",
+    "en_def": "a sea animal with a flat hard shell, ten legs, and two front claws",
+    "example": "A crab is an animal which has a hard shell and lives in the sea."
+  },
+  {
+    "id": 250,
+    "section": "Cc",
+    "word": "crane",
+    "phonetic": "/kreɪn/",
+    "ko_mean": "기중기, 크레인",
+    "en_def": "a tall machine with a long arm used for lifting and moving heavy objects",
+    "example": "A crane is a machine which lifts things."
+  },
+  {
+    "id": 251,
+    "section": "Cc",
+    "word": "crash",
+    "phonetic": "/kræʃ/",
+    "ko_mean": "충돌하다; 충돌 사고",
+    "en_def": "to hit something hard by accident, making a loud noise",
+    "example": "Omar crashed into the tree. He had a crash."
+  },
+  {
+    "id": 252,
+    "section": "Cc",
+    "word": "crawl",
+    "phonetic": "/krɔːl/",
+    "ko_mean": "기어가다",
+    "en_def": "to move along the ground on your hands and knees",
+    "example": "A baby crawls on his hands and knees."
+  },
+  {
+    "id": 253,
+    "section": "Cc",
+    "word": "crayon",
+    "phonetic": "/ˈkreɪ.ɑːn/",
+    "ko_mean": "크레용, 크레파스",
+    "en_def": "a stick of colored wax used for drawing and coloring pictures",
+    "example": "Gita is colouring with a green crayon."
+  },
+  {
+    "id": 254,
+    "section": "Cc",
+    "word": "croak",
+    "phonetic": "/kroʊk/",
+    "ko_mean": "개굴개굴 울다",
+    "en_def": "to make a deep rough sound like a frog",
+    "example": "After the rain, you can hear the frogs croaking. Can you see the frogs?"
+  },
+  {
+    "id": 255,
+    "section": "Cc",
+    "word": "crooked",
+    "phonetic": "/ˈkrʊk.ɪd/",
+    "ko_mean": "구부러진, 삐뚤삐뚤한",
+    "en_def": "bent, twisted, or not straight",
+    "example": "These lines are crooked. They are not straight."
+  },
+  {
+    "id": 256,
+    "section": "Cc",
+    "word": "cross",
+    "phonetic": "/krɔːs/",
+    "ko_mean": "건너다; X표(가위표)",
+    "en_def": "to go from one side of a road to the other, or a mark shaped like an X",
+    "example": "They can cross the road now. A cross is put against a wrong answer."
+  },
+  {
+    "id": 257,
+    "section": "Cc",
+    "word": "crowd",
+    "phonetic": "/kraʊd/",
+    "ko_mean": "군중, 사람들 무리",
+    "en_def": "a large group of people gathered together in one place",
+    "example": "A crowd is a lot of people all together in one place."
+  },
+  {
+    "id": 258,
+    "section": "Cc",
+    "word": "cry",
+    "phonetic": "/kraɪ/",
+    "ko_mean": "울다",
+    "en_def": "to have tears fall from your eyes because you are sad, hurt, or hungry",
+    "example": "The baby is crying because he is hungry."
+  },
+  {
+    "id": 259,
+    "section": "Cc",
+    "word": "cube",
+    "phonetic": "/kjuːb/",
+    "ko_mean": "정육면체, 주사위 모양 블록",
+    "en_def": "a solid box shape with six equal square sides",
+    "example": "Gita is using the cubes to make a word."
+  },
+  {
+    "id": 260,
+    "section": "Cc",
+    "word": "cup",
+    "phonetic": "/kʌp/",
+    "ko_mean": "컵, 찻잔",
+    "en_def": "a small round container with a handle used for drinking tea or coffee",
+    "example": "Puan Hasnah is pouring tea into her cup."
+  },
+  {
+    "id": 261,
+    "section": "Cc",
+    "word": "curry",
+    "phonetic": "/ˈkɜːr.i/",
+    "ko_mean": "카레",
+    "en_def": "a spicy dish of meat or vegetables cooked in a rich sauce",
+    "example": "Your mouth feels hot when you eat curry."
+  },
+  {
+    "id": 262,
+    "section": "Cc",
+    "word": "cut",
+    "phonetic": "/kʌt/",
+    "ko_mean": "자르다, 오리다",
+    "en_def": "to divide or shape something using scissors or a knife",
+    "example": "Penny is cutting the paper with her scissors."
+  },
+  {
+    "id": 263,
+    "section": "Cc",
+    "word": "cutlery",
+    "phonetic": "/ˈkʌt.lər.i/",
+    "ko_mean": "식기류(나이프·포크·숟가락)",
+    "en_def": "knives, forks, and spoons used for eating and serving food",
+    "example": "Knives, forks and spoons are cutlery that we use for eating."
+  },
+  {
+    "id": 264,
+    "section": "Cc",
+    "word": "cycle",
+    "phonetic": "/ˈsaɪ.kəl/",
+    "ko_mean": "자전거를 타다",
+    "en_def": "to ride a bicycle",
+    "example": "Rahul cycles in the park."
+  },
+  {
+    "id": 265,
+    "section": "Dd",
+    "word": "dance",
+    "phonetic": "/dæns/",
+    "ko_mean": "춤; 춤추다",
+    "en_def": "to move your body and feet in time with music",
+    "example": "They are having a dance. They dance to the music."
+  },
+  {
+    "id": 266,
+    "section": "Dd",
+    "word": "danger",
+    "phonetic": "/ˈdeɪn.dʒər/",
+    "ko_mean": "위험",
+    "en_def": "the chance that someone or something might be hurt or harmed",
+    "example": "This sign warns you of danger. You must not go in."
+  },
+  {
+    "id": 267,
+    "section": "Dd",
+    "word": "dark",
+    "phonetic": "/dɑːrk/",
+    "ko_mean": "어두운",
+    "en_def": "having very little or no light",
+    "example": "It is dark at night."
+  },
+  {
+    "id": 268,
+    "section": "Dd",
+    "word": "date",
+    "phonetic": "/deɪt/",
+    "ko_mean": "날짜",
+    "en_def": "the numbered day of the month and year",
+    "example": "Susan is checking the date today. It is 15th June."
+  },
+  {
+    "id": 269,
+    "section": "Dd",
+    "word": "day",
+    "phonetic": "/deɪ/",
+    "ko_mean": "낮, 하루, 요일",
+    "en_def": "the time when it is light outside, or a period of 24 hours",
+    "example": "It is day time when there is light outside. Do you know the days of the week?"
+  },
+  {
+    "id": 270,
+    "section": "Dd",
+    "word": "dead",
+    "phonetic": "/ded/",
+    "ko_mean": "죽은",
+    "en_def": "no longer living or breathing",
+    "example": "The bird is dead. It is not breathing."
+  },
+  {
+    "id": 271,
+    "section": "Dd",
+    "word": "deaf",
+    "phonetic": "/def/",
+    "ko_mean": "귀가 들리지 않는, 청각 장애가 있는",
+    "en_def": "not able to hear anything or able to hear very little",
+    "example": "The boy is deaf. He cannot hear."
   }
 ]
