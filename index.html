@@ -513,7 +513,6 @@
       prompt = `
         <p class="label">빈칸에 알맞은 단어를 고르세요</p>
         <p class="question" lang="en">${esc(blankWord(w.example, w.word))}</p>
-        <div class="row">${speedToggle()}</div>
         ${changed ? '<p class="note">문장 속에서는 단어 끝 모양이 조금 바뀔 수 있어요. (예: play → plays, playing)</p>' : ''}`;
     }
 
@@ -532,7 +531,7 @@
       ${done ? `<div class="feedback" role="status">
         <h3 class="${correct ? 'ok' : 'no'}">${correct ? '정답이에요!' : `아쉬워요. 정답은 <span lang="en">${esc(w.word)}</span>`}</h3>
         <p lang="en">${markWord(w.example, w.word)}</p>
-        <div class="row">${sayButton(w.id, 'example', '예문 듣기')}
+        <div class="row">${sayButton(w.id, 'example', '예문 듣기')}${mode === 'cloze' ? speedToggle() : ''}
           <button class="btn primary next" data-action="next">${q.index + 1 < total ? '다음 문제' : '결과 보기'}</button></div>
       </div>` : ''}
     </section>`;
