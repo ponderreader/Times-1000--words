@@ -200,19 +200,66 @@
   const ROUND_SIZE = 10;   // 퀴즈 한 판의 최대 문제 수
   const ALL = '전체';
 
-  // 같은 빈칸에 둘 다 들어갈 수 있어 보기에 함께 나오면 안 되는 단어 묶음
+  // 뜻이 비슷하거나 헷갈려서 보기에 함께 나오면 안 되는 단어 묶음
   const CONFUSABLE = [
-    ['above', 'across', 'ahead', 'along', 'around', 'away', 'back'],
-    ['ankle', 'arm', 'back'],
+    ['above', 'across', 'ahead', 'along', 'around', 'away', 'back', 'before', 'behind', 'below', 'between',
+      'bottom'],
+    ['across', 'cross', 'bridge'],
+    ['ankle', 'arm', 'back', 'beard', 'body', 'bone', 'cheek', 'chest'],
     ['again', 'always'],
-    ['alive', 'alone', 'asleep', 'awake'],
-    ['afraid', 'angry'],
-    ['add', 'arrange'],
-    ['agree', 'argue'],
-    ['allow', 'ask'],
-    ['aeroplane', 'ambulance'],
-    ['ambulance', 'aquarium', 'assembly'],
-    ['artist', 'astronaut', 'aunt', 'baby']
+    ['able', 'afraid', 'angry', 'alive', 'alone', 'asleep', 'awake', 'busy', 'careful', 'careless', 'clever',
+      'can'],
+    ['alive', 'dead'],
+    ['accident', 'crash', 'careless', 'danger'],
+    ['add', 'count'],
+    ['agree', 'argue', 'alike'],
+    ['allow', 'ask', 'answer', 'call'],
+    ['aeroplane', 'ambulance', 'bicycle', 'boat', 'bus', 'car', 'cart', 'crane', 'cycle'],
+    ['bus', 'bus stop'],
+    ['artist', 'astronaut', 'aunt', 'baby', 'boy', 'butcher', 'carpenter', 'child', 'clerk', 'clown', 'cook',
+      'cowboy'],
+    ['all', 'army', 'assembly', 'class', 'crowd', 'school'],
+    ['bag', 'basket', 'bottle', 'bowl', 'box', 'bucket', 'cage', 'cup'],
+    ['bake', 'barbecue', 'burn', 'cook'],
+    ['biscuit', 'bread', 'bun', 'butter', 'cake', 'cheese', 'chocolate', 'breakfast', 'coffee', 'curry'],
+    ['ball', 'balloon', 'bubble', 'circle', 'cone', 'cube'],
+    ['bang', 'bark', 'bell', 'beat', 'call', 'croak', 'cry', 'clap'],
+    ['bath', 'bathe', 'bathroom'],
+    ['beach', 'coast'],
+    ['bed', 'bedroom', 'bench', 'cot'],
+    ['bird', 'canary', 'cockerel', 'crow', 'duck', 'eagle', 'goose', 'hawk', 'hen', 'owl', 'parrot', 'peacock',
+      'penguin', 'pigeon', 'quail', 'seagull', 'sparrow', 'swallow', 'swan', 'turkey', 'woodpecker', 'chick'],
+    ['beak', 'claw'],
+    ['black', 'blue', 'brown', 'colour', 'dark'],
+    ['blank', 'blanket', 'clean', 'clear'],
+    ['blanket', 'carpet', 'cover'],
+    ['block', 'brick', 'cube', 'build'],
+    ['blow', 'breathe'],
+    ['break', 'chop', 'cut', 'crash'],
+    ['bring', 'carry', 'come'],
+    ['broom', 'brush', 'comb'],
+    ['building', 'house', 'school', 'shop', 'factory', 'cinema', 'fire station', 'bank', 'clinic', 'canteen',
+      'butcher', 'city', 'country', 'balcony'],
+    ['aquarium', 'cage'],
+    ['atlas', 'book', 'calendar'],
+    ['calendar', 'clock', 'date', 'day', 'birthday', 'afternoon'],
+    ['cap', 'hat'],
+    ['blouse', 'cardigan', 'clothes', 'dress', 'gloves', 'leggings', 'nightdress', 'pyjamas', 'raincoat',
+      'sandals', 'scarf', 'shirt', 'shoes', 'shorts', 'skirt', 'socks', 'T-shirt', 'tie', 'trainers',
+      'trousers', 'vest', 'belt', 'button', 'cap', 'hat', 'badge'],
+    ['careful', 'attention'],
+    ['cartoon', 'circus', 'clown'],
+    ['catch', 'chase'],
+    ['cent', 'coin'],
+    ['centre', 'corner'],
+    ['chalk', 'crayon', 'colour'],
+    ['collect', 'arrange'],
+    ['crawl', 'climb'],
+    ['begin', 'continue'],
+    ['compare', 'choose'],
+    ['bank', 'coin'],
+    ['branch', 'bat'],
+    ['chopsticks', 'cutlery']
   ];
 
   // 규칙으로 만들 수 없는 활용형 (단어가 추가될 때를 대비)
@@ -412,10 +459,14 @@
   }
 
   /* ---------- 퀴즈 ---------- */
-  function makeChoices(answer) {
+  function makeChoices(answer, mode) {
+    // 빈칸 퀴즈는 문장에 넣으면 확실히 틀리는 단어를 words.json의 wrong_choices에서 고른다
+    if (mode === 'cloze' && answer.wrong_choices?.length >= 3) {
+      return shuffle([answer.word, ...shuffle(answer.wrong_choices).slice(0, 3)]);
+    }
     const key = answer.word.toLowerCase();
     const blocked = new Set([key]);
-    CONFUSABLE.filter(g => g.includes(key)).forEach(g => g.forEach(x => blocked.add(x)));
+    CONFUSABLE.filter(g => g.some(x => x.toLowerCase() === key)).forEach(g => g.forEach(x => blocked.add(x.toLowerCase())));
     const picked = [];
     const take = list => {
       for (const w of shuffle(list)) {
@@ -432,7 +483,7 @@
   function newQuiz(mode, reviewWords) {
     let words = reviewWords || pool();
     if (mode === 'cloze') words = words.filter(w => splitByWord(w.example, w.word));
-    const questions = shuffle(words).slice(0, ROUND_SIZE).map(w => ({ word: w, choices: makeChoices(w) }));
+    const questions = shuffle(words).slice(0, ROUND_SIZE).map(w => ({ word: w, choices: makeChoices(w, mode) }));
     state.quiz[mode] = { questions, index: 0, score: 0, picked: null, wrongList: [], review: Boolean(reviewWords), announced: -1 };
   }
 

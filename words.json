@@ -6,7 +6,8 @@
     "phonetic": "/ˈeɪ.bəl/",
     "ko_mean": "~할 수 있는, 능력 있는",
     "en_def": "Having the skill or power to do something.",
-    "example": "Penny is able to skip. She can skip well."
+    "example": "Penny is able to skip. She can skip well.",
+    "wrong_choices": ["alike", "asleep", "blank", "dark", "crooked"]
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "phonetic": "/əˈbʌv/",
     "ko_mean": "~보다 위에",
     "en_def": "In a higher place than something else.",
-    "example": "The kite is above the roof. It is higher than the roof."
+    "example": "The kite is above the roof. It is higher than the roof.",
+    "wrong_choices": ["again", "always", "asleep", "alike", "correct"]
   },
   {
     "id": 3,
@@ -24,7 +26,8 @@
     "phonetic": "/ˈæk.sə.dənt/",
     "ko_mean": "사고, 우연한 일",
     "en_def": "Something bad that happens suddenly and is not planned.",
-    "example": "Susan had an accident. She injured her knee."
+    "example": "Susan had an accident. She injured her knee.",
+    "wrong_choices": ["aquarium", "atlas", "astronaut", "afternoon", "army"]
   },
   {
     "id": 4,
@@ -33,7 +36,8 @@
     "phonetic": "/əˈkrɔːs/",
     "ko_mean": "가로질러, 건너편에",
     "en_def": "From one side to the other side.",
-    "example": "Grandmother and Grandfather are walking across the road."
+    "example": "Grandmother and Grandfather are walking across the road.",
+    "wrong_choices": ["again", "always", "ahead", "asleep", "between"]
   },
   {
     "id": 5,
@@ -42,7 +46,8 @@
     "phonetic": "/ækt/",
     "ko_mean": "연기하다, 행동하다",
     "en_def": "To pretend to be someone else or play a part.",
-    "example": "David acts like a pirate. He is acting."
+    "example": "David acts like a pirate. He is acting.",
+    "wrong_choices": ["belong", "candle", "bottle", "ceiling", "afternoon"]
   },
   {
     "id": 6,
@@ -51,7 +56,8 @@
     "phonetic": "/æd/",
     "ko_mean": "더하다, 추가하다",
     "en_def": "To put one thing with another to make more.",
-    "example": "Mother has two eggs. She adds one more."
+    "example": "Mother has two eggs. She adds one more.",
+    "wrong_choices": ["arrive", "belong", "crawl", "breathe", "agree"]
   },
   {
     "id": 7,
@@ -60,7 +66,8 @@
     "phonetic": "/ˈer.ə.pleɪn/",
     "ko_mean": "비행기",
     "en_def": "A flying vehicle with wings and engines.",
-    "example": "An aeroplane flies high in the sky."
+    "example": "An aeroplane flies high in the sky.",
+    "wrong_choices": ["ankle", "atlas", "aquarium", "army", "accident"]
   },
   {
     "id": 8,
@@ -69,7 +76,8 @@
     "phonetic": "/əˈfreɪd/",
     "ko_mean": "두려워하는, 무서워하는",
     "en_def": "Feeling scared or worried that something bad might happen.",
-    "example": "Penny is afraid of spiders."
+    "example": "Penny is afraid of spiders.",
+    "wrong_choices": ["asleep", "alike", "correct", "crooked", "blank"]
   },
   {
     "id": 9,
@@ -78,7 +86,8 @@
     "phonetic": "/ˌæf.tɚˈnuːn/",
     "ko_mean": "오후",
     "en_def": "The part of the day between noon and evening.",
-    "example": "It is three o'clock in the afternoon. Father has his tea break."
+    "example": "It is three o'clock in the afternoon. Father has his tea break.",
+    "wrong_choices": ["ankle", "bottle", "beard", "button", "cheek"]
   },
   {
     "id": 10,
@@ -87,7 +96,8 @@
     "phonetic": "/əˈɡen/",
     "ko_mean": "다시, 한 번 더",
     "en_def": "One more time.",
-    "example": "Uncle Jim paints the door one more time. He paints it again."
+    "example": "Uncle Jim paints the door one more time. He paints it again.",
+    "wrong_choices": ["along", "asleep", "ahead", "between", "agree"]
   },
   {
     "id": 11,
@@ -96,7 +106,8 @@
     "phonetic": "/eɪdʒ/",
     "ko_mean": "나이, 연령",
     "en_def": "The number of years a person or thing has lived.",
-    "example": "Susan is four years old. That is her age."
+    "example": "Susan is four years old. That is her age.",
+    "wrong_choices": ["ankle", "cloud", "basket", "bridge", "ceiling"]
   },
   {
     "id": 12,
@@ -105,7 +116,8 @@
     "phonetic": "/əˈɡriː/",
     "ko_mean": "동의하다, 의견이 같다",
     "en_def": "To think the same way as someone else.",
-    "example": "Eric and Jack have the same idea. They agree."
+    "example": "Eric and Jack have the same idea. They agree.",
+    "wrong_choices": ["burn", "bark", "croak", "belong", "crash"]
   },
   {
     "id": 13,
@@ -114,7 +126,8 @@
     "phonetic": "/əˈhed/",
     "ko_mean": "앞에, 앞서서",
     "en_def": "In front of someone or something.",
-    "example": "Mia races ahead of Susan. She is in front."
+    "example": "Mia races ahead of Susan. She is in front.",
+    "wrong_choices": ["between", "always", "again", "across", "below"]
   },
   {
     "id": 14,
@@ -123,7 +136,8 @@
     "phonetic": "/əˈlaɪk/",
     "ko_mean": "비슷한, 닮은",
     "en_def": "Looking or acting almost the same.",
-    "example": "The squares are alike. The circle and triangle are not alike."
+    "example": "The squares are alike. The circle and triangle are not alike.",
+    "wrong_choices": ["asleep", "angry", "deaf", "careful", "busy"]
   },
   {
     "id": 15,
@@ -132,7 +146,8 @@
     "phonetic": "/əˈlaɪv/",
     "ko_mean": "살아 있는",
     "en_def": "Living and not dead.",
-    "example": "These are living things. They are alive."
+    "example": "These are living things. They are alive.",
+    "wrong_choices": ["dead", "blank", "correct", "crooked", "careless"]
   },
   {
     "id": 16,
@@ -141,7 +156,8 @@
     "phonetic": "/ɔːl/",
     "ko_mean": "모두, 모든",
     "en_def": "Every single one in a group.",
-    "example": "All these men are digging."
+    "example": "All these men are digging.",
+    "wrong_choices": ["alone", "alike", "ahead", "away", "asleep"]
   },
   {
     "id": 17,
@@ -150,7 +166,8 @@
     "phonetic": "/əˈlaʊ/",
     "ko_mean": "허락하다",
     "en_def": "To let someone do something.",
-    "example": "My mother allows me to play in the park with my friends."
+    "example": "My mother allows me to play in the park with my friends.",
+    "wrong_choices": ["borrow", "bake", "build", "add", "chop"]
   },
   {
     "id": 18,
@@ -159,7 +176,8 @@
     "phonetic": "/əˈloʊn/",
     "ko_mean": "혼자서, 홀로",
     "en_def": "By yourself with no other people around.",
-    "example": "Puan Hasnah sits by herself. She is alone."
+    "example": "Puan Hasnah sits by herself. She is alone.",
+    "wrong_choices": ["alike", "across", "crooked", "correct", "between"]
   },
   {
     "id": 19,
@@ -168,7 +186,8 @@
     "phonetic": "/əˈlɔːŋ/",
     "ko_mean": "~을 따라서",
     "en_def": "Moving forward on a line, road, or edge.",
-    "example": "The cat walks along the wall."
+    "example": "The cat walks along the wall.",
+    "wrong_choices": ["again", "always", "asleep", "ahead", "between"]
   },
   {
     "id": 20,
@@ -177,7 +196,8 @@
     "phonetic": "/ˈɔːl.weɪz/",
     "ko_mean": "항상, 언제나",
     "en_def": "Every time, without ever missing.",
-    "example": "Eric always brushes his teeth in the morning."
+    "example": "Eric always brushes his teeth in the morning.",
+    "wrong_choices": ["ahead", "above", "alike", "below", "between"]
   },
   {
     "id": 21,
@@ -186,7 +206,8 @@
     "phonetic": "/ˈæm.bjə.ləns/",
     "ko_mean": "구급차",
     "en_def": "A special van that takes sick or hurt people to the hospital fast.",
-    "example": "An ambulance takes people to the hospital."
+    "example": "An ambulance takes people to the hospital.",
+    "wrong_choices": ["ankle", "atlas", "arrow", "aquarium", "afternoon"]
   },
   {
     "id": 22,
@@ -195,7 +216,8 @@
     "phonetic": "/ˈæŋ.kɚ/",
     "ko_mean": "닻",
     "en_def": "A heavy metal hook dropped into the water to keep a boat in one place.",
-    "example": "The anchor stops the boat from moving. It is very heavy."
+    "example": "The anchor stops the boat from moving. It is very heavy.",
+    "wrong_choices": ["ankle", "afternoon", "beak", "biscuit", "balloon"]
   },
   {
     "id": 23,
@@ -204,7 +226,8 @@
     "phonetic": "/ˈæŋ.ɡri/",
     "ko_mean": "화난",
     "en_def": "Feeling mad or upset when something goes wrong.",
-    "example": "Uncle Jim is angry with Eric. Eric broke the window."
+    "example": "Uncle Jim is angry with Eric. Eric broke the window.",
+    "wrong_choices": ["asleep", "crooked", "alike", "deaf", "blank"]
   },
   {
     "id": 24,
@@ -213,7 +236,8 @@
     "phonetic": "/ˈæŋ.kəl/",
     "ko_mean": "발목",
     "en_def": "The joint that connects your foot to your leg.",
-    "example": "Rahul has hurt his ankle."
+    "example": "Rahul has hurt his ankle.",
+    "wrong_choices": ["afternoon", "cloud", "ceiling", "cinema", "calendar"]
   },
   {
     "id": 25,
@@ -222,7 +246,8 @@
     "phonetic": "/əˈnɔɪ/",
     "ko_mean": "짜증 나게 하다, 귀찮게 하다",
     "en_def": "To bother someone and make them feel a little angry.",
-    "example": "Rahul is annoying Penny. She is reading and he is making a lot of noise."
+    "example": "Rahul is annoying Penny. She is reading and he is making a lot of noise.",
+    "wrong_choices": ["borrow", "bake", "build", "agree", "arrive"]
   },
   {
     "id": 26,
@@ -231,7 +256,8 @@
     "phonetic": "/ˈæn.sɚ/",
     "ko_mean": "대답하다, 정답",
     "en_def": "To reply when someone asks you a question.",
-    "example": "Gita wants to answer the question. She knows the answer."
+    "example": "Gita wants to answer the question. She knows the answer.",
+    "wrong_choices": ["arrive", "breathe", "climb", "bake", "burn"]
   },
   {
     "id": 27,
@@ -240,7 +266,8 @@
     "phonetic": "/əˈkwer.i.əm/",
     "ko_mean": "수족관, 어항",
     "en_def": "A glass tank filled with water where fish live.",
-    "example": "Fish are kept in an aquarium."
+    "example": "Fish are kept in an aquarium.",
+    "wrong_choices": ["arrow", "army", "ankle", "accident", "afternoon"]
   },
   {
     "id": 28,
@@ -249,7 +276,8 @@
     "phonetic": "/ˈɑːr.ɡjuː/",
     "ko_mean": "다투다, 말다툼하다",
     "en_def": "To talk angrily with someone because you do not agree.",
-    "example": "Penny and Susan want the bicycle. They argue over it."
+    "example": "Penny and Susan want the bicycle. They argue over it.",
+    "wrong_choices": ["bake", "arrive", "breathe", "belong", "burn"]
   },
   {
     "id": 29,
@@ -258,7 +286,8 @@
     "phonetic": "/ɑːrm/",
     "ko_mean": "팔",
     "en_def": "The part of your body between your shoulder and your hand.",
-    "example": "Your hand is at the end of your arm. You have two arms."
+    "example": "Your hand is at the end of your arm. You have two arms.",
+    "wrong_choices": ["beard", "cheek", "chest", "ankle", "back"]
   },
   {
     "id": 30,
@@ -267,7 +296,8 @@
     "phonetic": "/ˈɑːr.mi/",
     "ko_mean": "군대, 육군",
     "en_def": "A very large group of soldiers trained to protect a country.",
-    "example": "An army is a large group of soldiers."
+    "example": "An army is a large group of soldiers.",
+    "wrong_choices": ["arrow", "ankle", "aquarium", "afternoon", "atlas"]
   },
   {
     "id": 31,
@@ -276,7 +306,8 @@
     "phonetic": "/əˈraʊnd/",
     "ko_mean": "~주위에, 둘레에",
     "en_def": "On all sides of something, like a circle.",
-    "example": "There is a fence around the field."
+    "example": "There is a fence around the field.",
+    "wrong_choices": ["again", "always", "away", "ahead", "asleep"]
   },
   {
     "id": 32,
@@ -285,7 +316,8 @@
     "phonetic": "/əˈreɪndʒ/",
     "ko_mean": "정리하다, 배열하다, 꽃꽂이하다",
     "en_def": "To put things in a neat or pretty order.",
-    "example": "Mother arranges the flowers in the vase."
+    "example": "Mother arranges the flowers in the vase.",
+    "wrong_choices": ["argue", "arrive", "breathe", "belong", "crawl"]
   },
   {
     "id": 33,
@@ -294,7 +326,8 @@
     "phonetic": "/əˈraɪv/",
     "ko_mean": "도착하다",
     "en_def": "To reach the place you were going to.",
-    "example": "The train is coming. It arrives."
+    "example": "The train is coming. It arrives.",
+    "wrong_choices": ["argue", "borrow", "bake", "clap", "answer"]
   },
   {
     "id": 34,
@@ -303,7 +336,8 @@
     "phonetic": "/ˈær.oʊ/",
     "ko_mean": "화살",
     "en_def": "A thin, pointed stick shot from a bow.",
-    "example": "Rahul is going to shoot his arrow at the target."
+    "example": "Rahul is going to shoot his arrow at the target.",
+    "wrong_choices": ["aquarium", "atlas", "afternoon", "bathroom", "balcony"]
   },
   {
     "id": 35,
@@ -312,7 +346,8 @@
     "phonetic": "/ˈɑːr.tɪst/",
     "ko_mean": "화가, 예술가",
     "en_def": "A person who draws, paints, or makes art.",
-    "example": "An artist draws or paints."
+    "example": "An artist draws or paints.",
+    "wrong_choices": ["ankle", "arrow", "aquarium", "ambulance", "aeroplane"]
   },
   {
     "id": 36,
@@ -321,7 +356,8 @@
     "phonetic": "/æsk/",
     "ko_mean": "묻다, 요청하다",
     "en_def": "To say a question to get an answer or something you want.",
-    "example": "David is asking his mother for a slice of cake."
+    "example": "David is asking his mother for a slice of cake.",
+    "wrong_choices": ["belong", "arrive", "breathe", "climb", "collect"]
   },
   {
     "id": 37,
@@ -330,7 +366,8 @@
     "phonetic": "/əˈsliːp/",
     "ko_mean": "잠든",
     "en_def": "Sleeping with your eyes closed.",
-    "example": "Alex's eyes are closed. He is asleep."
+    "example": "Alex's eyes are closed. He is asleep.",
+    "wrong_choices": ["crooked", "blank", "alike", "ahead", "correct"]
   },
   {
     "id": 38,
@@ -339,7 +376,8 @@
     "phonetic": "/əˈsem.bli/",
     "ko_mean": "조회, 모임",
     "en_def": "A meeting where all students and teachers gather together at school.",
-    "example": "The children are in the school assembly."
+    "example": "The children are in the school assembly.",
+    "wrong_choices": ["ankle", "arrow", "beard", "button", "cheek"]
   },
   {
     "id": 39,
@@ -348,7 +386,8 @@
     "phonetic": "/ˈæs.trə.nɔːt/",
     "ko_mean": "우주비행사",
     "en_def": "A person trained to travel and work in a spacecraft in space.",
-    "example": "An astronaut travels into space."
+    "example": "An astronaut travels into space.",
+    "wrong_choices": ["ankle", "aquarium", "atlas", "afternoon", "army"]
   },
   {
     "id": 40,
@@ -357,7 +396,8 @@
     "phonetic": "/ˈæt.ləs/",
     "ko_mean": "지도책",
     "en_def": "A book filled with maps of the world.",
-    "example": "Omar is looking at the map of Africa in his atlas."
+    "example": "Omar is looking at the map of Africa in his atlas.",
+    "wrong_choices": ["ankle", "arrow", "beak", "broom", "bowl"]
   },
   {
     "id": 41,
@@ -366,7 +406,8 @@
     "phonetic": "/əˈten.ʃən/",
     "ko_mean": "주의, 집중",
     "en_def": "Looking and listening carefully to someone or something.",
-    "example": "Rahul is not paying attention to Teacher Joyce. He is not listening to her."
+    "example": "Rahul is not paying attention to Teacher Joyce. He is not listening to her.",
+    "wrong_choices": ["age", "ankle", "army", "breakfast", "beard"]
   },
   {
     "id": 42,
@@ -375,7 +416,8 @@
     "phonetic": "/ænt/",
     "ko_mean": "이모, 고모, 숙모",
     "en_def": "The sister of your father or mother.",
-    "example": "Your aunt is the sister of your father or mother."
+    "example": "Your aunt is the sister of your father or mother.",
+    "wrong_choices": ["ankle", "army", "atlas", "basket", "bridge"]
   },
   {
     "id": 43,
@@ -384,7 +426,8 @@
     "phonetic": "/əˈweɪk/",
     "ko_mean": "깨어 있는",
     "en_def": "Not sleeping; having your eyes open.",
-    "example": "Alex's eyes are open. He is awake."
+    "example": "Alex's eyes are open. He is awake.",
+    "wrong_choices": ["alike", "crooked", "blank", "correct", "ahead"]
   },
   {
     "id": 44,
@@ -393,7 +436,8 @@
     "phonetic": "/əˈweɪ/",
     "ko_mean": "떨어져, 멀리",
     "en_def": "Moving from one place to another place farther off.",
-    "example": "Penny and Eric are leaving. They are going away from the house."
+    "example": "Penny and Eric are leaving. They are going away from the house.",
+    "wrong_choices": ["again", "above", "always", "alike", "between"]
   },
   {
     "id": 45,
@@ -402,7 +446,8 @@
     "phonetic": "/ˈbeɪ.bi/",
     "ko_mean": "아기",
     "en_def": "A very young child who cannot walk or talk yet.",
-    "example": "This baby drinks some milk."
+    "example": "This baby drinks some milk.",
+    "wrong_choices": ["badge", "bench", "balcony", "blanket", "button"]
   },
   {
     "id": 46,
@@ -411,7 +456,8 @@
     "phonetic": "/bæk/",
     "ko_mean": "등, 뒤쪽",
     "en_def": "The rear part of your body from your neck to your waist.",
-    "example": "Jack wears a football shirt with a number on his back."
+    "example": "Jack wears a football shirt with a number on his back.",
+    "wrong_choices": ["afternoon", "bridge", "breakfast", "cloud", "beach"]
   }
 ,{
     "id": 47,
@@ -420,7 +466,8 @@
     "phonetic": "/bæd/",
     "ko_mean": "나쁜, 상한",
     "en_def": "Not good, broken, or spoiled.",
-    "example": "Omar's apple is not good. It is bad."
+    "example": "Omar's apple is not good. It is bad.",
+    "wrong_choices": ["asleep", "angry", "busy", "awake", "deaf"]
   },
   {
     "id": 48,
@@ -429,7 +476,8 @@
     "phonetic": "/bædʒ/",
     "ko_mean": "배지, 휘장",
     "en_def": "A small sign worn on clothes or a hat to show who you are or what group you belong to.",
-    "example": "David has a badge on his cap."
+    "example": "David has a badge on his cap.",
+    "wrong_choices": ["balcony", "bathroom", "bridge", "bench", "beach"]
   },
   {
     "id": 49,
@@ -438,7 +486,8 @@
     "phonetic": "/bæɡ/",
     "ko_mean": "가방",
     "en_def": "A container made of cloth, paper, or plastic used for carrying things.",
-    "example": "You carry your school books in a bag."
+    "example": "You carry your school books in a bag.",
+    "wrong_choices": ["balcony", "bridge", "beak", "button", "candle"]
   },
   {
     "id": 50,
@@ -447,7 +496,8 @@
     "phonetic": "/beɪk/",
     "ko_mean": "굽다",
     "en_def": "To cook food like bread or cake inside a hot oven.",
-    "example": "Grandmother bakes cakes in an oven."
+    "example": "Grandmother bakes cakes in an oven.",
+    "wrong_choices": ["argue", "belong", "borrow", "brush", "climb"]
   },
   {
     "id": 51,
@@ -456,7 +506,8 @@
     "phonetic": "/ˈbæl.kə.ni/",
     "ko_mean": "발코니, 베란다",
     "en_def": "A small platform with a railing built outside an upper window of a building.",
-    "example": "This house has a balcony. David is standing on the balcony."
+    "example": "This house has a balcony. David is standing on the balcony.",
+    "wrong_choices": ["badge", "beak", "biscuit", "beard", "bubble"]
   },
   {
     "id": 52,
@@ -465,7 +516,8 @@
     "phonetic": "/bɔːl/",
     "ko_mean": "공",
     "en_def": "A round object used in games and sports.",
-    "example": "Jack is kicking a ball."
+    "example": "Jack is kicking a ball.",
+    "wrong_choices": ["balcony", "beach", "bridge", "breakfast", "cloud"]
   },
   {
     "id": 53,
@@ -474,7 +526,8 @@
     "phonetic": "/bəˈluːn/",
     "ko_mean": "풍선",
     "en_def": "A thin rubber bag that gets big and round when you blow air into it.",
-    "example": "Mia is blowing up a red balloon."
+    "example": "Mia is blowing up a red balloon.",
+    "wrong_choices": ["blouse", "brick", "bench", "biscuit", "book"]
   },
   {
     "id": 54,
@@ -483,7 +536,8 @@
     "phonetic": "/bæŋ/",
     "ko_mean": "쾅 하는 소리, 쾅 치다",
     "en_def": "A sudden loud noise, or to hit something hard.",
-    "example": "A bang is a loud noise. The fireworks explode with a bang. The carpenter bangs the nail in."
+    "example": "A bang is a loud noise. The fireworks explode with a bang. The carpenter bangs the nail in.",
+    "wrong_choices": ["beak", "biscuit", "blanket", "butter", "bowl"]
   },
   {
     "id": 55,
@@ -492,7 +546,8 @@
     "phonetic": "/bæŋk/",
     "ko_mean": "은행",
     "en_def": "A safe place where people keep their money.",
-    "example": "A bank is a place to keep your money."
+    "example": "A bank is a place to keep your money.",
+    "wrong_choices": ["beard", "branch", "beak", "bubble", "bridge"]
   },
   {
     "id": 56,
@@ -501,7 +556,8 @@
     "phonetic": "/ˈbɑːr.bə.kjuː/",
     "ko_mean": "바비큐, 야외 구이",
     "en_def": "Cooking food over an open fire outdoors.",
-    "example": "Father is having a barbecue. He is barbecuing the chicken outside."
+    "example": "Father is having a barbecue. He is barbecuing the chicken outside.",
+    "wrong_choices": ["beach", "badge", "bicycle", "bench", "branch"]
   },
   {
     "id": 57,
@@ -510,7 +566,8 @@
     "phonetic": "/bɑːrk/",
     "ko_mean": "짖는 소리, 짖다",
     "en_def": "The sharp, loud sound a dog, fox, or seal makes.",
-    "example": "A bark is the noise an animal makes. Foxes, deer and seals bark."
+    "example": "A bark is the noise an animal makes. Foxes, deer and seals bark.",
+    "wrong_choices": ["bone", "basket", "belt", "bowl", "brick"]
   },
   {
     "id": 58,
@@ -519,7 +576,8 @@
     "phonetic": "/ˈbæs.kɪt/",
     "ko_mean": "바구니",
     "en_def": "A container made of woven strips or wire used to hold or carry things.",
-    "example": "Father carries the shopping in a basket in the supermarket."
+    "example": "Father carries the shopping in a basket in the supermarket.",
+    "wrong_choices": ["beak", "bridge", "beard", "branch", "button"]
   },
   {
     "id": 59,
@@ -528,7 +586,8 @@
     "phonetic": "/bæt/",
     "ko_mean": "방망이, 배트",
     "en_def": "A shaped wooden or metal stick used to hit a ball in games.",
-    "example": "Jack is hitting the ball with a bat."
+    "example": "Jack is hitting the ball with a bat.",
+    "wrong_choices": ["beach", "balcony", "bubble", "breakfast", "bathroom"]
   },
   {
     "id": 60,
@@ -537,7 +596,8 @@
     "phonetic": "/bæθ/",
     "ko_mean": "목욕, 욕조",
     "en_def": "Washing your whole body in a tub of water.",
-    "example": "Eric washes himself in the bath. He has a bath."
+    "example": "Eric washes himself in the bath. He has a bath.",
+    "wrong_choices": ["badge", "beak", "biscuit", "button", "branch"]
   },
   {
     "id": 61,
@@ -546,7 +606,8 @@
     "phonetic": "/beɪð/",
     "ko_mean": "물놀이하다, 목욕하다",
     "en_def": "To swim or wash yourself in the sea, a river, or a tub.",
-    "example": "We like to bathe in the sea."
+    "example": "We like to bathe in the sea.",
+    "wrong_choices": ["borrow", "belong", "bake", "brush", "button"]
   },
   {
     "id": 62,
@@ -555,7 +616,8 @@
     "phonetic": "/ˈbæθ.ruːm/",
     "ko_mean": "욕실, 화장실",
     "en_def": "A room with a bathtub or shower, a sink, and a toilet.",
-    "example": "The bathroom has a wash basin, a toilet and a bathtub."
+    "example": "The bathroom has a wash basin, a toilet and a bathtub.",
+    "wrong_choices": ["beard", "butter", "biscuit", "belt", "bowl"]
   },
   {
     "id": 63,
@@ -564,7 +626,8 @@
     "phonetic": "/biːtʃ/",
     "ko_mean": "해변, 바닷가",
     "en_def": "An area of sand or pebbles beside the sea.",
-    "example": "A beach is beside the sea."
+    "example": "A beach is beside the sea.",
+    "wrong_choices": ["beard", "bedroom", "birthday", "breakfast", "brush"]
   },
   {
     "id": 64,
@@ -573,7 +636,8 @@
     "phonetic": "/biːk/",
     "ko_mean": "부리",
     "en_def": "The hard, pointed mouth of a bird.",
-    "example": "This bird has an orange beak."
+    "example": "This bird has an orange beak.",
+    "wrong_choices": ["bank", "bathroom", "birthday", "breakfast", "bridge"]
   },
   {
     "id": 65,
@@ -582,7 +646,8 @@
     "phonetic": "/bɪrd/",
     "ko_mean": "턱수염",
     "en_def": "Hair that grows on a man's chin and cheeks.",
-    "example": "This man has a beard."
+    "example": "This man has a beard.",
+    "wrong_choices": ["beautiful", "bring", "begin", "between", "borrow"]
   },
   {
     "id": 66,
@@ -591,7 +656,8 @@
     "phonetic": "/biːt/",
     "ko_mean": "두드리다, 치다",
     "en_def": "To hit something again and again to make a sound or rhythm.",
-    "example": "The drummer is beating his drum."
+    "example": "The drummer is beating his drum.",
+    "wrong_choices": ["begin", "belong", "arrive", "argue", "bake"]
   },
   {
     "id": 67,
@@ -600,7 +666,8 @@
     "phonetic": "/ˈbjuː.tə.fəl/",
     "ko_mean": "아름다운, 예쁜",
     "en_def": "Very pretty and nice to look at.",
-    "example": "These flowers are beautiful. They look lovely."
+    "example": "These flowers are beautiful. They look lovely.",
+    "wrong_choices": ["angry", "busy", "careless", "deaf", "asleep"]
   },
   {
     "id": 68,
@@ -609,7 +676,8 @@
     "phonetic": "/bed/",
     "ko_mean": "침대",
     "en_def": "A piece of furniture that you sleep on.",
-    "example": "Omar is sleeping in his bed."
+    "example": "Omar is sleeping in his bed.",
+    "wrong_choices": ["beak", "button", "biscuit", "bowl", "butter"]
   },
   {
     "id": 69,
@@ -618,7 +686,8 @@
     "phonetic": "/ˈbed.ruːm/",
     "ko_mean": "침실",
     "en_def": "A room used for sleeping in.",
-    "example": "Omar is in his bedroom reading."
+    "example": "Omar is in his bedroom reading.",
+    "wrong_choices": ["beak", "beard", "butter", "button", "brick"]
   },
   {
     "id": 70,
@@ -627,7 +696,8 @@
     "phonetic": "/bɪˈfɔːr/",
     "ko_mean": "~하기 전에",
     "en_def": "Earlier than a certain time or action.",
-    "example": "David takes off his clothes before he gets into the bath."
+    "example": "David takes off his clothes before he gets into the bath.",
+    "wrong_choices": ["between", "below", "above", "along", "across"]
   },
   {
     "id": 71,
@@ -636,7 +706,8 @@
     "phonetic": "/bɪˈɡɪn/",
     "ko_mean": "시작하다",
     "en_def": "To start doing something.",
-    "example": "The concert will begin soon. We are waiting for it to start."
+    "example": "The concert will begin soon. We are waiting for it to start.",
+    "wrong_choices": ["belong", "borrow", "brush", "bake", "build"]
   },
   {
     "id": 72,
@@ -645,7 +716,8 @@
     "phonetic": "/bɪˈhaɪnd/",
     "ko_mean": "~의 뒤에",
     "en_def": "At the back of someone or something.",
-    "example": "The children walk behind the teacher. The teacher is in front."
+    "example": "The children walk behind the teacher. The teacher is in front.",
+    "wrong_choices": ["again", "away", "always", "asleep", "blank"]
   },
   {
     "id": 73,
@@ -654,7 +726,8 @@
     "phonetic": "/bel/",
     "ko_mean": "종, 벨",
     "en_def": "A hollow metal object that makes a ringing sound when struck.",
-    "example": "Mrs Nathan rings the bell to get the shopkeeper's attention."
+    "example": "Mrs Nathan rings the bell to get the shopkeeper's attention.",
+    "wrong_choices": ["bread", "beak", "blanket", "butter", "beard"]
   },
   {
     "id": 74,
@@ -663,7 +736,8 @@
     "phonetic": "/bɪˈlɔːŋ/",
     "ko_mean": "~의 소유이다, 속하다",
     "en_def": "To be owned by someone.",
-    "example": "Puan Hasnah has a cat. It belongs to her."
+    "example": "Puan Hasnah has a cat. It belongs to her.",
+    "wrong_choices": ["borrow", "bake", "build", "buy", "break"]
   },
   {
     "id": 75,
@@ -672,7 +746,8 @@
     "phonetic": "/bɪˈloʊ/",
     "ko_mean": "~의 아래에",
     "en_def": "In a lower place than something else.",
-    "example": "I am high up. I can see people below me."
+    "example": "I am high up. I can see people below me.",
+    "wrong_choices": ["again", "always", "away", "asleep", "begin"]
   },
   {
     "id": 76,
@@ -681,7 +756,8 @@
     "phonetic": "/belt/",
     "ko_mean": "벨트, 허리띠",
     "en_def": "A long strip of leather or cloth worn around your waist to hold up trousers.",
-    "example": "Omar wears a belt on his trousers."
+    "example": "Omar wears a belt on his trousers.",
+    "wrong_choices": ["bench", "boat", "bridge", "bottle", "bus"]
   },
   {
     "id": 77,
@@ -690,7 +766,8 @@
     "phonetic": "/bentʃ/",
     "ko_mean": "긴 의자, 벤치",
     "en_def": "A long seat for two or more people, often found in parks.",
-    "example": "A bench is a long seat."
+    "example": "A bench is a long seat.",
+    "wrong_choices": ["beard", "bottle", "bubble", "butcher", "balloon"]
   },
   {
     "id": 78,
@@ -699,7 +776,8 @@
     "phonetic": "/bɪˈtwiːn/",
     "ko_mean": "~의 사이에",
     "en_def": "In the space separating two people or things.",
-    "example": "David is sitting between his father and mother."
+    "example": "David is sitting between his father and mother.",
+    "wrong_choices": ["again", "away", "always", "begin", "bring"]
   },
   {
     "id": 79,
@@ -708,7 +786,8 @@
     "phonetic": "/ˈbaɪ.sə.kəl/",
     "ko_mean": "자전거",
     "en_def": "A vehicle with two wheels that you ride by pushing pedals with your feet.",
-    "example": "A bicycle has two wheels."
+    "example": "A bicycle has two wheels.",
+    "wrong_choices": ["beard", "bird", "blanket", "bottle", "basket"]
   },
   {
     "id": 80,
@@ -717,7 +796,8 @@
     "phonetic": "/bɪɡ/",
     "ko_mean": "큰",
     "en_def": "Large in size.",
-    "example": "An elephant is big. A mouse is not big."
+    "example": "An elephant is big. A mouse is not big.",
+    "wrong_choices": ["blank", "correct", "crooked", "cloud", "candle"]
   },
   {
     "id": 81,
@@ -726,7 +806,8 @@
     "phonetic": "/bɝːd/",
     "ko_mean": "새",
     "en_def": "An animal with feathers and wings that lays eggs.",
-    "example": "A bird has feathers. Most birds fly."
+    "example": "A bird has feathers. Most birds fly.",
+    "wrong_choices": ["belt", "bottle", "brick", "bench", "bus"]
   },
   {
     "id": 82,
@@ -735,7 +816,8 @@
     "phonetic": "/kəˈner.i/",
     "ko_mean": "카나리아",
     "en_def": "A small yellow songbird often kept as a pet.",
-    "example": "The yellow canary sings a sweet song."
+    "example": "The yellow canary sings a sweet song.",
+    "wrong_choices": ["candle", "camera", "carpet", "bucket", "belt"]
   },
   {
     "id": 83,
@@ -744,7 +826,8 @@
     "phonetic": "/ˈkɑː.kɚ.əl/",
     "ko_mean": "수탉",
     "en_def": "A young male chicken with bright feathers.",
-    "example": "The cockerel crows early in the morning."
+    "example": "The cockerel crows early in the morning.",
+    "wrong_choices": ["candle", "carpet", "cup", "bottle", "button"]
   },
   {
     "id": 84,
@@ -753,7 +836,8 @@
     "phonetic": "/kroʊ/",
     "ko_mean": "까마귀",
     "en_def": "A large black bird with a loud, harsh call.",
-    "example": "A black crow is sitting on the branch."
+    "example": "A black crow is sitting on the branch.",
+    "wrong_choices": ["bridge", "bus", "bathroom", "city", "factory"]
   },
   {
     "id": 85,
@@ -762,7 +846,8 @@
     "phonetic": "/dʌk/",
     "ko_mean": "오리",
     "en_def": "A water bird with a flat bill and webbed feet for swimming.",
-    "example": "The duck swims in the pond."
+    "example": "The duck swims in the pond.",
+    "wrong_choices": ["candle", "brick", "broom", "chalk", "bench"]
   },
   {
     "id": 86,
@@ -771,7 +856,8 @@
     "phonetic": "/ˈiː.ɡəl/",
     "ko_mean": "독수리",
     "en_def": "A very large, strong bird with sharp eyesight that hunts.",
-    "example": "The eagle spreads its wide wings."
+    "example": "The eagle spreads its wide wings.",
+    "wrong_choices": ["bottle", "bench", "candle", "crab", "bucket"]
   },
   {
     "id": 87,
@@ -780,7 +866,8 @@
     "phonetic": "/ɡuːs/",
     "ko_mean": "거위",
     "en_def": "A large water bird with a long neck, bigger than a duck.",
-    "example": "The goose walks near the lake."
+    "example": "The goose walks near the lake.",
+    "wrong_choices": ["candle", "bottle", "carpet", "cloud", "button"]
   },
   {
     "id": 88,
@@ -789,7 +876,8 @@
     "phonetic": "/hɔːk/",
     "ko_mean": "매",
     "en_def": "A sharp-eyed hunting bird with curved claws and a hooked beak.",
-    "example": "The hawk perches on a wooden post."
+    "example": "The hawk perches on a wooden post.",
+    "wrong_choices": ["candle", "carpet", "bathroom", "bridge", "cinema"]
   },
   {
     "id": 89,
@@ -798,7 +886,8 @@
     "phonetic": "/hen/",
     "ko_mean": "암탉",
     "en_def": "A female chicken that lays eggs.",
-    "example": "The hen lays eggs on the farm."
+    "example": "The hen lays eggs on the farm.",
+    "wrong_choices": ["candle", "broom", "bicycle", "carpenter", "bucket"]
   },
   {
     "id": 90,
@@ -807,7 +896,8 @@
     "phonetic": "/aʊl/",
     "ko_mean": "올빼미, 부엉이",
     "en_def": "A bird with big round eyes that hunts at night.",
-    "example": "The owl sits quietly on a tree branch."
+    "example": "The owl sits quietly on a tree branch.",
+    "wrong_choices": ["bridge", "bus", "clinic", "city", "bathroom"]
   },
   {
     "id": 91,
@@ -816,7 +906,8 @@
     "phonetic": "/ˈpær.ət/",
     "ko_mean": "앵무새",
     "en_def": "A brightly coloured tropical bird that can copy human speech.",
-    "example": "The colourful parrot can talk."
+    "example": "The colourful parrot can talk.",
+    "wrong_choices": ["carpet", "candle", "balloon", "blanket", "socks"]
   },
   {
     "id": 92,
@@ -825,7 +916,8 @@
     "phonetic": "/ˈpiː.kɑːk/",
     "ko_mean": "공작",
     "en_def": "A large bird with very long, bright blue and green tail feathers.",
-    "example": "The peacock has beautiful tail feathers."
+    "example": "The peacock has beautiful tail feathers.",
+    "wrong_choices": ["bottle", "carpet", "crab", "caterpillar", "basket"]
   },
   {
     "id": 93,
@@ -834,7 +926,8 @@
     "phonetic": "/ˈpeŋ.ɡwɪn/",
     "ko_mean": "펭귄",
     "en_def": "A black and white sea bird that cannot fly but swims very well.",
-    "example": "A penguin is a bird that cannot fly."
+    "example": "A penguin is a bird that cannot fly.",
+    "wrong_choices": ["broom", "candle", "carpet", "bicycle", "cube"]
   },
   {
     "id": 94,
@@ -843,7 +936,8 @@
     "phonetic": "/ˈpɪdʒ.ən/",
     "ko_mean": "비둘기",
     "en_def": "A plump grey bird often seen walking in city parks and streets.",
-    "example": "The pigeon pecks at crumbs on the ground."
+    "example": "The pigeon pecks at crumbs on the ground.",
+    "wrong_choices": ["candle", "carpet", "broom", "bottle", "cloud"]
   },
   {
     "id": 95,
@@ -852,7 +946,8 @@
     "phonetic": "/kweɪl/",
     "ko_mean": "메추라기",
     "en_def": "A small, round brown bird with a short tail.",
-    "example": "The small quail hides in the tall grass."
+    "example": "The small quail hides in the tall grass.",
+    "wrong_choices": ["bridge", "cinema", "factory", "cloud", "clinic"]
   },
   {
     "id": 96,
@@ -861,7 +956,8 @@
     "phonetic": "/ˈsiː.ɡʌl/",
     "ko_mean": "갈매기",
     "en_def": "A white and grey sea bird with long wings that lives near the ocean.",
-    "example": "The seagull flies over the beach."
+    "example": "The seagull flies over the beach.",
+    "wrong_choices": ["bench", "bathroom", "brick", "bottle", "belt"]
   },
   {
     "id": 97,
@@ -870,7 +966,8 @@
     "phonetic": "/ˈspær.oʊ/",
     "ko_mean": "참새",
     "en_def": "A very small brown and grey bird seen almost everywhere.",
-    "example": "A little sparrow hops on the fence."
+    "example": "A little sparrow hops on the fence.",
+    "wrong_choices": ["bench", "bottle", "brick", "broom", "belt"]
   },
   {
     "id": 98,
@@ -879,7 +976,8 @@
     "phonetic": "/ˈswɑː.loʊ/",
     "ko_mean": "제비",
     "en_def": "A small fast-flying bird with long pointed wings and a forked tail.",
-    "example": "The swallow flies quickly through the air."
+    "example": "The swallow flies quickly through the air.",
+    "wrong_choices": ["bench", "bathroom", "bedroom", "crab", "factory"]
   },
   {
     "id": 99,
@@ -888,7 +986,8 @@
     "phonetic": "/swɑːn/",
     "ko_mean": "백조",
     "en_def": "A large graceful white water bird with a very long curved neck.",
-    "example": "The white swan glides across the water."
+    "example": "The white swan glides across the water.",
+    "wrong_choices": ["candle", "broom", "brick", "ceiling", "carpet"]
   },
   {
     "id": 100,
@@ -897,7 +996,8 @@
     "phonetic": "/ˈtɝː.ki/",
     "ko_mean": "칠면조",
     "en_def": "A large farm bird with a fan-shaped tail and bare head.",
-    "example": "The turkey is a big bird on the farm."
+    "example": "The turkey is a big bird on the farm.",
+    "wrong_choices": ["bucket", "bicycle", "carpet", "cart", "brick"]
   },
   {
     "id": 101,
@@ -906,7 +1006,8 @@
     "phonetic": "/ˈwʊdˌpek.ɚ/",
     "ko_mean": "딱따구리",
     "en_def": "A bird with a strong sharp beak that taps holes into tree trunks.",
-    "example": "The woodpecker pecks at the tree trunk."
+    "example": "The woodpecker pecks at the tree trunk.",
+    "wrong_choices": ["button", "candle", "carpet", "bottle", "cloud"]
   },
   {
     "id": 102,
@@ -915,7 +1016,8 @@
     "phonetic": "/ˈbɝːθ.deɪ/",
     "ko_mean": "생일",
     "en_def": "The special day each year when you celebrate the day you were born.",
-    "example": "It is my birthday today. Can you see how old I am?"
+    "example": "It is my birthday today. Can you see how old I am?",
+    "wrong_choices": ["beak", "bridge", "beard", "brick", "branch"]
   },
   {
     "id": 103,
@@ -924,7 +1026,8 @@
     "phonetic": "/ˈbɪs.kɪt/",
     "ko_mean": "비스킷, 과자",
     "en_def": "A small, flat, crisp sweet cake or cookie.",
-    "example": "Mia is taking a biscuit from the plate."
+    "example": "Mia is taking a biscuit from the plate.",
+    "wrong_choices": ["bridge", "beach", "bus", "bathroom", "boat"]
   },
   {
     "id": 104,
@@ -933,7 +1036,8 @@
     "phonetic": "/blæk/",
     "ko_mean": "검은색, 검은",
     "en_def": "The darkest colour, like the night sky without stars.",
-    "example": "The black cat is chasing the black bird."
+    "example": "The black cat is chasing the black bird.",
+    "wrong_choices": ["again", "always", "between", "belong", "bring"]
   },
   {
     "id": 105,
@@ -942,7 +1046,8 @@
     "phonetic": "/blæŋk/",
     "ko_mean": "빈, 아무것도 쓰이지 않은",
     "en_def": "Empty, with nothing written or drawn on it.",
-    "example": "This paper is blank. There is no writing on it."
+    "example": "This paper is blank. There is no writing on it.",
+    "wrong_choices": ["busy", "angry", "asleep", "awake", "deaf"]
   },
   {
     "id": 106,
@@ -951,7 +1056,8 @@
     "phonetic": "/ˈblæŋ.kɪt/",
     "ko_mean": "담요",
     "en_def": "A large warm cover put on a bed.",
-    "example": "We put a blanket on the bed to keep warm."
+    "example": "We put a blanket on the bed to keep warm.",
+    "wrong_choices": ["bridge", "beak", "bubble", "bicycle", "biscuit"]
   },
   {
     "id": 107,
@@ -960,7 +1066,8 @@
     "phonetic": "/blɑːk/",
     "ko_mean": "블록, 쌓기나무",
     "en_def": "A solid piece of wood or plastic used as a toy for building.",
-    "example": "Gita is building a tower with blocks."
+    "example": "Gita is building a tower with blocks.",
+    "wrong_choices": ["beard", "cloud", "breakfast", "beach", "birthday"]
   },
   {
     "id": 108,
@@ -969,7 +1076,8 @@
     "phonetic": "/blaʊs/",
     "ko_mean": "블라우스",
     "en_def": "A light shirt worn by girls or women.",
-    "example": "Susan does not like her mother's blouse."
+    "example": "Susan does not like her mother's blouse.",
+    "wrong_choices": ["below", "bring", "between", "begin", "belong"]
   },
   {
     "id": 109,
@@ -978,7 +1086,8 @@
     "phonetic": "/bloʊ/",
     "ko_mean": "불다, 입김",
     "en_def": "To push air out of your mouth, or when wind moves.",
-    "example": "David is blowing out the candles. He is giving a big blow."
+    "example": "David is blowing out the candles. He is giving a big blow.",
+    "wrong_choices": ["bring", "belong", "borrow", "bathe", "begin"]
   },
   {
     "id": 110,
@@ -987,7 +1096,8 @@
     "phonetic": "/bluː/",
     "ko_mean": "파란색, 파란",
     "en_def": "The colour of a clear sky on a sunny day.",
-    "example": "Mr Nathan drives a blue car."
+    "example": "Mr Nathan drives a blue car.",
+    "wrong_choices": ["above", "between", "begin", "belong", "always"]
   },
   {
     "id": 111,
@@ -996,7 +1106,8 @@
     "phonetic": "/boʊt/",
     "ko_mean": "배, 보트",
     "en_def": "A small vehicle that travels on water.",
-    "example": "A boat floats on the river."
+    "example": "A boat floats on the river.",
+    "wrong_choices": ["brick", "bench", "bathroom", "bedroom", "beard"]
   },
   {
     "id": 112,
@@ -1005,7 +1116,8 @@
     "phonetic": "/ˈbɑː.di/",
     "ko_mean": "몸, 신체",
     "en_def": "The whole physical structure of a person or animal.",
-    "example": "You should take care of your body."
+    "example": "You should take care of your body.",
+    "wrong_choices": ["bring", "begin", "above", "between", "belong"]
   },
   {
     "id": 113,
@@ -1014,7 +1126,8 @@
     "phonetic": "/boʊn/",
     "ko_mean": "뼈",
     "en_def": "One of the hard white parts inside your body that form your skeleton.",
-    "example": "A bone is hard. The lion is chewing on a bone."
+    "example": "A bone is hard. The lion is chewing on a bone.",
+    "wrong_choices": ["bathroom", "bubble", "breakfast", "cloud", "blanket"]
   },
   {
     "id": 114,
@@ -1023,7 +1136,8 @@
     "phonetic": "/bʊk/",
     "ko_mean": "책",
     "en_def": "Pages of paper fastened together inside a cover for reading.",
-    "example": "Father is reading a book to me."
+    "example": "Father is reading a book to me.",
+    "wrong_choices": ["brick", "bowl", "beak", "button", "broom"]
   },
   {
     "id": 115,
@@ -1032,7 +1146,8 @@
     "phonetic": "/ˈbɑːr.oʊ/",
     "ko_mean": "빌리다",
     "en_def": "To take and use something that belongs to someone else and return it later.",
-    "example": "I borrow a pen from my sister. I will return it later."
+    "example": "I borrow a pen from my sister. I will return it later.",
+    "wrong_choices": ["bake", "begin", "belong", "breathe", "burn"]
   },
   {
     "id": 116,
@@ -1041,7 +1156,8 @@
     "phonetic": "/ˈbɑː.təl/",
     "ko_mean": "병",
     "en_def": "A tall container with a narrow neck used for holding liquids.",
-    "example": "Jack is pouring water from the bottle."
+    "example": "Jack is pouring water from the bottle.",
+    "wrong_choices": ["beard", "book", "button", "badge", "blanket"]
   },
   {
     "id": 117,
@@ -1050,7 +1166,8 @@
     "phonetic": "/ˈbɑː.təm/",
     "ko_mean": "맨 아래, 바닥",
     "en_def": "The lowest part of something.",
-    "example": "The cat is at the top of the ladder. Eric is at the bottom."
+    "example": "The cat is at the top of the ladder. Eric is at the bottom.",
+    "wrong_choices": ["breakfast", "beard", "butter", "bubble", "biscuit"]
   },
   {
     "id": 118,
@@ -1059,7 +1176,8 @@
     "phonetic": "/boʊ/, /baʊ/",
     "ko_mean": "리본 / 허리 숙여 인사하다",
     "en_def": "A ribbon tied with two loops, or bending your head and body forward to greet.",
-    "example": "Mia has a bow in her hair. The children bow to the audience at the end of the concert."
+    "example": "Mia has a bow in her hair. The children bow to the audience at the end of the concert.",
+    "wrong_choices": ["bridge", "bathroom", "boat", "bus", "bench"]
   },
   {
     "id": 119,
@@ -1068,7 +1186,8 @@
     "phonetic": "/boʊl/",
     "ko_mean": "그릇, 사발",
     "en_def": "A deep round dish used for soup, rice, or cereal.",
-    "example": "Rahul has some soup in his bowl."
+    "example": "Rahul has some soup in his bowl.",
+    "wrong_choices": ["bicycle", "button", "belt", "bridge", "badge"]
   },
   {
     "id": 120,
@@ -1077,7 +1196,8 @@
     "phonetic": "/bɑːks/",
     "ko_mean": "상자",
     "en_def": "A container with flat sides and a lid used for keeping things.",
-    "example": "These new shoes are in the box."
+    "example": "These new shoes are in the box.",
+    "wrong_choices": ["bubble", "butter", "biscuit", "beak", "bread"]
   },
   {
     "id": 121,
@@ -1086,7 +1206,8 @@
     "phonetic": "/bɔɪ/",
     "ko_mean": "소년, 남자아이",
     "en_def": "A male child.",
-    "example": "These boys are playing football."
+    "example": "These boys are playing football.",
+    "wrong_choices": ["brick", "bottle", "basket", "button", "bucket"]
   },
   {
     "id": 122,
@@ -1095,7 +1216,8 @@
     "phonetic": "/bræntʃ/",
     "ko_mean": "나뭇가지",
     "en_def": "A woody part of a tree that grows out from the main trunk.",
-    "example": "A branch is part of a tree. Branches grow from the trunk."
+    "example": "A branch is part of a tree. Branches grow from the trunk.",
+    "wrong_choices": ["bottle", "belt", "bus", "button", "boat"]
   },
   {
     "id": 123,
@@ -1104,7 +1226,8 @@
     "phonetic": "/bred/",
     "ko_mean": "빵",
     "en_def": "A common food made by baking dough of flour and water.",
-    "example": "The shop sells lots of bread. Bread is made of flour."
+    "example": "The shop sells lots of bread. Bread is made of flour.",
+    "wrong_choices": ["brick", "bottle", "blanket", "button", "belt"]
   },
   {
     "id": 124,
@@ -1113,7 +1236,8 @@
     "phonetic": "/breɪk/",
     "ko_mean": "깨뜨리다, 부서지다",
     "en_def": "To separate into pieces by dropping or hitting.",
-    "example": "Glass can break when you drop it. Mia broke the glass."
+    "example": "Glass can break when you drop it. Mia broke the glass.",
+    "wrong_choices": ["belong", "breathe", "bake", "bathe", "argue"]
   },
   {
     "id": 125,
@@ -1122,7 +1246,8 @@
     "phonetic": "/ˈbrek.fəst/",
     "ko_mean": "아침 식사",
     "en_def": "The first meal you eat in the morning.",
-    "example": "We eat breakfast in the morning."
+    "example": "We eat breakfast in the morning.",
+    "wrong_choices": ["balcony", "belt", "brick", "bridge", "blanket"]
   },
   {
     "id": 126,
@@ -1131,7 +1256,8 @@
     "phonetic": "/briːð/",
     "ko_mean": "숨쉬다, 호흡하다",
     "en_def": "To take air into your lungs and let it out again.",
-    "example": "Omar breathes in and out through his nose."
+    "example": "Omar breathes in and out through his nose.",
+    "wrong_choices": ["borrow", "build", "belong", "bring", "bake"]
   },
   {
     "id": 127,
@@ -1140,7 +1266,8 @@
     "phonetic": "/brɪk/",
     "ko_mean": "벽돌",
     "en_def": "A hard rectangular block of baked clay used for building walls.",
-    "example": "The man is building a wall with bricks."
+    "example": "The man is building a wall with bricks.",
+    "wrong_choices": ["beard", "breakfast", "bubble", "butter", "birthday"]
   },
   {
     "id": 128,
@@ -1149,7 +1276,8 @@
     "phonetic": "/brɪdʒ/",
     "ko_mean": "다리",
     "en_def": "A structure built over a river or road so people and cars can cross.",
-    "example": "Uncle Jim is crossing the bridge. The bridge is over a river."
+    "example": "Uncle Jim is crossing the bridge. The bridge is over a river.",
+    "wrong_choices": ["button", "beard", "breakfast", "bowl", "biscuit"]
   },
   {
     "id": 129,
@@ -1158,7 +1286,8 @@
     "phonetic": "/brɪŋ/",
     "ko_mean": "가져오다, 데려오다",
     "en_def": "To carry something or someone to the place where you are.",
-    "example": "Mother brings the food to the table."
+    "example": "Mother brings the food to the table.",
+    "wrong_choices": ["belong", "breathe", "begin", "arrive", "argue"]
   },
   {
     "id": 130,
@@ -1167,7 +1296,8 @@
     "phonetic": "/bruːm/",
     "ko_mean": "빗자루",
     "en_def": "A brush with a long handle used for sweeping floors.",
-    "example": "Puan Hasnah sweeps the floor with a broom."
+    "example": "Puan Hasnah sweeps the floor with a broom.",
+    "wrong_choices": ["bottle", "bowl", "bed", "boat", "beak"]
   },
   {
     "id": 131,
@@ -1176,7 +1306,8 @@
     "phonetic": "/braʊn/",
     "ko_mean": "갈색, 갈색의",
     "en_def": "The colour of soil, chocolate, or tree bark.",
-    "example": "Eric is wearing a brown shirt and brown trousers."
+    "example": "Eric is wearing a brown shirt and brown trousers.",
+    "wrong_choices": ["between", "above", "begin", "belong", "always"]
   },
   {
     "id": 132,
@@ -1185,7 +1316,8 @@
     "phonetic": "/brʌʃ/",
     "ko_mean": "빗, 솔 / 빗질하다",
     "en_def": "A tool with stiff hairs used for tidying hair or cleaning, or to use it.",
-    "example": "Susan brushes her hair. Mother scrubs the floor with a brush."
+    "example": "Susan brushes her hair. Mother scrubs the floor with a brush.",
+    "wrong_choices": ["bridge", "boat", "begin", "bring", "borrow"]
   },
   {
     "id": 133,
@@ -1194,7 +1326,8 @@
     "phonetic": "/ˈbʌb.əl/",
     "ko_mean": "비눗방울, 거품",
     "en_def": "A thin, round ball of soap and water filled with air.",
-    "example": "A bubble is round and filled with air. It is fun to blow bubbles."
+    "example": "A bubble is round and filled with air. It is fun to blow bubbles.",
+    "wrong_choices": ["brick", "bench", "bottle", "belt", "basket"]
   },
   {
     "id": 134,
@@ -1203,7 +1336,8 @@
     "phonetic": "/ˈbʌk.ɪt/",
     "ko_mean": "양동이",
     "en_def": "A round open container with a handle used for carrying water or grain.",
-    "example": "The farmer carries grain in a bucket."
+    "example": "The farmer carries grain in a bucket.",
+    "wrong_choices": ["button", "beak", "bridge", "belt", "broom"]
   },
   {
     "id": 135,
@@ -1212,7 +1346,8 @@
     "phonetic": "/bɪld/",
     "ko_mean": "짓다, 만들다",
     "en_def": "To make something by putting parts or materials together.",
-    "example": "We build a house with our blocks."
+    "example": "We build a house with our blocks.",
+    "wrong_choices": ["borrow", "breathe", "belong", "bathe", "brush"]
   },
   {
     "id": 136,
@@ -1221,7 +1356,8 @@
     "phonetic": "/ˈbɪl.dɪŋ/",
     "ko_mean": "건물",
     "en_def": "A structure with walls and a roof, such as a house or school.",
-    "example": "Here are some buildings."
+    "example": "Here are some buildings.",
+    "wrong_choices": ["between", "above", "always", "bring", "across"]
   },
   {
     "id": 137,
@@ -1230,7 +1366,8 @@
     "phonetic": "/ˈsɪn.ə.mə/",
     "ko_mean": "영화관",
     "en_def": "A building where people go to watch movies on a big screen.",
-    "example": "We watch movies at the cinema."
+    "example": "We watch movies at the cinema.",
+    "wrong_choices": ["candle", "cup", "cage", "crayon", "cheek"]
   },
   {
     "id": 138,
@@ -1239,7 +1376,8 @@
     "phonetic": "/ˈfaɪr ˌsteɪ.ʃən/",
     "ko_mean": "소방서",
     "en_def": "A building where firefighters stay and fire engines are kept.",
-    "example": "Red fire engines park inside the fire station."
+    "example": "Red fire engines park inside the fire station.",
+    "wrong_choices": ["cup", "camera", "candle", "cap", "crayon"]
   },
   {
     "id": 139,
@@ -1248,7 +1386,8 @@
     "phonetic": "/skuːl/",
     "ko_mean": "학교",
     "en_def": "A place where children go to learn from teachers.",
-    "example": "Children go to school to study and play."
+    "example": "Children go to school to study and play.",
+    "wrong_choices": ["candle", "crane", "carpet", "cloud", "cheese"]
   },
   {
     "id": 140,
@@ -1257,7 +1396,8 @@
     "phonetic": "/ʃɑːp/",
     "ko_mean": "가게, 상점",
     "en_def": "A building or room where things are sold.",
-    "example": "We can buy toys and furniture at a shop."
+    "example": "We can buy toys and furniture at a shop.",
+    "wrong_choices": ["cloud", "cheek", "candle", "crab", "beard"]
   },
   {
     "id": 141,
@@ -1266,7 +1406,8 @@
     "phonetic": "/haʊs/",
     "ko_mean": "집, 주택",
     "en_def": "A building made for a family to live in.",
-    "example": "A family lives together in a house."
+    "example": "A family lives together in a house.",
+    "wrong_choices": ["cup", "candle", "crayon", "button", "coin"]
   },
   {
     "id": 142,
@@ -1275,7 +1416,8 @@
     "phonetic": "/ˈfæk.tɚ.i/",
     "ko_mean": "공장",
     "en_def": "A large building where machines are used to make goods.",
-    "example": "Many workers and machines make things in a factory."
+    "example": "Many workers and machines make things in a factory.",
+    "wrong_choices": ["candle", "cup", "cheek", "cap", "coin"]
   },
   {
     "id": 143,
@@ -1284,7 +1426,8 @@
     "phonetic": "/bʌn/",
     "ko_mean": "작고 둥근 빵",
     "en_def": "A small round bread roll that can be sweet or savoury.",
-    "example": "Susan is eating a bun. Buns can be sweet or savoury."
+    "example": "Susan is eating a bun. Buns can be sweet or savoury.",
+    "wrong_choices": ["bridge", "button", "belt", "brick", "basket"]
   },
   {
     "id": 144,
@@ -1293,7 +1436,8 @@
     "phonetic": "/bɝːn/",
     "ko_mean": "타다, 불타다",
     "en_def": "To be on fire and give off heat and light.",
-    "example": "The wood burns on the fire."
+    "example": "The wood burns on the fire.",
+    "wrong_choices": ["borrow", "buy", "belong", "brush", "build"]
   },
   {
     "id": 145,
@@ -1302,7 +1446,8 @@
     "phonetic": "/bʌs/",
     "ko_mean": "버스",
     "en_def": "A large road vehicle that carries many passengers.",
-    "example": "Mrs Nathan wants to catch the bus. A bus can carry many people."
+    "example": "Mrs Nathan wants to catch the bus. A bus can carry many people.",
+    "wrong_choices": ["button", "bottle", "beard", "bread", "brick"]
   },
   {
     "id": 146,
@@ -1311,7 +1456,8 @@
     "phonetic": "/ˈbʌs ˌstɑːp/",
     "ko_mean": "버스 정류장",
     "en_def": "A marked place by the road where buses stop for people to get on and off.",
-    "example": "People get on and off at the bus stop."
+    "example": "People get on and off at the bus stop.",
+    "wrong_choices": ["button", "biscuit", "butter", "beard", "bowl"]
   },
   {
     "id": 147,
@@ -1320,7 +1466,8 @@
     "phonetic": "/ˈbɪz.i/",
     "ko_mean": "바쁜",
     "en_def": "Having a lot of work or things to do.",
-    "example": "Puan Hasnah has a lot of work to do. She is busy."
+    "example": "Puan Hasnah has a lot of work to do. She is busy.",
+    "wrong_choices": ["asleep", "alike", "blank", "crooked", "dead"]
   },
   {
     "id": 148,
@@ -1329,7 +1476,8 @@
     "phonetic": "/ˈbʊtʃ.ɚ/",
     "ko_mean": "정육점 주인, 정육점",
     "en_def": "A person or shop that prepares and sells meat.",
-    "example": "Mother goes to the butcher to buy meat."
+    "example": "Mother goes to the butcher to buy meat.",
+    "wrong_choices": ["beach", "bedroom", "bathroom", "balcony", "clinic"]
   },
   {
     "id": 149,
@@ -1338,7 +1486,8 @@
     "phonetic": "/ˈbʌt.ɚ/",
     "ko_mean": "버터",
     "en_def": "A soft yellow food made from cream that you spread on bread.",
-    "example": "Omar spreads butter on the bread."
+    "example": "Omar spreads butter on the bread.",
+    "wrong_choices": ["brick", "button", "beard", "bench", "broom"]
   },
   {
     "id": 150,
@@ -1347,7 +1496,8 @@
     "phonetic": "/ˈbʌt.ən/",
     "ko_mean": "단추 / 단추를 잠그다",
     "en_def": "A small round fastener sewn onto clothes, or to fasten clothes with it.",
-    "example": "Rahul has five buttons on his shirt. He can button them himself."
+    "example": "Rahul has five buttons on his shirt. He can button them himself.",
+    "wrong_choices": ["bridge", "beach", "boat", "bench", "bus"]
   },
   {
     "id": 151,
@@ -1356,7 +1506,8 @@
     "phonetic": "/baɪ/",
     "ko_mean": "사다, 구매하다",
     "en_def": "To get something by paying money for it.",
-    "example": "Penny is buying some bread. She is paying for the bread with money."
+    "example": "Penny is buying some bread. She is paying for the bread with money.",
+    "wrong_choices": ["belong", "breathe", "crawl", "arrive", "argue"]
   },
   {
     "id": 152,
@@ -1365,7 +1516,8 @@
     "phonetic": "/keɪdʒ/",
     "ko_mean": "새장, 우리",
     "en_def": "A box made of wires or bars for keeping birds or small animals.",
-    "example": "The hamster is running on the wheel in its cage."
+    "example": "The hamster is running on the wheel in its cage.",
+    "wrong_choices": ["calendar", "cloud", "candle", "cheek", "coin"]
   },
   {
     "id": 153,
@@ -1374,7 +1526,8 @@
     "phonetic": "/keɪk/",
     "ko_mean": "케이크",
     "en_def": "A sweet baked food made from flour, sugar, eggs, and butter.",
-    "example": "There are many different kinds of cake."
+    "example": "There are many different kinds of cake.",
+    "wrong_choices": ["choose", "carry", "between", "bring", "come"]
   },
   {
     "id": 154,
@@ -1383,7 +1536,8 @@
     "phonetic": "/ˈkæl.ən.dər/",
     "ko_mean": "달력",
     "en_def": "a chart or pages showing the days, weeks, and months of a year",
-    "example": "We look at the calendar to find the date."
+    "example": "We look at the calendar to find the date.",
+    "wrong_choices": ["candle", "cheese", "carpet", "cup", "ceiling"]
   },
   {
     "id": 155,
@@ -1392,7 +1546,8 @@
     "phonetic": "/kæf/",
     "ko_mean": "송아지",
     "en_def": "a young cow or bull",
-    "example": "A calf is a young cow."
+    "example": "A calf is a young cow.",
+    "wrong_choices": ["candle", "carpet", "coin", "cup", "cloud"]
   },
   {
     "id": 156,
@@ -1401,7 +1556,8 @@
     "phonetic": "/kɔːl/",
     "ko_mean": "부르다, 외치다",
     "en_def": "to shout or speak loudly to get someone's attention",
-    "example": "Susan is calling to her friend."
+    "example": "Susan is calling to her friend.",
+    "wrong_choices": ["catch", "cut", "chop", "choose", "cover"]
   },
   {
     "id": 157,
@@ -1410,7 +1566,8 @@
     "phonetic": "/ˈkæm.rə/",
     "ko_mean": "카메라, 사진기",
     "en_def": "a machine used for taking photographs or making videos",
-    "example": "We take photographs with a camera."
+    "example": "We take photographs with a camera.",
+    "wrong_choices": ["carpet", "cup", "cheese", "candle", "cap"]
   },
   {
     "id": 158,
@@ -1419,7 +1576,8 @@
     "phonetic": "/kæmp/",
     "ko_mean": "야영지, 캠프; 캠핑하다",
     "en_def": "a place where people stay in tents for a short time outdoors",
-    "example": "The boys are camping here. There are two tents in this camp."
+    "example": "The boys are camping here. There are two tents in this camp.",
+    "wrong_choices": ["cup", "cheek", "coin", "candle", "comb"]
   },
   {
     "id": 159,
@@ -1428,7 +1586,8 @@
     "phonetic": "/kæn/",
     "ko_mean": "~할 수 있다",
     "en_def": "to be able to do something or know how to do it",
-    "example": "I know how to swim. I can swim."
+    "example": "I know how to swim. I can swim.",
+    "wrong_choices": ["call", "catch", "close", "carry", "compare"]
   },
   {
     "id": 160,
@@ -1437,7 +1596,8 @@
     "phonetic": "/ˈkæn.dəl/",
     "ko_mean": "양초",
     "en_def": "a stick of wax with a string inside that burns to give light",
-    "example": "There is only one candle on the cake."
+    "example": "There is only one candle on the cake.",
+    "wrong_choices": ["cave", "city", "cinema", "clinic", "ceiling"]
   },
   {
     "id": 161,
@@ -1446,7 +1606,8 @@
     "phonetic": "/kænˈtiːn/",
     "ko_mean": "구내식당, 매점",
     "en_def": "a place in a school or workplace where food and drinks are sold",
-    "example": "We buy food and drink at the school canteen."
+    "example": "We buy food and drink at the school canteen.",
+    "wrong_choices": ["candle", "cloud", "cheek", "carpet", "crayon"]
   },
   {
     "id": 162,
@@ -1455,7 +1616,8 @@
     "phonetic": "/kæp/",
     "ko_mean": "모자(챙이 있는 모자)",
     "en_def": "a soft flat hat with a curved part at the front",
-    "example": "Do you like my new cap?"
+    "example": "Do you like my new cap?",
+    "wrong_choices": ["choose", "carry", "come", "compare", "continue"]
   },
   {
     "id": 163,
@@ -1464,7 +1626,8 @@
     "phonetic": "/kɑːr/",
     "ko_mean": "자동차",
     "en_def": "a road vehicle with four wheels and an engine that carries people",
-    "example": "Father wants to buy an electric car."
+    "example": "Father wants to buy an electric car.",
+    "wrong_choices": ["cheek", "cloud", "cave", "cheese", "chick"]
   },
   {
     "id": 164,
@@ -1473,7 +1636,8 @@
     "phonetic": "/kɑːrd/",
     "ko_mean": "카드",
     "en_def": "a piece of thick paper with a picture and a message sent on special days",
-    "example": "Susan gives me a card on my birthday."
+    "example": "Susan gives me a card on my birthday.",
+    "wrong_choices": ["cave", "cloud", "ceiling", "city", "coast"]
   },
   {
     "id": 165,
@@ -1482,7 +1646,8 @@
     "phonetic": "/ˈker.fəl/",
     "ko_mean": "조심성 있는, 주의 깊은",
     "en_def": "thinking about what you are doing so you do not make mistakes or get hurt",
-    "example": "Mia is careful. She will not drop the tray."
+    "example": "Mia is careful. She will not drop the tray.",
+    "wrong_choices": ["crooked", "blank", "alike", "across"]
   },
   {
     "id": 166,
@@ -1491,7 +1656,8 @@
     "phonetic": "/ˈker.ləs/",
     "ko_mean": "부주의한, 조심성 없는",
     "en_def": "not paying enough attention, which causes mistakes or accidents",
-    "example": "Jack is careless. He has dropped the plates."
+    "example": "Jack is careless. He has dropped the plates.",
+    "wrong_choices": ["crooked", "blank", "alike", "above"]
   },
   {
     "id": 167,
@@ -1500,7 +1666,8 @@
     "phonetic": "/ˈkɑːr.pən.tər/",
     "ko_mean": "목수",
     "en_def": "a person whose job is making and fixing wooden objects and buildings",
-    "example": "A carpenter makes things out of wood."
+    "example": "A carpenter makes things out of wood.",
+    "wrong_choices": ["caterpillar", "cloud", "candle", "cheek", "carpet"]
   },
   {
     "id": 168,
@@ -1509,7 +1676,8 @@
     "phonetic": "/ˈkɑːr.pɪt/",
     "ko_mean": "카펫, 양탄자",
     "en_def": "a thick heavy woven covering for a floor",
-    "example": "A carpet is used to cover the floor."
+    "example": "A carpet is used to cover the floor.",
+    "wrong_choices": ["candle", "cloud", "cheek", "coin", "cup"]
   },
   {
     "id": 169,
@@ -1518,7 +1686,8 @@
     "phonetic": "/ˈkær.i/",
     "ko_mean": "나르다, 들고 가다",
     "en_def": "to hold something or someone in your hands or arms and take them somewhere",
-    "example": "Susan is carrying the cat to the basket."
+    "example": "Susan is carrying the cat to the basket.",
+    "wrong_choices": ["count", "climb", "clap", "croak", "continue"]
   },
   {
     "id": 170,
@@ -1527,7 +1696,8 @@
     "phonetic": "/kɑːrt/",
     "ko_mean": "수레, 마차",
     "en_def": "an open vehicle with wheels that is pulled by a horse or pushed by a person",
-    "example": "The horse is pulling a cart along the road."
+    "example": "The horse is pulling a cart along the road.",
+    "wrong_choices": ["cloud", "cave", "cheek", "city", "coast"]
   },
   {
     "id": 171,
@@ -1536,7 +1706,8 @@
     "phonetic": "/kɑːrˈtuːn/",
     "ko_mean": "만화, 만화 영화",
     "en_def": "a funny drawing or a television show made with moving drawings",
-    "example": "David likes to watch cartoons on television. Cartoons make him laugh."
+    "example": "David likes to watch cartoons on television. Cartoons make him laugh.",
+    "wrong_choices": ["candle", "carpet", "ceiling", "cup", "coin"]
   },
   {
     "id": 172,
@@ -1545,7 +1716,8 @@
     "phonetic": "/kætʃ/",
     "ko_mean": "잡다, 받다",
     "en_def": "to grab and hold something that is moving through the air",
-    "example": "Gita throws the ball. Jack tries to catch it."
+    "example": "Gita throws the ball. Jack tries to catch it.",
+    "wrong_choices": ["cook", "comb", "crawl", "croak", "clap"]
   },
   {
     "id": 173,
@@ -1554,7 +1726,8 @@
     "phonetic": "/ˈkæt.ər.pɪl.ər/",
     "ko_mean": "애벌레",
     "en_def": "a small worm-like creature with many legs that grows into a butterfly or moth",
-    "example": "A caterpillar has six legs. It will turn into a butterfly."
+    "example": "A caterpillar has six legs. It will turn into a butterfly.",
+    "wrong_choices": ["candle", "carpet", "cowboy", "cup", "crane"]
   },
   {
     "id": 174,
@@ -1563,7 +1736,8 @@
     "phonetic": "/keɪv/",
     "ko_mean": "동굴",
     "en_def": "a large natural hole in the side of a hill, cliff, or under the ground",
-    "example": "A cave is a hole in the rock. Bears live in this cave."
+    "example": "A cave is a hole in the rock. Bears live in this cave.",
+    "wrong_choices": ["cup", "cap", "coin", "card", "candle"]
   },
   {
     "id": 175,
@@ -1572,7 +1746,8 @@
     "phonetic": "/ˈsiː.lɪŋ/",
     "ko_mean": "천장",
     "en_def": "the top inside surface of a room",
-    "example": "Father is painting the ceiling of the room."
+    "example": "Father is painting the ceiling of the room.",
+    "wrong_choices": ["candle", "cloud", "cheese", "calf", "coin"]
   },
   {
     "id": 176,
@@ -1581,7 +1756,8 @@
     "phonetic": "/sent/",
     "ko_mean": "센트(화폐 단위)",
     "en_def": "a small coin worth one hundredth of a dollar",
-    "example": "A cent is a coin. There are ten 10-cent coins in a dollar."
+    "example": "A cent is a coin. There are ten 10-cent coins in a dollar.",
+    "wrong_choices": ["cup", "cloud", "cap", "cheek", "cake"]
   },
   {
     "id": 177,
@@ -1590,7 +1766,8 @@
     "phonetic": "/ˈsen.tər/",
     "ko_mean": "가운데, 중심",
     "en_def": "the exact middle point or part of something",
-    "example": "Gita is in the centre of the circle."
+    "example": "Gita is in the centre of the circle.",
+    "wrong_choices": ["cheese", "cup", "candle", "calf", "camera"]
   },
   {
     "id": 178,
@@ -1599,7 +1776,8 @@
     "phonetic": "/tʃɔːk/",
     "ko_mean": "분필",
     "en_def": "a soft white or colored stick used for writing or drawing on a board",
-    "example": "Rahul likes to draw with chalk."
+    "example": "Rahul likes to draw with chalk.",
+    "wrong_choices": ["cloud", "cheek", "ceiling", "cave", "cheese"]
   },
   {
     "id": 179,
@@ -1608,7 +1786,8 @@
     "phonetic": "/tʃeɪndʒ/",
     "ko_mean": "바꾸다, 갈아입다",
     "en_def": "to take off one set of clothes and put on another, or to make something different",
-    "example": "The children change their clothes after school."
+    "example": "The children change their clothes after school.",
+    "wrong_choices": ["cook", "climb", "crawl", "clap", "continue"]
   },
   {
     "id": 180,
@@ -1617,7 +1796,8 @@
     "phonetic": "/tʃeɪs/",
     "ko_mean": "뒤쫓다, 쫓아가다",
     "en_def": "to run after someone or something in order to catch them",
-    "example": "The cat is chasing the butterfly."
+    "example": "The cat is chasing the butterfly.",
+    "wrong_choices": ["chop", "cook", "close", "comb", "continue"]
   },
   {
     "id": 181,
@@ -1626,7 +1806,8 @@
     "phonetic": "/tʃiːk/",
     "ko_mean": "볼, 뺨",
     "en_def": "the soft side of your face below your eye",
-    "example": "Gita has red cheeks."
+    "example": "Gita has red cheeks.",
+    "wrong_choices": ["careful", "choose", "come", "continue", "compare"]
   },
   {
     "id": 182,
@@ -1635,7 +1816,8 @@
     "phonetic": "/tʃiːz/",
     "ko_mean": "치즈",
     "en_def": "a yellow or white solid food made from milk",
-    "example": "Cheese is a food made from milk."
+    "example": "Cheese is a food made from milk.",
+    "wrong_choices": ["chalk", "carpet", "candle", "cloud", "coin"]
   },
   {
     "id": 183,
@@ -1644,7 +1826,8 @@
     "phonetic": "/tʃest/",
     "ko_mean": "가슴",
     "en_def": "the front part of your body between your neck and your stomach",
-    "example": "Jack is beating his chest."
+    "example": "Jack is beating his chest.",
+    "wrong_choices": ["cloud", "cinema", "city", "clinic", "coast"]
   },
   {
     "id": 184,
@@ -1653,7 +1836,8 @@
     "phonetic": "/tʃɪk/",
     "ko_mean": "병아리, 어린 새",
     "en_def": "a very young bird, especially a baby chicken",
-    "example": "A chick is a baby bird. Some chicks are yellow."
+    "example": "A chick is a baby bird. Some chicks are yellow.",
+    "wrong_choices": ["candle", "carpet", "cup", "coin", "cloud"]
   },
   {
     "id": 185,
@@ -1662,7 +1846,8 @@
     "phonetic": "/tʃaɪld/",
     "ko_mean": "어린이, 아이",
     "en_def": "a young boy or girl who is not yet an adult",
-    "example": "A child is a boy or girl who is not yet grown up. These children are playing."
+    "example": "A child is a boy or girl who is not yet grown up. These children are playing.",
+    "wrong_choices": ["candle", "carpet", "cloud", "crayon", "cup"]
   },
   {
     "id": 186,
@@ -1671,7 +1856,8 @@
     "phonetic": "/ˈtʃɑːk.lət/",
     "ko_mean": "초콜릿",
     "en_def": "a sweet brown food made from cocoa beans",
-    "example": "Which kind of chocolate do you like?"
+    "example": "Which kind of chocolate do you like?",
+    "wrong_choices": ["careful", "choose", "come", "continue", "between"]
   },
   {
     "id": 187,
@@ -1680,7 +1866,8 @@
     "phonetic": "/tʃuːz/",
     "ko_mean": "고르다, 선택하다",
     "en_def": "to pick the one thing or person you want from two or more choices",
-    "example": "Susan cannot choose which dress to wear."
+    "example": "Susan cannot choose which dress to wear.",
+    "wrong_choices": ["cook", "climb", "croak", "crash", "cry"]
   },
   {
     "id": 188,
@@ -1689,7 +1876,8 @@
     "phonetic": "/tʃɑːp/",
     "ko_mean": "자르다, 패다(도끼나 칼로)",
     "en_def": "to cut something into pieces using a heavy sharp tool like an axe or knife",
-    "example": "Uncle Jim is chopping the wood."
+    "example": "Uncle Jim is chopping the wood.",
+    "wrong_choices": ["call", "cry", "croak", "cycle", "clap"]
   },
   {
     "id": 189,
@@ -1698,7 +1886,8 @@
     "phonetic": "/ˈtʃɑːp.stɪks/",
     "ko_mean": "젓가락",
     "en_def": "a pair of thin sticks used for picking up and eating food",
-    "example": "David usually eats with chopsticks."
+    "example": "David usually eats with chopsticks.",
+    "wrong_choices": ["cloud", "ceiling", "carpet", "coin", "candle"]
   },
   {
     "id": 190,
@@ -1707,7 +1896,8 @@
     "phonetic": "/ˈsɜːr.kəl/",
     "ko_mean": "동그라미, 원; 동그라미를 그리다",
     "en_def": "a round shape like a ring or a wheel",
-    "example": "Eric is drawing a circle around the answer. He circles the answer."
+    "example": "Eric is drawing a circle around the answer. He circles the answer.",
+    "wrong_choices": ["cup", "candle", "carpet", "city", "cheese"]
   },
   {
     "id": 191,
@@ -1716,7 +1906,8 @@
     "phonetic": "/ˈsɜːr.kəs/",
     "ko_mean": "서커스",
     "en_def": "a traveling show with acrobats, clowns, and trained animals",
-    "example": "A circus is a big show. Children love going to the circus."
+    "example": "A circus is a big show. Children love going to the circus.",
+    "wrong_choices": ["candle", "cup", "coin", "carpet", "cheek"]
   },
   {
     "id": 192,
@@ -1725,7 +1916,8 @@
     "phonetic": "/ˈsɪt.i/",
     "ko_mean": "도시",
     "en_def": "a very large and busy town where many people live and work",
-    "example": "A city is a very large town."
+    "example": "A city is a very large town.",
+    "wrong_choices": ["cup", "candle", "coin", "cheek", "comb"]
   },
   {
     "id": 193,
@@ -1734,7 +1926,8 @@
     "phonetic": "/klæp/",
     "ko_mean": "박수치다, 손뼉을 치다",
     "en_def": "to hit your hands together loudly to show that you liked something",
-    "example": "They clap their hands when the play ends."
+    "example": "They clap their hands when the play ends.",
+    "wrong_choices": ["climb", "crawl", "call", "choose", "borrow"]
   },
   {
     "id": 194,
@@ -1743,7 +1936,8 @@
     "phonetic": "/klæs/",
     "ko_mean": "학급, 반, 수업",
     "en_def": "a group of students who learn together at school",
-    "example": "There are six pupils in the class."
+    "example": "There are six pupils in the class.",
+    "wrong_choices": ["cup", "coin", "candle", "cheese", "crayon"]
   },
   {
     "id": 195,
@@ -1752,7 +1946,8 @@
     "phonetic": "/klɔː/",
     "ko_mean": "발톱(동물이나 새의)",
     "en_def": "a sharp curved nail on the foot of an animal or bird",
-    "example": "Some birds and animals have claws on their feet."
+    "example": "Some birds and animals have claws on their feet.",
+    "wrong_choices": ["cloud", "candle", "coin", "cup", "clock"]
   },
   {
     "id": 196,
@@ -1761,7 +1956,8 @@
     "phonetic": "/kliːn/",
     "ko_mean": "깨끗한",
     "en_def": "free from dirt, marks, or stains",
-    "example": "Omar's hands are clean. His shoes are not clean."
+    "example": "Omar's hands are clean. His shoes are not clean.",
+    "wrong_choices": ["asleep", "angry", "careful", "clever", "awake"]
   },
   {
     "id": 197,
@@ -1770,7 +1966,8 @@
     "phonetic": "/klɪr/",
     "ko_mean": "맑은, 투명한",
     "en_def": "easy to see through, like clean water or glass",
-    "example": "The water is clear. Rahul can see the fish through it."
+    "example": "The water is clear. Rahul can see the fish through it.",
+    "wrong_choices": ["clever", "angry", "asleep", "careless", "crooked"]
   },
   {
     "id": 198,
@@ -1779,7 +1976,8 @@
     "phonetic": "/klɜːrk/",
     "ko_mean": "사무원, 점원",
     "en_def": "a person whose job is making and fixing records or helping people in an office",
-    "example": "A clerk works in an office. This clerk is typing."
+    "example": "A clerk works in an office. This clerk is typing.",
+    "wrong_choices": ["candle", "crab", "carpet", "cloud", "chick"]
   },
   {
     "id": 199,
@@ -1788,7 +1986,8 @@
     "phonetic": "/ˈklev.ər/",
     "ko_mean": "영리한, 똑똑한",
     "en_def": "quick to learn and understand things",
-    "example": "Gita is clever. She can complete her work on her own."
+    "example": "Gita is clever. She can complete her work on her own.",
+    "wrong_choices": ["crooked", "blank", "alike", "between", "asleep"]
   },
   {
     "id": 200,
@@ -1797,7 +1996,8 @@
     "phonetic": "/klaɪm/",
     "ko_mean": "오르다, 기어오르다",
     "en_def": "to go up something such as a tree, ladder, or mountain using your hands and feet",
-    "example": "Do you like to climb trees?"
+    "example": "Do you like to climb trees?",
+    "wrong_choices": ["cook", "cycle", "crawl", "cry", "clap"]
   },
   {
     "id": 201,
@@ -1806,7 +2006,8 @@
     "phonetic": "/ˈklɪn.ɪk/",
     "ko_mean": "병원, 의원",
     "en_def": "a place where people go to see a doctor when they are sick or hurt",
-    "example": "David is ill. He is at the clinic to see the doctor."
+    "example": "David is ill. He is at the clinic to see the doctor.",
+    "wrong_choices": ["cup", "candle", "cheek", "cloud", "comb"]
   },
   {
     "id": 202,
@@ -1815,7 +2016,8 @@
     "phonetic": "/klɑːk/",
     "ko_mean": "시계(벽시계·탁상시계)",
     "en_def": "a machine that shows what time it is",
-    "example": "A clock tells us what time it is."
+    "example": "A clock tells us what time it is.",
+    "wrong_choices": ["candle", "carpet", "cup", "cheese", "crab"]
   },
   {
     "id": 203,
@@ -1824,7 +2026,8 @@
     "phonetic": "/kloʊz/",
     "ko_mean": "닫다",
     "en_def": "to shut something such as a door, window, or box",
-    "example": "Mother asked me to close the door."
+    "example": "Mother asked me to close the door.",
+    "wrong_choices": ["cook", "cry", "comb", "chase", "collect"]
   },
   {
     "id": 204,
@@ -1833,7 +2036,8 @@
     "phonetic": "/kloʊðz/",
     "ko_mean": "옷, 의복",
     "en_def": "things such as shirts, trousers, and dresses that people wear to cover their bodies",
-    "example": "Clothes are things we wear. Which of these clothes do you have?"
+    "example": "Clothes are things we wear. Which of these clothes do you have?",
+    "wrong_choices": ["cloud", "coin", "candle", "cup", "ceiling"]
   },
   {
     "id": 205,
@@ -1842,7 +2046,8 @@
     "phonetic": "/ˈkɑːr.dɪ.ɡən/",
     "ko_mean": "카디건",
     "en_def": "a knitted sweater that opens down the front with buttons or a zipper",
-    "example": "She wears a warm cardigan over her shirt."
+    "example": "She wears a warm cardigan over her shirt.",
+    "wrong_choices": ["candle", "cloud", "ceiling", "carpet", "crab"]
   },
   {
     "id": 206,
@@ -1851,7 +2056,8 @@
     "phonetic": "/skɜːrt/",
     "ko_mean": "치마",
     "en_def": "a piece of clothing for women and girls that hangs down from the waist",
-    "example": "The girl is wearing a plaid skirt."
+    "example": "The girl is wearing a plaid skirt.",
+    "wrong_choices": ["clock", "cloud", "cave", "coin", "cheek"]
   },
   {
     "id": 207,
@@ -1860,7 +2066,8 @@
     "phonetic": "/ˈsæn.dəlz/",
     "ko_mean": "샌들",
     "en_def": "light open shoes held onto the feet by straps, worn in warm weather",
-    "example": "We wear sandals on our feet in summer."
+    "example": "We wear sandals on our feet in summer.",
+    "wrong_choices": ["candle", "camera", "cloud", "clock", "crayon"]
   },
   {
     "id": 208,
@@ -1869,7 +2076,8 @@
     "phonetic": "/ˈleɡ.ɪŋz/",
     "ko_mean": "레깅스",
     "en_def": "tight-fitting stretchy trousers worn on the legs",
-    "example": "She wears dark leggings under her long top."
+    "example": "She wears dark leggings under her long top.",
+    "wrong_choices": ["cloud", "candle", "clock", "cup", "camera"]
   },
   {
     "id": 209,
@@ -1878,7 +2086,8 @@
     "phonetic": "/skɑːrf/",
     "ko_mean": "스카프, 목도리",
     "en_def": "a piece of cloth worn around the neck to keep warm or look nice",
-    "example": "Tie a scarf around your neck when it is windy."
+    "example": "Tie a scarf around your neck when it is windy.",
+    "wrong_choices": ["cup", "clock", "ceiling", "coin", "cloud"]
   },
   {
     "id": 210,
@@ -1887,7 +2096,8 @@
     "phonetic": "/blaʊs/",
     "ko_mean": "블라우스",
     "en_def": "a light shirt worn by women and girls",
-    "example": "She wears a clean white blouse to school."
+    "example": "She wears a clean white blouse to school.",
+    "wrong_choices": ["candle", "clock", "ceiling", "cloud", "cave"]
   },
   {
     "id": 211,
@@ -1896,7 +2106,8 @@
     "phonetic": "/ˈnaɪt.dres/",
     "ko_mean": "잠옷(원피스형)",
     "en_def": "a loose dress worn by a woman or girl in bed",
-    "example": "She puts on her nightdress before going to sleep."
+    "example": "She puts on her nightdress before going to sleep.",
+    "wrong_choices": ["clock", "cloud", "camera", "cup", "crayon"]
   },
   {
     "id": 212,
@@ -1905,7 +2116,8 @@
     "phonetic": "/ˈreɪn.koʊt/",
     "ko_mean": "비옷, 우비",
     "en_def": "a waterproof coat worn to keep dry in the rain",
-    "example": "Put on your raincoat when it rains outside."
+    "example": "Put on your raincoat when it rains outside.",
+    "wrong_choices": ["candle", "cloud", "clock", "cup", "crayon"]
   },
   {
     "id": 213,
@@ -1914,7 +2126,8 @@
     "phonetic": "/dres/",
     "ko_mean": "드레스, 원피스",
     "en_def": "a piece of clothing for a woman or girl that covers the body and legs together",
-    "example": "She is wearing a pretty red dress."
+    "example": "She is wearing a pretty red dress.",
+    "wrong_choices": ["clock", "cloud", "cave", "candle", "city"]
   },
   {
     "id": 214,
@@ -1923,7 +2136,8 @@
     "phonetic": "/hæt/",
     "ko_mean": "모자",
     "en_def": "a covering worn on the head to protect from the sun or cold",
-    "example": "Wear a hat to keep the sun off your face."
+    "example": "Wear a hat to keep the sun off your face.",
+    "wrong_choices": ["candle", "cup", "clock", "cheek", "coin"]
   },
   {
     "id": 215,
@@ -1932,7 +2146,8 @@
     "phonetic": "/ʃuːz/",
     "ko_mean": "신발, 구두",
     "en_def": "strong coverings worn on the feet when walking outside",
-    "example": "Put on your shoes before you go out."
+    "example": "Put on your shoes before you go out.",
+    "wrong_choices": ["cloud", "clock", "cave", "cup", "candle"]
   },
   {
     "id": 216,
@@ -1941,7 +2156,8 @@
     "phonetic": "/ʃɔːrts/",
     "ko_mean": "반바지",
     "en_def": "short trousers that end above or at the knees",
-    "example": "Boys often wear shorts on hot days."
+    "example": "Boys often wear shorts on hot days.",
+    "wrong_choices": ["cloud", "clock", "candle", "ceiling", "cup"]
   },
   {
     "id": 217,
@@ -1950,7 +2166,8 @@
     "phonetic": "/sɑːks/",
     "ko_mean": "양말",
     "en_def": "soft coverings worn on the feet inside shoes",
-    "example": "Put on your socks before putting on your shoes."
+    "example": "Put on your socks before putting on your shoes.",
+    "wrong_choices": ["cloud", "clock", "coin", "cup", "candle"]
   },
   {
     "id": 218,
@@ -1959,7 +2176,8 @@
     "phonetic": "/pəˈdʒɑː.məz/",
     "ko_mean": "파자마, 잠옷",
     "en_def": "a loose jacket and trousers worn in bed for sleeping",
-    "example": "He changes into his pyjamas at bedtime."
+    "example": "He changes into his pyjamas at bedtime.",
+    "wrong_choices": ["clock", "cloud", "candle", "coin", "camera"]
   },
   {
     "id": 219,
@@ -1968,7 +2186,8 @@
     "phonetic": "/ʃɜːrt/",
     "ko_mean": "셔츠",
     "en_def": "a piece of clothing worn on the upper body with a collar and buttons",
-    "example": "Father wears a clean shirt to work."
+    "example": "Father wears a clean shirt to work.",
+    "wrong_choices": ["cloud", "clock", "candle", "cave", "ceiling"]
   },
   {
     "id": 220,
@@ -1977,7 +2196,8 @@
     "phonetic": "/ˈtreɪ.nərz/",
     "ko_mean": "운동화",
     "en_def": "soft comfortable shoes made for running and playing sports",
-    "example": "Wear your trainers for sports day."
+    "example": "Wear your trainers for sports day.",
+    "wrong_choices": ["clock", "cloud", "candle", "ceiling", "cup"]
   },
   {
     "id": 221,
@@ -1986,7 +2206,8 @@
     "phonetic": "/vest/",
     "ko_mean": "조끼, 러닝셔츠",
     "en_def": "a sleeveless piece of clothing worn under a shirt or over it",
-    "example": "He wears a white vest under his shirt."
+    "example": "He wears a white vest under his shirt.",
+    "wrong_choices": ["candle", "cloud", "clock", "crab", "cup"]
   },
   {
     "id": 222,
@@ -1995,7 +2216,8 @@
     "phonetic": "/taɪ/",
     "ko_mean": "넥타이",
     "en_def": "a long narrow band of cloth worn around the neck under a shirt collar",
-    "example": "Father wears a tie with his suit."
+    "example": "Father wears a tie with his suit.",
+    "wrong_choices": ["cloud", "candle", "ceiling", "cave", "crab"]
   },
   {
     "id": 223,
@@ -2004,7 +2226,8 @@
     "phonetic": "/ˈtraʊ.zərz/",
     "ko_mean": "바지, 긴바지",
     "en_def": "a piece of clothing that covers the body from the waist down to the ankles",
-    "example": "He is wearing long green trousers."
+    "example": "He is wearing long green trousers.",
+    "wrong_choices": ["clock", "cloud", "candle", "crayon", "cave"]
   },
   {
     "id": 224,
@@ -2013,7 +2236,8 @@
     "phonetic": "/ˈtiː.ʃɜːrt/",
     "ko_mean": "티셔츠",
     "en_def": "a soft cotton shirt with short sleeves and no collar",
-    "example": "David likes wearing a striped T-shirt."
+    "example": "David likes wearing a striped T-shirt.",
+    "wrong_choices": ["cloud", "clock", "candle", "cave", "ceiling"]
   },
   {
     "id": 225,
@@ -2022,7 +2246,8 @@
     "phonetic": "/ɡlʌvz/",
     "ko_mean": "장갑",
     "en_def": "coverings for the hands with separate parts for each finger and thumb",
-    "example": "Wear warm gloves when it is cold."
+    "example": "Wear warm gloves when it is cold.",
+    "wrong_choices": ["clock", "candle", "cloud", "camera", "coin"]
   },
   {
     "id": 226,
@@ -2031,7 +2256,8 @@
     "phonetic": "/klaʊd/",
     "ko_mean": "구름",
     "en_def": "a white or grey mass of tiny water drops floating high in the sky",
-    "example": "I see a cloud in the sky. Clouds bring rain."
+    "example": "I see a cloud in the sky. Clouds bring rain.",
+    "wrong_choices": ["cup", "carpet", "comb", "candle", "cot"]
   },
   {
     "id": 227,
@@ -2040,7 +2266,8 @@
     "phonetic": "/klaʊn/",
     "ko_mean": "광대, 어릿광대",
     "en_def": "a circus performer who wears funny clothes and makeup to make people laugh",
-    "example": "A clown is making us laugh. He wears funny clothes."
+    "example": "A clown is making us laugh. He wears funny clothes.",
+    "wrong_choices": ["candle", "carpet", "cloud", "crab", "cup"]
   },
   {
     "id": 228,
@@ -2049,7 +2276,8 @@
     "phonetic": "/koʊst/",
     "ko_mean": "해안, 바닷가",
     "en_def": "the land next to or close to the sea",
-    "example": "The coast is the land by the sea."
+    "example": "The coast is the land by the sea.",
+    "wrong_choices": ["candle", "cup", "comb", "coin", "clock"]
   },
   {
     "id": 229,
@@ -2058,7 +2286,8 @@
     "phonetic": "/ˈkɑːb.web/",
     "ko_mean": "거미줄",
     "en_def": "a thin sticky net made by a spider to catch insects",
-    "example": "A spider makes a cobweb to catch insects."
+    "example": "A spider makes a cobweb to catch insects.",
+    "wrong_choices": ["candle", "coin", "cup", "comb", "carpet"]
   },
   {
     "id": 230,
@@ -2067,7 +2296,8 @@
     "phonetic": "/ˈkɑː.fi/",
     "ko_mean": "커피",
     "en_def": "a hot brown drink made from roasted coffee beans",
-    "example": "Puan Hasnah drinks coffee at breakfast time."
+    "example": "Puan Hasnah drinks coffee at breakfast time.",
+    "wrong_choices": ["chalk", "carpet", "coin", "comb", "cloud"]
   },
   {
     "id": 231,
@@ -2076,7 +2306,8 @@
     "phonetic": "/kɔɪn/",
     "ko_mean": "동전",
     "en_def": "a small flat round piece of metal used as money",
-    "example": "A coin is a piece of money. Eric collects coins."
+    "example": "A coin is a piece of money. Eric collects coins.",
+    "wrong_choices": ["cloud", "cheek", "cave", "candle", "ceiling"]
   },
   {
     "id": 232,
@@ -2085,7 +2316,8 @@
     "phonetic": "/koʊld/",
     "ko_mean": "차가운, 추운",
     "en_def": "having a low temperature; not warm or hot",
-    "example": "The water is too cold for Susan."
+    "example": "The water is too cold for Susan.",
+    "wrong_choices": ["clever", "angry", "asleep", "careless", "correct"]
   },
   {
     "id": 233,
@@ -2094,7 +2326,8 @@
     "phonetic": "/kəˈlekt/",
     "ko_mean": "모으다, 수집하다",
     "en_def": "to gather things together and keep them as a hobby or group",
-    "example": "Penny collects seashells."
+    "example": "Penny collects seashells.",
+    "wrong_choices": ["cry", "croak", "crawl", "continue", "cycle"]
   },
   {
     "id": 234,
@@ -2103,7 +2336,8 @@
     "phonetic": "/ˈkʌl.ər/",
     "ko_mean": "색깔; 색칠하다",
     "en_def": "red, blue, yellow, or green, or to fill a picture with colours",
-    "example": "A rainbow has seven colours. David is colouring a rainbow in his book."
+    "example": "A rainbow has seven colours. David is colouring a rainbow in his book.",
+    "wrong_choices": ["cup", "candle", "coin", "comb", "clock"]
   },
   {
     "id": 235,
@@ -2112,7 +2346,8 @@
     "phonetic": "/koʊm/",
     "ko_mean": "빗; 빗질하다",
     "en_def": "a flat piece of plastic or wood with thin teeth used to tidy hair",
-    "example": "Mia combs her hair. She has a green comb."
+    "example": "Mia combs her hair. She has a green comb.",
+    "wrong_choices": ["cup", "cave", "coin", "cloud", "crab"]
   },
   {
     "id": 236,
@@ -2121,7 +2356,8 @@
     "phonetic": "/kʌm/",
     "ko_mean": "오다",
     "en_def": "to move toward the person who is speaking or toward a place",
-    "example": "Mother is telling Susan and David to come into the house."
+    "example": "Mother is telling Susan and David to come into the house.",
+    "wrong_choices": ["collect", "compare", "count", "choose", "cover"]
   },
   {
     "id": 237,
@@ -2130,7 +2366,8 @@
     "phonetic": "/kəmˈper/",
     "ko_mean": "비교하다",
     "en_def": "to look at two or more things to see how they are similar or different",
-    "example": "They compare shoes. His are large and hers are small."
+    "example": "They compare shoes. His are large and hers are small.",
+    "wrong_choices": ["cook", "climb", "croak", "crawl", "cycle"]
   },
   {
     "id": 238,
@@ -2139,7 +2376,8 @@
     "phonetic": "/kəmˈpjuː.tər/",
     "ko_mean": "컴퓨터",
     "en_def": "an electronic machine that stores information and helps people work or play",
-    "example": "Father is working on his computer."
+    "example": "Father is working on his computer.",
+    "wrong_choices": ["cloud", "coin", "cheek", "cheese", "cup"]
   },
   {
     "id": 239,
@@ -2148,7 +2386,8 @@
     "phonetic": "/koʊn/",
     "ko_mean": "원뿔, 콘",
     "en_def": "a solid shape with a round flat base and a pointed top",
-    "example": "A cone is a solid shape. This is an ice cream cone."
+    "example": "A cone is a solid shape. This is an ice cream cone.",
+    "wrong_choices": ["cloud", "cave", "clock", "coast", "comb"]
   },
   {
     "id": 240,
@@ -2157,7 +2396,8 @@
     "phonetic": "/kənˈtɪn.juː/",
     "ko_mean": "계속하다",
     "en_def": "to keep doing something without stopping",
-    "example": "Rahul has stopped playing. Omar will continue for a while."
+    "example": "Rahul has stopped playing. Omar will continue for a while.",
+    "wrong_choices": ["catch", "choose", "carry", "borrow"]
   },
   {
     "id": 241,
@@ -2166,7 +2406,8 @@
     "phonetic": "/kʊk/",
     "ko_mean": "요리하다; 요리사",
     "en_def": "to prepare food by heating it, or a person who prepares food",
-    "example": "Eric cooks dinner with his mother. He wants to be a good cook."
+    "example": "Eric cooks dinner with his mother. He wants to be a good cook.",
+    "wrong_choices": ["crash", "cry", "crawl", "climb", "cycle"]
   },
   {
     "id": 242,
@@ -2175,7 +2416,8 @@
     "phonetic": "/ˈkɔːr.nər/",
     "ko_mean": "모퉁이, 구석",
     "en_def": "the point or place where two lines, edges, or walls meet",
-    "example": "There is a tree in the corner of the garden. This table has four corners."
+    "example": "There is a tree in the corner of the garden. This table has four corners.",
+    "wrong_choices": ["cheese", "cloud", "crab", "cowboy", "coast"]
   },
   {
     "id": 243,
@@ -2184,7 +2426,8 @@
     "phonetic": "/kəˈrekt/",
     "ko_mean": "옳은, 정확한",
     "en_def": "right and having no mistakes",
-    "example": "Gita has given the correct answers."
+    "example": "Gita has given the correct answers.",
+    "wrong_choices": ["asleep", "awake", "deaf", "between", "always"]
   },
   {
     "id": 244,
@@ -2193,7 +2436,8 @@
     "phonetic": "/kɑːt/",
     "ko_mean": "아기 침대",
     "en_def": "a small bed with high sides for a baby or young child",
-    "example": "Alex sleeps in a cot."
+    "example": "Alex sleeps in a cot.",
+    "wrong_choices": ["cup", "coin", "clock", "card", "candle"]
   },
   {
     "id": 245,
@@ -2202,7 +2446,8 @@
     "phonetic": "/kaʊnt/",
     "ko_mean": "세다, 수를 세다",
     "en_def": "to say numbers in order to find out how many things there are",
-    "example": "How many flowers are there? Count them."
+    "example": "How many flowers are there? Count them.",
+    "wrong_choices": ["cry", "crawl", "cook", "close", "climb"]
   },
   {
     "id": 246,
@@ -2211,7 +2456,8 @@
     "phonetic": "/ˈkʌn.tri/",
     "ko_mean": "나라, 국가",
     "en_def": "an area of land with its own people, borders, and government",
-    "example": "This map shows the country of Australia."
+    "example": "This map shows the country of Australia.",
+    "wrong_choices": ["cup", "candle", "cheek", "coin", "comb"]
   },
   {
     "id": 247,
@@ -2220,7 +2466,8 @@
     "phonetic": "/ˈkʌv.ər/",
     "ko_mean": "덮다, 씌우다",
     "en_def": "to put something over another thing to protect it or keep it warm",
-    "example": "This woman covers her child with a blanket."
+    "example": "This woman covers her child with a blanket.",
+    "wrong_choices": ["cook", "count", "climb", "continue", "croak"]
   },
   {
     "id": 248,
@@ -2229,7 +2476,8 @@
     "phonetic": "/ˈkaʊ.bɔɪ/",
     "ko_mean": "카우보이",
     "en_def": "a person who rides a horse and takes care of cattle on a ranch",
-    "example": "A cowboy rides a horse and looks after cows and bulls."
+    "example": "A cowboy rides a horse and looks after cows and bulls.",
+    "wrong_choices": ["candle", "crab", "cloud", "carpet", "caterpillar"]
   },
   {
     "id": 249,
@@ -2238,7 +2486,8 @@
     "phonetic": "/kræb/",
     "ko_mean": "게",
     "en_def": "a sea animal with a flat hard shell, ten legs, and two front claws",
-    "example": "A crab is an animal which has a hard shell and lives in the sea."
+    "example": "A crab is an animal which has a hard shell and lives in the sea.",
+    "wrong_choices": ["candle", "cloud", "carpet", "cowboy", "cup"]
   },
   {
     "id": 250,
@@ -2247,7 +2496,8 @@
     "phonetic": "/kreɪn/",
     "ko_mean": "기중기, 크레인",
     "en_def": "a tall machine with a long arm used for lifting and moving heavy objects",
-    "example": "A crane is a machine which lifts things."
+    "example": "A crane is a machine which lifts things.",
+    "wrong_choices": ["candle", "cloud", "cheese", "carpet", "cup"]
   },
   {
     "id": 251,
@@ -2256,7 +2506,8 @@
     "phonetic": "/kræʃ/",
     "ko_mean": "충돌하다; 충돌 사고",
     "en_def": "to hit something hard by accident, making a loud noise",
-    "example": "Omar crashed into the tree. He had a crash."
+    "example": "Omar crashed into the tree. He had a crash.",
+    "wrong_choices": ["cook", "comb", "cup", "close", "collect"]
   },
   {
     "id": 252,
@@ -2265,7 +2516,8 @@
     "phonetic": "/krɔːl/",
     "ko_mean": "기어가다",
     "en_def": "to move along the ground on your hands and knees",
-    "example": "A baby crawls on his hands and knees."
+    "example": "A baby crawls on his hands and knees.",
+    "wrong_choices": ["cook", "cut", "close", "chop", "collect"]
   },
   {
     "id": 253,
@@ -2274,7 +2526,8 @@
     "phonetic": "/ˈkreɪ.ɑːn/",
     "ko_mean": "크레용, 크레파스",
     "en_def": "a stick of colored wax used for drawing and coloring pictures",
-    "example": "Gita is colouring with a green crayon."
+    "example": "Gita is colouring with a green crayon.",
+    "wrong_choices": ["cloud", "cave", "city", "ceiling", "cheek"]
   },
   {
     "id": 254,
@@ -2283,7 +2536,8 @@
     "phonetic": "/kroʊk/",
     "ko_mean": "개굴개굴 울다",
     "en_def": "to make a deep rough sound like a frog",
-    "example": "After the rain, you can hear the frogs croaking. Can you see the frogs?"
+    "example": "After the rain, you can hear the frogs croaking. Can you see the frogs?",
+    "wrong_choices": ["clap", "cook", "carry", "close", "comb"]
   },
   {
     "id": 255,
@@ -2292,7 +2546,8 @@
     "phonetic": "/ˈkrʊk.ɪd/",
     "ko_mean": "구부러진, 삐뚤삐뚤한",
     "en_def": "bent, twisted, or not straight",
-    "example": "These lines are crooked. They are not straight."
+    "example": "These lines are crooked. They are not straight.",
+    "wrong_choices": ["angry", "asleep", "deaf", "clever", "busy"]
   },
   {
     "id": 256,
@@ -2301,7 +2556,8 @@
     "phonetic": "/krɔːs/",
     "ko_mean": "건너다; X표(가위표)",
     "en_def": "to go from one side of a road to the other, or a mark shaped like an X",
-    "example": "They can cross the road now. A cross is put against a wrong answer."
+    "example": "They can cross the road now. A cross is put against a wrong answer.",
+    "wrong_choices": ["comb", "cook", "candle", "cup", "cheese"]
   },
   {
     "id": 257,
@@ -2310,7 +2566,8 @@
     "phonetic": "/kraʊd/",
     "ko_mean": "군중, 사람들 무리",
     "en_def": "a large group of people gathered together in one place",
-    "example": "A crowd is a lot of people all together in one place."
+    "example": "A crowd is a lot of people all together in one place.",
+    "wrong_choices": ["candle", "cup", "coin", "cloud", "carpet"]
   },
   {
     "id": 258,
@@ -2319,7 +2576,8 @@
     "phonetic": "/kraɪ/",
     "ko_mean": "울다",
     "en_def": "to have tears fall from your eyes because you are sad, hurt, or hungry",
-    "example": "The baby is crying because he is hungry."
+    "example": "The baby is crying because he is hungry.",
+    "wrong_choices": ["cook", "close", "cut", "count", "compare"]
   },
   {
     "id": 259,
@@ -2328,7 +2586,8 @@
     "phonetic": "/kjuːb/",
     "ko_mean": "정육면체, 주사위 모양 블록",
     "en_def": "a solid box shape with six equal square sides",
-    "example": "Gita is using the cubes to make a word."
+    "example": "Gita is using the cubes to make a word.",
+    "wrong_choices": ["cloud", "cave", "city", "coast", "ceiling"]
   },
   {
     "id": 260,
@@ -2337,7 +2596,8 @@
     "phonetic": "/kʌp/",
     "ko_mean": "컵, 찻잔",
     "en_def": "a small round container with a handle used for drinking tea or coffee",
-    "example": "Puan Hasnah is pouring tea into her cup."
+    "example": "Puan Hasnah is pouring tea into her cup.",
+    "wrong_choices": ["clock", "crayon", "card", "comb", "carpet"]
   },
   {
     "id": 261,
@@ -2346,7 +2606,8 @@
     "phonetic": "/ˈkɜːr.i/",
     "ko_mean": "카레",
     "en_def": "a spicy dish of meat or vegetables cooked in a rich sauce",
-    "example": "Your mouth feels hot when you eat curry."
+    "example": "Your mouth feels hot when you eat curry.",
+    "wrong_choices": ["chalk", "clock", "carpet", "comb", "cloud"]
   },
   {
     "id": 262,
@@ -2355,7 +2616,8 @@
     "phonetic": "/kʌt/",
     "ko_mean": "자르다, 오리다",
     "en_def": "to divide or shape something using scissors or a knife",
-    "example": "Penny is cutting the paper with her scissors."
+    "example": "Penny is cutting the paper with her scissors.",
+    "wrong_choices": ["cook", "call", "cry", "climb", "catch"]
   },
   {
     "id": 263,
@@ -2364,7 +2626,8 @@
     "phonetic": "/ˈkʌt.lər.i/",
     "ko_mean": "식기류(나이프·포크·숟가락)",
     "en_def": "knives, forks, and spoons used for eating and serving food",
-    "example": "Knives, forks and spoons are cutlery that we use for eating."
+    "example": "Knives, forks and spoons are cutlery that we use for eating.",
+    "wrong_choices": ["cloud", "candle", "carpet", "crayon", "clock"]
   },
   {
     "id": 264,
@@ -2373,7 +2636,8 @@
     "phonetic": "/ˈsaɪ.kəl/",
     "ko_mean": "자전거를 타다",
     "en_def": "to ride a bicycle",
-    "example": "Rahul cycles in the park."
+    "example": "Rahul cycles in the park.",
+    "wrong_choices": ["cover", "choose", "close", "borrow", "compare"]
   },
   {
     "id": 265,
@@ -2382,7 +2646,8 @@
     "phonetic": "/dæns/",
     "ko_mean": "춤; 춤추다",
     "en_def": "to move your body and feet in time with music",
-    "example": "They are having a dance. They dance to the music."
+    "example": "They are having a dance. They dance to the music.",
+    "wrong_choices": ["cloud", "danger", "cup", "comb", "clock"]
   },
   {
     "id": 266,
@@ -2391,7 +2656,8 @@
     "phonetic": "/ˈdeɪn.dʒər/",
     "ko_mean": "위험",
     "en_def": "the chance that someone or something might be hurt or harmed",
-    "example": "This sign warns you of danger. You must not go in."
+    "example": "This sign warns you of danger. You must not go in.",
+    "wrong_choices": ["cheese", "cup", "comb", "candle", "breakfast"]
   },
   {
     "id": 267,
@@ -2400,7 +2666,8 @@
     "phonetic": "/dɑːrk/",
     "ko_mean": "어두운",
     "en_def": "having very little or no light",
-    "example": "It is dark at night."
+    "example": "It is dark at night.",
+    "wrong_choices": ["deaf", "angry", "careless", "crooked", "correct"]
   },
   {
     "id": 268,
@@ -2409,7 +2676,8 @@
     "phonetic": "/deɪt/",
     "ko_mean": "날짜",
     "en_def": "the numbered day of the month and year",
-    "example": "Susan is checking the date today. It is 15th June."
+    "example": "Susan is checking the date today. It is 15th June.",
+    "wrong_choices": ["cheese", "cloud", "crab", "cave", "danger"]
   },
   {
     "id": 269,
@@ -2418,7 +2686,8 @@
     "phonetic": "/deɪ/",
     "ko_mean": "낮, 하루, 요일",
     "en_def": "the time when it is light outside, or a period of 24 hours",
-    "example": "It is day time when there is light outside. Do you know the days of the week?"
+    "example": "It is day time when there is light outside. Do you know the days of the week?",
+    "wrong_choices": ["danger", "cloud", "cup", "candle", "crab"]
   },
   {
     "id": 270,
@@ -2427,7 +2696,8 @@
     "phonetic": "/ded/",
     "ko_mean": "죽은",
     "en_def": "no longer living or breathing",
-    "example": "The bird is dead. It is not breathing."
+    "example": "The bird is dead. It is not breathing.",
+    "wrong_choices": ["blank", "alike", "crooked", "correct", "between"]
   },
   {
     "id": 271,
@@ -2436,6 +2706,7 @@
     "phonetic": "/def/",
     "ko_mean": "귀가 들리지 않는, 청각 장애가 있는",
     "en_def": "not able to hear anything or able to hear very little",
-    "example": "The boy is deaf. He cannot hear."
+    "example": "The boy is deaf. He cannot hear.",
+    "wrong_choices": ["blank", "crooked", "alike", "between"]
   }
 ]
